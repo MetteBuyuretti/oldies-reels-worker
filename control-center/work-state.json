@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-11-28T12:33:00+03:00",
+  "updated_at": "2026-11-29T12:38:17+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -1704,7 +1704,7 @@
       "title": "Web sitesi — haber, TR/EN, SEO ve kullanım eksiklerinin giderilmesi",
       "owner": "WORK MASTER/root current conversation",
       "status": "checkpointed",
-      "last_checkpoint": "2026-11-28T12:33:00+03:00",
+      "last_checkpoint": "2026-11-29T12:38:17+03:00",
       "completed_units": [
         "founder-website-only-scope-recorded",
         "package001-live-server-logs-and-publication-boundary-checked",
@@ -1728,9 +1728,11 @@
         "day1-block2-deepseek-cron01-advice-delivered-master-triaged",
         "day1-block2-real-php8428-four-syntax-six-fixture-pass",
         "day1-block2-native-cron-option-news-hook-absent-confirmed-select-only",
-        "day1-block2-polylang59-published-tr-without-published-en-list-captured"
+        "day1-block2-polylang59-published-tr-without-published-en-list-captured",
+        "day2-block1-package004-combined-news-only-recovery-candidate",
+        "day2-block1-package004-real-php8428-eight-isolated-scenarios-two-syntax-pass"
       ],
-      "next_step": "Prepare and test one minimal combined news-only recovery candidate against fresh active source: handle missing news event on normal init and scheduling failure without changing other schedules or auto_publish. No cron repair or deployment yet. Then classify actual59 list for orphan EN/draft/exclusion before new translations. First10 old batch008 EN pages already full; no retranslation.",
+      "next_step": "When existing authorized active-source reading becomes available, pin today's active Scheduler hash and obtain redacted current provider-health evidence before candidate integration review. Do not retry unchanged Browser/SSH/offline barriers. Package004 remains isolated and undeployed; WordPress concurrency/staging, independent WATCHDOG and existing founder live-approval boundaries still apply. Then classify current59 before any new translation.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PACKAGE-001.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/48",
@@ -1742,7 +1744,9 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-1-BLOCK-1.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAILY-WORK-SCHEDULE.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-1-BLOCK-2.md",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day1/block2-evidence.json"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day1/block2-evidence.json",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-1.md",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/tree/87db3b538ddf38fc500cd92d40646d4c821c53af/work-output/website-only-20261128/package004"
       ],
       "scope": [
         "website",
@@ -1793,7 +1797,7 @@
         }
       },
       "quota_policy": "10–20 minute targeted packages; reuse evidence; no broad repeat crawl; no new paid tools; current remaining quota not measurable",
-      "acceptance": "Actual external deliveries, real isolated PHP tests, missing live news hook and current native59 list verified. Live news automation recovery/continuity and independent WATCHDOG acceptance pending.",
+      "acceptance": "Package004: real PHP isolated tests only. No live scheduler repair, fresh source/provider health, visitor outcome, continuity or independent WATCHDOG acceptance.",
       "resource_plan": {
         "recorded_at": "2026-11-28T11:51:09+03:00",
         "target_dates": [
@@ -1812,47 +1816,71 @@
         "plan_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/BALANCED-TWO-DAY-PLAN.md"
       },
       "daily_execution": {
-        "date": "2026-11-28",
-        "block": 2,
+        "date": "2026-11-29",
+        "block": 1,
         "status": "checkpointed",
-        "started_at": "2026-11-28T11:54:42+03:00",
-        "checkpoint_at": "2026-11-28T12:33:00+03:00",
-        "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-1-BLOCK-2.md",
-        "published_page_inventory": 1132,
-        "en_url_prefix": 544,
-        "other_url_prefix": 588,
-        "live_changes": [
-          "EN1937 existing 1950s career text linked to published EN1744; browser href verified"
-        ],
-        "draft_changes": [
-          "EN5199 four source labels translated; status remains draft; exact readback"
-        ],
-        "native_pairs_verified": 10,
-        "translation_backlog_exact_count": {
-          "tr_pages_without_published_en": 44,
-          "tr_posts_without_published_en": 15,
-          "total": 59,
-          "requires_classification": true
-        },
+        "started_at": "2026-11-29T12:33:37+03:00",
+        "checkpoint_at": "2026-11-29T12:38:17+03:00",
+        "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-1.md",
+        "package": "004 combined isolated news recovery candidate",
+        "live_changes": [],
+        "draft_changes": [],
         "new_automation_created": false,
-        "php_fixture_pass": 6,
-        "php_syntax_pass": 4,
-        "news_hook_exists": false,
-        "live_news_repaired": false
+        "php_fixture_pass": 8,
+        "php_syntax_pass": 2,
+        "live_news_repaired": false,
+        "visitor_acceptance": false,
+        "blocks_found_today_before_run": 0,
+        "max_daily_blocks": 2,
+        "budget_minutes_per_run": 15,
+        "remaining_work_quota_measured": false
       },
       "daily_work_automation": {
         "id": "Automation_bd242da9ea8081918a0e6147ebca19e8",
         "is_enabled": true,
         "timezone": "Europe/Istanbul",
         "next_run_time": "2026-11-29T12:30:00+03:00",
-        "first_run_observed": false,
+        "first_run_observed": true,
         "budget_minutes_per_run": 15,
         "max_daily_blocks_including_manual": 2,
         "notification_policy": "new verified milestone or founder decision blocker only; deduplicate",
         "stop_rule": "pause when all website goals accepted",
         "environment_selection": "inherited; tool returned null environment details",
-        "record_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAILY-WORK-SCHEDULE.md"
-      }
+        "record_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAILY-WORK-SCHEDULE.md",
+        "last_run_observed_at": "2026-11-29T12:38:17+03:00"
+      },
+      "daily_execution_history": [
+        {
+          "date": "2026-11-28",
+          "block": 2,
+          "status": "checkpointed",
+          "started_at": "2026-11-28T11:54:42+03:00",
+          "checkpoint_at": "2026-11-28T12:33:00+03:00",
+          "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-1-BLOCK-2.md",
+          "published_page_inventory": 1132,
+          "en_url_prefix": 544,
+          "other_url_prefix": 588,
+          "live_changes": [
+            "EN1937 existing 1950s career text linked to published EN1744; browser href verified"
+          ],
+          "draft_changes": [
+            "EN5199 four source labels translated; status remains draft; exact readback"
+          ],
+          "native_pairs_verified": 10,
+          "translation_backlog_exact_count": {
+            "tr_pages_without_published_en": 44,
+            "tr_posts_without_published_en": 15,
+            "total": 59,
+            "requires_classification": true
+          },
+          "new_automation_created": false,
+          "php_fixture_pass": 6,
+          "php_syntax_pass": 4,
+          "news_hook_exists": false,
+          "live_news_repaired": false
+        }
+      ],
+      "note": "29 Nov 12:38 TSİ: one bounded website package prepared/tested, not operational acceptance. Browser connector returned Unknown tool; no fresh live source/provider readback. Existing local PHP available; no new infrastructure or calls to provider. Archived baseline explicitly retained. Earlier live content repairs and full native pairs not repeated."
     }
   ],
   "last_status_audit": {
