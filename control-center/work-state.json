@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-11-29T18:08:00+03:00",
+  "updated_at": "2026-11-29T18:20:30+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -1704,7 +1704,7 @@
       "title": "Web sitesi — haber, TR/EN, SEO ve kullanım eksiklerinin giderilmesi",
       "owner": "WORK MASTER/root current conversation",
       "status": "checkpointed",
-      "last_checkpoint": "2026-11-29T17:46:00+03:00",
+      "last_checkpoint": "2026-11-29T18:20:30+03:00",
       "completed_units": [
         "founder-website-only-scope-recorded",
         "package001-live-server-logs-and-publication-boundary-checked",
@@ -1733,9 +1733,13 @@
         "day2-block1-package004-real-php8428-eight-isolated-scenarios-two-syntax-pass",
         "day2-block2-active-scheduler-exact-baseline-sha-match",
         "day2-block2-openai-option-missing-and-news-cron-absent-select-confirmed",
-        "day2-block2-59-items-six-class-triage-and-four-existing-canonical-pairs"
+        "day2-block2-59-items-six-class-triage-and-four-existing-canonical-pairs",
+        "founder-original-six-package-program-and-external-delegation-recorded",
+        "deepseek-code02-received-delivered-wrong-premise-withdrawn-after-master-review",
+        "gemini-triage03-received-delivered-three-page-source-supplement",
+        "master-native-tr630-en1714-pair-confirmed-protected"
       ],
-      "next_step": "Provider credential blocker is now concrete: active SettingsManager reads oldies_social_openai_api_key, exact DB option row count0; news cron occurrence0. Existing key must be securely configured through intended WP settings (never in chat; no cross-project credential copying). Fresh Scheduler hash d20ede9f243f23795f44dd0049610d643a60f46f6990c5fe1ad09cb600fc93cf equals baseline. Then bounded staging/concurrency and independent WATCHDOG review before any critical live change under existing authority. Day2 normal2 blocks used. 59 records classified; 4 duplicate TR records already have other valid published pairs and1 existing EN draft: no new translation for these. Remaining54 require editorial/route/source reconciliation; no claim that54 new translations are authorized. Timeline clarification29Nov18:08: previous3–4week estimate withdrawn as unmeasured. Founder target total4–5days, remaining30Nov–2Dec conditional; retain all website scope and existing quota/approval boundaries; batch shared-template fixes and continue key-independent work.",
+      "next_step": "Follow six-package PROGRAM-AND-DELEGATION-20261129.md under founder4–5day target. Gemini long-content/theme code: supply remaining11TR visitor texts and4current theme source files once; native TR630/EN1714 already paired, do not pair EN1714 to224/2753. DeepSeek corrected review delivered, first suggested patch withdrawn; no code accepted/deployed. News key still requires safe intended-site configuration, then bounded real WP concurrency/staging and independent WATCHDOG under existing live authority. Independent language/visual work proceeds without key. No redo of previous tests/crawls/complete translations.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PACKAGE-001.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/48",
@@ -1752,7 +1756,9 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/tree/87db3b538ddf38fc500cd92d40646d4c821c53af/work-output/website-only-20261128/package004",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-2.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day2/block2-evidence.json",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/SCOPE-AND-TIMELINE-CORRECTION-20261129.md"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/SCOPE-AND-TIMELINE-CORRECTION-20261129.md",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PROGRAM-AND-DELEGATION-20261129.md",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/dispatch/RECEIPTS-20261129.json"
       ],
       "scope": [
         "website",
@@ -1774,32 +1780,36 @@
           "authority": "source review and isolated candidate diff only; no live website writes"
         },
         "gemini": {
-          "status": "correct_pro_en02_received_delivered_five_complete_pairs",
-          "task_id": "WEB-GEM-EN-20261128-02",
+          "status": "triage03_received_partial_access_then_master_three_text_supplement_delivered",
+          "task_id": "WEB-GEM-TRIAGE-20261129-03",
           "url": "https://gemini.google.com/u/2/app/6718abb7294f320f?pageId=none",
           "authority": "editorial/code preparation and review only; no site writes",
-          "previous_status_preserved": "qa03_received_delivered_master_corrected_candidate_tests_not_run",
+          "previous_status_preserved": "correct_pro_en02_received_delivered_five_complete_pairs",
           "correct_pro_conversation": "https://gemini.google.com/u/2/app/6718abb7294f320f?pageId=none",
           "historical_wrong_account_conversation": "https://gemini.google.com/app/9c935cf6a2b266c0",
           "historical_wrong_account": true,
           "pro_account_qa03_receipt": true,
           "expected_account_verified_before_send": true,
-          "plan_verified_before_send": "Pro",
+          "plan_verified_before_send": "AI Pro menu on initial and followup",
           "same_account_verified_after_delivery": true,
           "static_review": "complete; no further candidate correction requested",
           "php_runtime_tests": "MASTER executed official PHP8.4.28: four syntax and six isolated fixture scenarios PASS",
           "site_write_permission": false,
-          "master_fact_acceptance": "main sections complete; two deliberate editorial differences noted, no independent historical fact PASS"
+          "master_fact_acceptance": "main sections complete; two deliberate editorial differences noted, no independent historical fact PASS",
+          "next_step": "Master to supply remaining11TR visitor texts and4current theme files for long editorial/theme-code preparation; preserve TR630/EN1714 existing pair"
         },
         "watchdog": {
           "status": "independent_receipt_pending"
         },
         "deepseek": {
-          "status": "received_delivered_master_triaged",
-          "task_id": "WEB-DS-CRON-20261128-01",
+          "status": "code02_received_delivered_corrected_after_master_primary_source_review",
+          "task_id": "WEB-DS-CODE-20261129-02",
           "url": "https://chat.deepseek.com/a/chat/s/0de7a4f0-13a0-43ac-a08e-11b833bb6000",
           "authority": "bounded technical advice only; no site writes; not WATCHDOG",
-          "scope_correction": "Baseline init already registers recurrence every request; conditional-filter criticism not accepted as stated"
+          "scope_correction": "Baseline init already registers recurrence every request; conditional-filter criticism not accepted as stated",
+          "previous_status_preserved": "received_delivered_master_triaged",
+          "new_diff_accepted": false,
+          "next_step": "Bounded real WP concurrency integration evidence; do not apply withdrawn readback-only patch"
         }
       },
       "quota_policy": "10–20 minute targeted packages; reuse evidence; no broad repeat crawl; no new paid tools; current remaining quota not measurable",
@@ -1912,7 +1922,7 @@
           "remaining_work_quota_measured": false
         }
       ],
-      "note": "29 Nov 17:46 TSİ: Browser direct exact editor URL worked; previous unknown-tool/source barrier no longer current. Generic clicks returned same page but direct observed/known routes worked. Safe phpMyAdmin SELECT confirms missing key option and cron event. Four canonical TR/EN artist pairs confirmed without changing existing relationships. Full report and evidence persisted. No production writes or provider costs.",
+      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.",
       "timeline_assessment": {
         "recorded_at": "2026-11-29T18:08:00+03:00",
         "previous_3_to_4_week_estimate": "withdrawn_unsupported_assumed_throughput",
@@ -1929,6 +1939,21 @@
         "new_automation_created": false,
         "new_production_block_started": false,
         "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/SCOPE-AND-TIMELINE-CORRECTION-20261129.md"
+      },
+      "delegation_program": {
+        "recorded_at": "2026-11-29T18:20:30+03:00",
+        "founder_directive": "Keep original complete work list; use DeepSeek/Gemini for coding and long tasks",
+        "url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PROGRAM-AND-DELEGATION-20261129.md",
+        "original_six_packages_preserved": true,
+        "all_archive_scope_preserved": true,
+        "master_live_writer_only": true,
+        "new_automation_created": false,
+        "remaining_target_dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02"
+        ],
+        "first_execution": "Two real external conversations dispatched, received and replied; no production changes"
       }
     }
   ],
