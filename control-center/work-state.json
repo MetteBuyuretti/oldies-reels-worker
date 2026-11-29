@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-11-29T17:46:00+03:00",
+  "updated_at": "2026-11-29T18:08:00+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -1735,7 +1735,7 @@
         "day2-block2-openai-option-missing-and-news-cron-absent-select-confirmed",
         "day2-block2-59-items-six-class-triage-and-four-existing-canonical-pairs"
       ],
-      "next_step": "Provider credential blocker is now concrete: active SettingsManager reads oldies_social_openai_api_key, exact DB option row count0; news cron occurrence0. Existing key must be securely configured through intended WP settings (never in chat; no cross-project credential copying). Fresh Scheduler hash d20ede9f243f23795f44dd0049610d643a60f46f6990c5fe1ad09cb600fc93cf equals baseline. Then bounded staging/concurrency and independent WATCHDOG review before any critical live change under existing authority. Day2 normal2 blocks used. 59 records classified; 4 duplicate TR records already have other valid published pairs and1 existing EN draft: no new translation for these. Remaining54 require editorial/route/source reconciliation; no claim that54 new translations are authorized.",
+      "next_step": "Provider credential blocker is now concrete: active SettingsManager reads oldies_social_openai_api_key, exact DB option row count0; news cron occurrence0. Existing key must be securely configured through intended WP settings (never in chat; no cross-project credential copying). Fresh Scheduler hash d20ede9f243f23795f44dd0049610d643a60f46f6990c5fe1ad09cb600fc93cf equals baseline. Then bounded staging/concurrency and independent WATCHDOG review before any critical live change under existing authority. Day2 normal2 blocks used. 59 records classified; 4 duplicate TR records already have other valid published pairs and1 existing EN draft: no new translation for these. Remaining54 require editorial/route/source reconciliation; no claim that54 new translations are authorized. Timeline clarification29Nov18:08: previous3–4week estimate withdrawn as unmeasured. Founder target total4–5days, remaining30Nov–2Dec conditional; retain all website scope and existing quota/approval boundaries; batch shared-template fixes and continue key-independent work.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PACKAGE-001.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/48",
@@ -1751,7 +1751,8 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-1.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/tree/87db3b538ddf38fc500cd92d40646d4c821c53af/work-output/website-only-20261128/package004",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-2.md",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day2/block2-evidence.json"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day2/block2-evidence.json",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/SCOPE-AND-TIMELINE-CORRECTION-20261129.md"
       ],
       "scope": [
         "website",
@@ -1911,7 +1912,24 @@
           "remaining_work_quota_measured": false
         }
       ],
-      "note": "29 Nov 17:46 TSİ: Browser direct exact editor URL worked; previous unknown-tool/source barrier no longer current. Generic clicks returned same page but direct observed/known routes worked. Safe phpMyAdmin SELECT confirms missing key option and cron event. Four canonical TR/EN artist pairs confirmed without changing existing relationships. Full report and evidence persisted. No production writes or provider costs."
+      "note": "29 Nov 17:46 TSİ: Browser direct exact editor URL worked; previous unknown-tool/source barrier no longer current. Generic clicks returned same page but direct observed/known routes worked. Safe phpMyAdmin SELECT confirms missing key option and cron event. Four canonical TR/EN artist pairs confirmed without changing existing relationships. Full report and evidence persisted. No production writes or provider costs.",
+      "timeline_assessment": {
+        "recorded_at": "2026-11-29T18:08:00+03:00",
+        "previous_3_to_4_week_estimate": "withdrawn_unsupported_assumed_throughput",
+        "founder_target_total_days": "4-5",
+        "target_remaining_dates": [
+          "2026-11-30",
+          "2026-12-01",
+          "2026-12-02"
+        ],
+        "target_is_guarantee": false,
+        "full_scope_preserved": true,
+        "full_archive_effort_measured": false,
+        "daily_quota_policy_changed": false,
+        "new_automation_created": false,
+        "new_production_block_started": false,
+        "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/SCOPE-AND-TIMELINE-CORRECTION-20261129.md"
+      }
     }
   ],
   "last_status_audit": {
