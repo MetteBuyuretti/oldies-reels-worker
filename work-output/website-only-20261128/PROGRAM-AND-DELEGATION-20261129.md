@@ -51,3 +51,10 @@ Mevcut iki günlük blok/kota koruma ilkesi ve diğer projelere rezerv korunur; 
 GERÇEKLEŞEN:ilkaltıişkorundu,program/görevmatrisihazır,iki gerçek dışgönderim.
 BEKLEYEN:nihaiteslim veMASTERkabulü,APIgirişi,temadosyasıgirdileri,gerçekuygulama/bağımsızkabul.
 PLANLANAN:kalanpaketler ve30Kasım–2Aralıkkapanışhedefleri.
+
+## Güncel teslim/kontrol eki — 29.11.2026 | 18:20 TSİ
+GERÇEKLEŞEN:İki operatör ALINDI ve nihai ilk teslim verdi. DeepSeek'in ilk gerekçesi resmi wp_schedule_event kaynağına aykırıydı; MASTER geri gönderdi, DeepSeek iddiasını ve diffini geri çekti. Yorumdan ibaret test iskeleti gerçektest sayılmadı; hiçbir yeni kod uygulanmadı. Kalan eşzamanlılık sınırı için gerçekWPentegrasyon kanıtı gerekiyor.
+Gemini12TR/5ENsayfaya doğrudan erişemedi;MASTER224/2753/EN1714görünürmetinlerini tarayıcıdan sağlayınca üçsayfa karşılaştırmasını teslim etti. Liste/şablon farkı var;buüçsayfa üzerinden bütün13kayıt için kabul verilmedi. Diğer11TRkaynak girdisi sonraki paket.
+MASTER native Polylang readback:EN1714 zaten **TR630** ile bağlıdır.224/2753'e EN1714 taşınmayacak. Gemini'nin “aktif/eski” etiketi yalnız bu üç metinden kesinrota kararı sayılmadı. Gerçekilk listekorundu; yanlışçiftkurmakvegereksizyenidençeviri engellendi.
+BEKLEYEN:Geminigörselkod için4günceltemadosyası;dil/hizmet devamı için diğer11TRgörünürmetni;haber konfigürasyonu ve entegrasyon/bağımsızkabul.
+Kanıt:[Gerçek alımlar,teslimler,MASTERdüzeltmesi](dispatch/RECEIPTS-20261129.json).
