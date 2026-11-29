@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-11-29T12:38:17+03:00",
+  "updated_at": "2026-11-29T17:46:00+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -1704,7 +1704,7 @@
       "title": "Web sitesi — haber, TR/EN, SEO ve kullanım eksiklerinin giderilmesi",
       "owner": "WORK MASTER/root current conversation",
       "status": "checkpointed",
-      "last_checkpoint": "2026-11-29T12:38:17+03:00",
+      "last_checkpoint": "2026-11-29T17:46:00+03:00",
       "completed_units": [
         "founder-website-only-scope-recorded",
         "package001-live-server-logs-and-publication-boundary-checked",
@@ -1730,9 +1730,12 @@
         "day1-block2-native-cron-option-news-hook-absent-confirmed-select-only",
         "day1-block2-polylang59-published-tr-without-published-en-list-captured",
         "day2-block1-package004-combined-news-only-recovery-candidate",
-        "day2-block1-package004-real-php8428-eight-isolated-scenarios-two-syntax-pass"
+        "day2-block1-package004-real-php8428-eight-isolated-scenarios-two-syntax-pass",
+        "day2-block2-active-scheduler-exact-baseline-sha-match",
+        "day2-block2-openai-option-missing-and-news-cron-absent-select-confirmed",
+        "day2-block2-59-items-six-class-triage-and-four-existing-canonical-pairs"
       ],
-      "next_step": "When existing authorized active-source reading becomes available, pin today's active Scheduler hash and obtain redacted current provider-health evidence before candidate integration review. Do not retry unchanged Browser/SSH/offline barriers. Package004 remains isolated and undeployed; WordPress concurrency/staging, independent WATCHDOG and existing founder live-approval boundaries still apply. Then classify current59 before any new translation.",
+      "next_step": "Provider credential blocker is now concrete: active SettingsManager reads oldies_social_openai_api_key, exact DB option row count0; news cron occurrence0. Existing key must be securely configured through intended WP settings (never in chat; no cross-project credential copying). Fresh Scheduler hash d20ede9f243f23795f44dd0049610d643a60f46f6990c5fe1ad09cb600fc93cf equals baseline. Then bounded staging/concurrency and independent WATCHDOG review before any critical live change under existing authority. Day2 normal2 blocks used. 59 records classified; 4 duplicate TR records already have other valid published pairs and1 existing EN draft: no new translation for these. Remaining54 require editorial/route/source reconciliation; no claim that54 new translations are authorized.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PACKAGE-001.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/48",
@@ -1746,7 +1749,9 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-1-BLOCK-2.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day1/block2-evidence.json",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-1.md",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/tree/87db3b538ddf38fc500cd92d40646d4c821c53af/work-output/website-only-20261128/package004"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/tree/87db3b538ddf38fc500cd92d40646d4c821c53af/work-output/website-only-20261128/package004",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-2.md",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day2/block2-evidence.json"
       ],
       "scope": [
         "website",
@@ -1797,7 +1802,7 @@
         }
       },
       "quota_policy": "10–20 minute targeted packages; reuse evidence; no broad repeat crawl; no new paid tools; current remaining quota not measurable",
-      "acceptance": "Package004: real PHP isolated tests only. No live scheduler repair, fresh source/provider health, visitor outcome, continuity or independent WATCHDOG acceptance.",
+      "acceptance": "Fresh active source matches archived baseline; current provider option missing and cron absent. Translation triage only; no live repair, runtime provider call, WordPress integration, operational or independent WATCHDOG acceptance.",
       "resource_plan": {
         "recorded_at": "2026-11-28T11:51:09+03:00",
         "target_dates": [
@@ -1817,22 +1822,28 @@
       },
       "daily_execution": {
         "date": "2026-11-29",
-        "block": 1,
+        "block": 2,
         "status": "checkpointed",
-        "started_at": "2026-11-29T12:33:37+03:00",
-        "checkpoint_at": "2026-11-29T12:38:17+03:00",
-        "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-1.md",
-        "package": "004 combined isolated news recovery candidate",
+        "started_at": "2026-11-29T17:35:00+03:00",
+        "checkpoint_at": "2026-11-29T17:46:00+03:00",
+        "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-2.md",
         "live_changes": [],
         "draft_changes": [],
         "new_automation_created": false,
-        "php_fixture_pass": 8,
-        "php_syntax_pass": 2,
+        "fresh_source_match": true,
+        "provider_key_database_record_missing": true,
+        "news_cron_occurrences": 0,
+        "translation_groups": {
+          "NAVIGATION_SERVICE_POLICY_RECONCILE": 12,
+          "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION": 27,
+          "DUPLICATE_TR_EXISTING_PUBLISHED_PAIR": 4,
+          "SERVICE_QUIZ_TR_PAGE_BILINGUAL_PRODUCT": 1,
+          "LEGACY_POST_EDITORIAL_RECONCILE": 14,
+          "EXISTING_EN_DRAFT": 1
+        },
         "live_news_repaired": false,
         "visitor_acceptance": false,
-        "blocks_found_today_before_run": 0,
         "max_daily_blocks": 2,
-        "budget_minutes_per_run": 15,
         "remaining_work_quota_measured": false
       },
       "daily_work_automation": {
@@ -1878,9 +1889,29 @@
           "php_syntax_pass": 4,
           "news_hook_exists": false,
           "live_news_repaired": false
+        },
+        {
+          "date": "2026-11-29",
+          "block": 1,
+          "status": "checkpointed",
+          "started_at": "2026-11-29T12:33:37+03:00",
+          "checkpoint_at": "2026-11-29T12:38:17+03:00",
+          "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-1.md",
+          "package": "004 combined isolated news recovery candidate",
+          "live_changes": [],
+          "draft_changes": [],
+          "new_automation_created": false,
+          "php_fixture_pass": 8,
+          "php_syntax_pass": 2,
+          "live_news_repaired": false,
+          "visitor_acceptance": false,
+          "blocks_found_today_before_run": 0,
+          "max_daily_blocks": 2,
+          "budget_minutes_per_run": 15,
+          "remaining_work_quota_measured": false
         }
       ],
-      "note": "29 Nov 12:38 TSİ: one bounded website package prepared/tested, not operational acceptance. Browser connector returned Unknown tool; no fresh live source/provider readback. Existing local PHP available; no new infrastructure or calls to provider. Archived baseline explicitly retained. Earlier live content repairs and full native pairs not repeated."
+      "note": "29 Nov 17:46 TSİ: Browser direct exact editor URL worked; previous unknown-tool/source barrier no longer current. Generic clicks returned same page but direct observed/known routes worked. Safe phpMyAdmin SELECT confirms missing key option and cron event. Four canonical TR/EN artist pairs confirmed without changing existing relationships. Full report and evidence persisted. No production writes or provider costs."
     }
   ],
   "last_status_audit": {
