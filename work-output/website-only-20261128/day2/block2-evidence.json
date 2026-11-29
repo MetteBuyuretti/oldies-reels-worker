@@ -1,0 +1,670 @@
+{
+  "recorded_at": "2026-11-29T17:45:00+03:00",
+  "owner": "WORK MASTER/root current conversation",
+  "scope": "website only; Day2 Block2",
+  "live_scheduler": {
+    "path": "oldies-instagram-reconnect-175/src/Cron/Scheduler.php",
+    "sha256": "d20ede9f243f23795f44dd0049610d643a60f46f6990c5fe1ad09cb600fc93cf",
+    "bytes": 19879,
+    "equals_archived_baseline": true,
+    "method": "Authenticated plugin-editor textbox exact value; no save"
+  },
+  "provider_configuration": {
+    "getter": "SettingsManager::getOpenAiApiKey",
+    "option": "oldies_social_openai_api_key",
+    "getter_uses_env_fallback": false,
+    "db_option_rows": 0,
+    "conclusion": "Required configured database key absent; no secret read; no provider request made; runtime validity/billing not tested",
+    "safe_select_result": "[\"check_name\\n\\t\\nresult\\n\\t\\n\\nopenai_key_rows\\n\\t\\n0\\n\\n\\nnews_cron_occurrences\\n\\t\\n0.0000\\n\\n\\nstored_oldies_news_auto_publish\\n\\t\\n0\\n\\n\\nstored_oldies_news_monitoring_enabled\\n\\t\\n1\"]"
+  },
+  "news_panel": {
+    "monitoring": true,
+    "auto_publish": false,
+    "articles": 173,
+    "verified": 0,
+    "last_scan_displayed": "18:10:55 22.09.2026",
+    "fresh_cron_occurrences": 0
+  },
+  "translation_inventory": {
+    "prior_exact_id_list_captured_at": "2026-11-28T12:31:00+03:00",
+    "fresh_counts": {
+      "page": 44,
+      "post": 15,
+      "total": 59
+    },
+    "fresh_count_result": "[\"post_type\\n\\t\\nmissing_count\\n\\t\\nmissing_ids\\n\\t\\n\\npage\\n\\t\\n44\\n\\t\\n155,204,221,224,459,488,818,908,917,987,1101,1103,...\\n\\n\\npost\\n\\t\\n15\\n\\t\\n1,172,279,283,303,321,353,412,414,418,420,422,428,...\"]",
+    "limitation": "fresh GROUP_CONCAT IDs display truncated; exact59 ID list reused from prior checkpoint; page metadata snapshot not re-crawled",
+    "groups": {
+      "NAVIGATION_SERVICE_POLICY_RECONCILE": 12,
+      "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION": 27,
+      "DUPLICATE_TR_EXISTING_PUBLISHED_PAIR": 4,
+      "SERVICE_QUIZ_TR_PAGE_BILINGUAL_PRODUCT": 1,
+      "LEGACY_POST_EDITORIAL_RECONCILE": 14,
+      "EXISTING_EN_DRAFT": 1
+    },
+    "items": [
+      {
+        "id": 155,
+        "type": "page",
+        "title": "1980&#8217;ler",
+        "url": "https://oldiesradyo.com/1980ler/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 204,
+        "type": "page",
+        "title": "Oldies Radyo Canlı",
+        "url": "https://oldiesradyo.com/oldies-radyo-canli/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 221,
+        "type": "page",
+        "title": "Aktiviteler",
+        "url": "https://oldiesradyo.com/oldies-organizasyonlar/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 224,
+        "type": "page",
+        "title": "Yeni Haberler",
+        "url": "https://oldiesradyo.com/yeni-haberler/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 459,
+        "type": "page",
+        "title": "Radyo Podcastler",
+        "url": "https://oldiesradyo.com/radyo-podcastler/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 488,
+        "type": "page",
+        "title": "Radyo Canlı Yayın",
+        "url": "https://oldiesradyo.com/radyo-canli-yayin/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 818,
+        "type": "page",
+        "title": "Radyo Instagram",
+        "url": "https://oldiesradyo.com/radyo-instagram/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 908,
+        "type": "page",
+        "title": "The Rolling Stones Yeni Albümü Foreign Tongues ile İngiltere’de Zirvede!",
+        "url": "https://oldiesradyo.com/rolling-stones-foreign-tongues-ingiltere-bir-numara/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 917,
+        "type": "page",
+        "title": "Bon Jovi’den Madison Square Garden’da Yedi Yıl Sonra Bir İlk",
+        "url": "https://oldiesradyo.com/bon-jovi-msg-always-bed-of-roses-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 987,
+        "type": "page",
+        "title": "Paul McCartney Kariyerinde Bir İlk: İlk Mercury Prize Adaylığı",
+        "url": "https://oldiesradyo.com/paul-mccartney-ilk-mercury-prize-adayligi-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1101,
+        "type": "page",
+        "title": "Whitney Houston’ın İlk Resmî Barbie Bebeği Tanıtıldı",
+        "url": "https://oldiesradyo.com/whitney-houston-wh1tney-barbie-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1103,
+        "type": "page",
+        "title": "New Radicals 28 Yıl Sonra Yeni Şarkıyla Döndü",
+        "url": "https://oldiesradyo.com/new-radicals-28-yil-sonra-yeni-sarki/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1105,
+        "type": "page",
+        "title": "Elvis Week 2026 Graceland’da Candlelight Vigil ile Tamamlandı",
+        "url": "https://oldiesradyo.com/elvis-week-2026-graceland-basladi/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1107,
+        "type": "page",
+        "title": "Madonna ve Kylie Minogue “Love Sensation” ile UK Top 10’da",
+        "url": "https://oldiesradyo.com/madonna-kylie-minogue-love-sensation/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1109,
+        "type": "page",
+        "title": "Stevie Nicks ve Lindsey Buckingham Arasındaki Buzlar Eridi",
+        "url": "https://oldiesradyo.com/stevie-nicks-lindsey-buckingham-barisma/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1111,
+        "type": "page",
+        "title": "Jethro Tull 14 Kasım’da İstanbul’da",
+        "url": "https://oldiesradyo.com/jethro-tull-istanbul-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1113,
+        "type": "page",
+        "title": "Ağustos 2026’dan Oldies Music Haberleri",
+        "url": "https://oldiesradyo.com/agustos-2026-oldies-music-haberleri/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1125,
+        "type": "page",
+        "title": "Instagram’dan Gelenler",
+        "url": "https://oldiesradyo.com/instagramdan-gelenler/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1149,
+        "type": "page",
+        "title": "Oldies Radyo Android Uygulaması",
+        "url": "https://oldiesradyo.com/android-uygulamasi/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1193,
+        "type": "page",
+        "title": "Kim Wilde — 1980’ler Kariyeri",
+        "url": "https://oldiesradyo.com/1980lar/kim-wilde-2/",
+        "group": "DUPLICATE_TR_EXISTING_PUBLISHED_PAIR",
+        "next": "Mevcut doğru TR/EN çiftini koru; eski kopyanın canonical/yönlendirme çözümünü ayrı uygula. Yeni çeviri yok.",
+        "evidence": {
+          "tr": 3518,
+          "en": 2454
+        },
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1195,
+        "type": "page",
+        "title": "Kylie Minogue — 1980’ler Kariyeri",
+        "url": "https://oldiesradyo.com/1980lar/kylie-minogue-2/",
+        "group": "DUPLICATE_TR_EXISTING_PUBLISHED_PAIR",
+        "next": "Mevcut doğru TR/EN çiftini koru; eski kopyanın canonical/yönlendirme çözümünü ayrı uygula. Yeni çeviri yok.",
+        "evidence": {
+          "tr": 3519,
+          "en": 2455
+        },
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1210,
+        "type": "page",
+        "title": "Bon Jovi — 1980’ler Kariyeri",
+        "url": "https://oldiesradyo.com/1980lar/bon-jovi-2/",
+        "group": "DUPLICATE_TR_EXISTING_PUBLISHED_PAIR",
+        "next": "Mevcut doğru TR/EN çiftini koru; eski kopyanın canonical/yönlendirme çözümünü ayrı uygula. Yeni çeviri yok.",
+        "evidence": {
+          "tr": 3520,
+          "en": 2467
+        },
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1235,
+        "type": "page",
+        "title": "Radiohead — 1990’lar Kariyeri",
+        "url": "https://oldiesradyo.com/1990lar/radiohead-2/",
+        "group": "DUPLICATE_TR_EXISTING_PUBLISHED_PAIR",
+        "next": "Mevcut doğru TR/EN çiftini koru; eski kopyanın canonical/yönlendirme çözümünü ayrı uygula. Yeni çeviri yok.",
+        "evidence": {
+          "tr": 3521,
+          "en": 2489
+        },
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1392,
+        "type": "page",
+        "title": "Oldies Radyo iPhone Uygulaması",
+        "url": "https://oldiesradyo.com/iphone-uygulamasi/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1394,
+        "type": "page",
+        "title": "ZZ Top Davulcusu Frank Beard Hayatını Kaybetti",
+        "url": "https://oldiesradyo.com/frank-beard-zz-top-hayatini-kaybetti/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1396,
+        "type": "page",
+        "title": "Rod Stewart Kalp Operasyonu Sonrası Konserlerine Ara Verdi",
+        "url": "https://oldiesradyo.com/rod-stewart-kalp-operasyonu-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1398,
+        "type": "page",
+        "title": "Ritchie Blackmore 33 Yıl Sonra Deep Purple ile Aynı Sahnede",
+        "url": "https://oldiesradyo.com/ritchie-blackmore-deep-purple-33-yil-sonra/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1401,
+        "type": "page",
+        "title": "Céline Dion Altı Yıl Sonra İlk Tam Konseriyle Sahneye Döndü",
+        "url": "https://oldiesradyo.com/celine-dion-paris-sahne-donusu-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1403,
+        "type": "page",
+        "title": "Earth, Wind &#038; Fire Davulcusu John Paris’in Sağlık Durumu Ciddi",
+        "url": "https://oldiesradyo.com/john-paris-earth-wind-fire-saglik-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1405,
+        "type": "page",
+        "title": "Journey Son ABD Turne Bölümüne Hazırlanıyor",
+        "url": "https://oldiesradyo.com/journey-final-frontier-son-turne-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1407,
+        "type": "page",
+        "title": "The Beatles Filmleri İçin Abbey Road Sahnesi Çekildi",
+        "url": "https://oldiesradyo.com/beatles-filmleri-abbey-road-2028/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1409,
+        "type": "page",
+        "title": "Axl Rose Çene Rahatsızlığına Rağmen Üç Saatlik Konser Verdi",
+        "url": "https://oldiesradyo.com/axl-rose-tmj-metlife-konseri-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1411,
+        "type": "page",
+        "title": "Courtney Love Uzun Zamandır Beklenen Albümünü Tamamladı",
+        "url": "https://oldiesradyo.com/courtney-love-yeni-albumu-tamamladi-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1413,
+        "type": "page",
+        "title": "Sheryl Crow Yedi Şarkılık “Pick You Up” Albümünü Duyurdu",
+        "url": "https://oldiesradyo.com/sheryl-crow-pick-you-up-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1415,
+        "type": "page",
+        "title": "Erykah Badu ve The Alchemist Ortak Albüm Yayımlıyor",
+        "url": "https://oldiesradyo.com/erykah-badu-alchemist-ortak-album-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1417,
+        "type": "page",
+        "title": "Hollywood Vampires Üç Yıl Sonra Döndü; Ronnie Wood Sahneye Çıktı",
+        "url": "https://oldiesradyo.com/hollywood-vampires-ronnie-wood-londra-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1419,
+        "type": "page",
+        "title": "Bryan Adams Turnesini Haziran 2027’ye Uzattı",
+        "url": "https://oldiesradyo.com/bryan-adams-turne-2027/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1421,
+        "type": "page",
+        "title": "Madonna 68’inci Yaşını Korfu’da Ailesiyle Kutladı",
+        "url": "https://oldiesradyo.com/madonna-68-yas-korfu-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1423,
+        "type": "page",
+        "title": "Frankie Valli: “Emekli Olmadım, Sağlığıma Odaklanıyorum”",
+        "url": "https://oldiesradyo.com/frankie-valli-emeklilik-aciklamasi-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1425,
+        "type": "page",
+        "title": "Bonnie Tyler Swansea’da Son Yolculuğuna Uğurlandı",
+        "url": "https://oldiesradyo.com/bonnie-tyler-swansea-anma-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1429,
+        "type": "page",
+        "title": "Yoko Ono’nun Müziği Los Angeles’ta “Yoko Only” Gecesiyle Kutlandı",
+        "url": "https://oldiesradyo.com/yoko-ono-yoko-only-konseri-2026/",
+        "group": "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION",
+        "next": "Eski haber iddialarını yabancı kaynakta doğrula; mevcut aylık arşivle karşılaştır; otomatik yeni çeviri/yayın yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1632,
+        "type": "page",
+        "title": "Gizlilik Politikası",
+        "url": "https://oldiesradyo.com/gizlilik-politikasi/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 2753,
+        "type": "page",
+        "title": "Yeni Haberler",
+        "url": "https://oldiesradyo.com/yeni-haberler-2/",
+        "group": "NAVIGATION_SERVICE_POLICY_RECONCILE",
+        "next": "Aktif menü/rota/benzer EN hizmet sayfasıyla karşılaştır; başlıktan otomatik eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 4548,
+        "type": "page",
+        "title": "Müzik Tarihi Quiz — 25 Soru, TR/EN Pilot",
+        "url": "https://oldiesradyo.com/muzik-tarihi-quiz/",
+        "group": "SERVICE_QUIZ_TR_PAGE_BILINGUAL_PRODUCT",
+        "next": "Sayfanın kendisi TR; ürünün TR/EN olması sayfa çevirisini kanıtlamaz. EN hizmet sayfası kapsamını uzlaştır.",
+        "evidence": {
+          "content_checked": true
+        },
+        "metadata_source": "2026-11-28 published-page snapshot"
+      },
+      {
+        "id": 1,
+        "type": "post",
+        "title": "Oldies Radyo",
+        "url": "https://oldiesradyo.com/2016/02/25/oldies-radyo-hakkinda/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 172,
+        "type": "post",
+        "title": "Bryan Adams&#8217;dan Yeni Konserler Serisi",
+        "url": "https://oldiesradyo.com/2015/01/01/bryan-adams/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 279,
+        "type": "post",
+        "title": "1950&#8217;lerin müziğiyle sallan yuvarlan!",
+        "url": "https://oldiesradyo.com/2015/02/10/1950lerin-muzigiyle-sallan-yuvarlan/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 283,
+        "type": "post",
+        "title": "En güzel 10 eski zaman yıldızı (1940′lar)",
+        "url": "https://oldiesradyo.com/2015/02/25/en-guzel-10-eski-zaman-yildizi-1940%e2%80%b2lar/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 303,
+        "type": "post",
+        "title": "En güzel 10 eski zaman yıldızı (1950′ler)",
+        "url": "https://oldiesradyo.com/2015/03/10/en-guzel-10-eski-zaman-yildizi-1950%e2%80%b2ler/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 321,
+        "type": "post",
+        "title": "Marilyn Monroe ve Bilinmeyen Hayatı",
+        "url": "https://oldiesradyo.com/2015/03/15/marilyn-monroe-ve-bilinmeyen-hayati/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 353,
+        "type": "post",
+        "title": "Mete Buyuran",
+        "url": "https://oldiesradyo.com/2015/01/04/mete-buyuran/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 412,
+        "type": "post",
+        "title": "Elvis Presley Türkiye Fan Kulüp Toplantı ve Gecesi",
+        "url": "https://oldiesradyo.com/2016/02/25/elvis-presley-turkiye-fan-kulup-toplanti-ve-gecesi/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 414,
+        "type": "post",
+        "title": "Oldies Rock Night (Glam &amp; Classic Rock)",
+        "url": "https://oldiesradyo.com/2016/02/25/oldies-rock-night-glam-classic-rock/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 418,
+        "type": "post",
+        "title": "Hakettiği değeri bulamamış bir şarkı: “Sympathy”",
+        "url": "https://oldiesradyo.com/2016/02/25/hakettigi-degeri-bulamamis-bir-sarki-sympathy/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 420,
+        "type": "post",
+        "title": "Bir John Lennon filmi: “Nowhere Boy”",
+        "url": "https://oldiesradyo.com/2016/02/25/bir-john-lennon-filmi-nowhere-boy/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 422,
+        "type": "post",
+        "title": "Özel Chuck Berry Röportajı",
+        "url": "https://oldiesradyo.com/2016/02/25/ozel-chuck-berry-roportaji/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 428,
+        "type": "post",
+        "title": "Oldies Radyo Instagram Hesabımız Aktiftir",
+        "url": "https://oldiesradyo.com/2025/01/15/oldies-radyo-instagram-hesabimiz-aktiftir/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 498,
+        "type": "post",
+        "title": "PAUL MCCARTNEY 60 SENE SONRA HANGİ THE BEATLES ŞARKISINI SÖYLEDİ?",
+        "url": "https://oldiesradyo.com/2025/10/07/paul-mccartney-60-sene-sonra-hangi-the-beatles-sarkisini-soyledi/",
+        "group": "LEGACY_POST_EDITORIAL_RECONCILE",
+        "next": "Eski yazı/haber/etkinlik için güncellik, kaynak ve muhtemel mevcut karşılık kontrolü; başlıktan eşleme yok.",
+        "evidence": null,
+        "metadata_source": "2026-11-29 live posts list"
+      },
+      {
+        "id": 4261,
+        "type": "post",
+        "title": "Lionel Richie Kalp Ritmi Bozukluğu Nedeniyle Başarılı Bir İşlem Geçirdi",
+        "url": "https://oldiesradyo.com/2026/09/24/lionel-richie-kalp-islemi-atriyal-fibrilasyon/",
+        "group": "EXISTING_EN_DRAFT",
+        "next": "EN4974 mevcut; yeniden üretme/yayımlama. Mevcut taslak doğruluk/yayın kararı bekliyor.",
+        "evidence": {
+          "en": 4974,
+          "status": "draft"
+        },
+        "metadata_source": "2026-11-29 live posts list"
+      }
+    ]
+  },
+  "changes": {
+    "production_code": [],
+    "production_content": [],
+    "credentials": [],
+    "provider_calls": 0,
+    "new_schedules": 0
+  },
+  "acceptance": {
+    "technical_candidate": "Historical 8 isolated scenarios PASS; not rerun",
+    "fresh_active_source_match": true,
+    "provider_configured": false,
+    "live_news_repaired": false,
+    "independent_watchdog": false,
+    "operational_pass": false
+  }
+}
