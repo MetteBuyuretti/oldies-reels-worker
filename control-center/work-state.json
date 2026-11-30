@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-11-29T18:20:30+03:00",
+  "updated_at": "2026-11-30T04:26:18+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -1461,17 +1461,19 @@
       "completed_units": [
         "part-001-read-only-discovery-and-design-brief-20261115",
         "part-002-implementation-instruction-20261116",
-        "part-003-live-markup-stylesheet-elvis-and-historical-theme-source-mapping-20261117"
+        "part-003-live-markup-stylesheet-elvis-and-historical-theme-source-mapping-20261117",
+        "part-004-fresh-four-source-baseline-and-gemini-deepseek-card-candidate-20261130"
       ],
-      "last_checkpoint": "2026-11-17T07:02:20.583Z",
-      "next_step": "ALINDI: part-003 canlı DOM/CSS + eski uygulanmış kaynak eşlemesi tamam. #630 eski Gutenberg Query Loop canlı render kaynağı değil; TR/EN news-archive-page/news-card-grid kullanıyor. Kurulu page-muzik-haberleri.php + functions.php oldies_latest_news_items + style.css + inc/ai-english.php güncel hash/yedeklerini oku; eski 25Ekim kaynağı canlıyla eşit varsayma. Ardından haber sayfasıyla sınırlı blur-fill+iki ayrı Elvis kaynağı ve TR/EN dinamik görselli ay banner staging;390px QA. Güncel Bu Ay/Geçmiş Aylar tercihi geçerli. Önceki staging/QA/kurucu canlı kabul sınırı sürer.",
+      "last_checkpoint": "2026-11-30T04:26:18+03:00",
+      "next_step": "30Nov WEB04 candidate is saved in website-only/day3/visual; do not reread/rebuild completed source snapshot or code. First missing: staging PHP lint/render390px+desktop, home regression, real asset load/decode. Preview HTML exists but browser render unverified. Then metadata-based TR/EN monthly banner with Bu Ay/Gecmis Aylar. Required independent WATCHDOG and founder staging/live visual acceptance retained; no live install yet.",
       "note": "15-16 Kas 2026: initial discovery part-001 + implementation plan part-002 git recorded; #43 ve Ana Kumanda #32 yorumları yazıldı. Canlı değişiklik yok. Başka oturumun görevi fiilen aldığı doğrulanmadı.\n17 Kasım 2026 WORK MASTER mevcut oturum: gerçek devam alındı. Canlı tema7.3.7.1, TR630 ve EN1714, Elvis4880/4881 medya4568(1000x1200), ayrıca eski ElvisWeek cover kartı doğrulandı. Live .news-card img240px/mobil220px; 15Kasım Elvis contain+koyu boşluk, eski ElvisWeek cover ayrı. Tema kaynak yolunu eski uygulanmış repo dosyasıyla eşledik. Canlı değişiklik/üretim0.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/43",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/news-visual-refresh-20261115/part-001-intake.md",
         "https://oldiesradyo.com/muzik-haberleri/",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/news-visual-refresh-20261115/part-002-implementation-brief.md",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/news-visual-refresh-20261115/part-003-theme-mapping.md"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/news-visual-refresh-20261115/part-003-theme-mapping.md",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-3-BLOCK-1.md"
       ]
     },
     {
@@ -1704,7 +1706,7 @@
       "title": "Web sitesi — haber, TR/EN, SEO ve kullanım eksiklerinin giderilmesi",
       "owner": "WORK MASTER/root current conversation",
       "status": "checkpointed",
-      "last_checkpoint": "2026-11-29T18:20:30+03:00",
+      "last_checkpoint": "2026-11-30T04:26:18+03:00",
       "completed_units": [
         "founder-website-only-scope-recorded",
         "package001-live-server-logs-and-publication-boundary-checked",
@@ -1737,9 +1739,13 @@
         "founder-original-six-package-program-and-external-delegation-recorded",
         "deepseek-code02-received-delivered-wrong-premise-withdrawn-after-master-review",
         "gemini-triage03-received-delivered-three-page-source-supplement",
-        "master-native-tr630-en1714-pair-confirmed-protected"
+        "master-native-tr630-en1714-pair-confirmed-protected",
+        "day3-four-active-theme-sources-pinned-with-exact-hashes",
+        "day3-gemini-pro-visual01-received-delivered-two-file-candidate",
+        "day3-deepseek-visual01-received-delivered-master-fix-for-protected-elvis",
+        "day3-six-real-story-preview-fixture-built-not-render-verified"
       ],
-      "next_step": "Follow six-package PROGRAM-AND-DELEGATION-20261129.md under founder4–5day target. Gemini long-content/theme code: supply remaining11TR visitor texts and4current theme source files once; native TR630/EN1714 already paired, do not pair EN1714 to224/2753. DeepSeek corrected review delivered, first suggested patch withdrawn; no code accepted/deployed. News key still requires safe intended-site configuration, then bounded real WP concurrency/staging and independent WATCHDOG under existing live authority. Independent language/visual work proceeds without key. No redo of previous tests/crawls/complete translations.",
+      "next_step": "Use DAY-3-BLOCK-1.md saved WEB04 two-file candidate and six-story preview. First missing step: permitted staging PHP lint/render390px+desktop and homepage regression; source collection/generation not to be repeated. data-URL browser preview was security-rejected and not bypassed; render unverified. Monthly metadata-based TR/EN Bu Ay/Gecmis Aylar banner remains separate next phase. Preserve current news key/concurrency blocker and other five original work packages. Independent WATCHDOG and founder visual/live approval remain required; no premature approval request.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PACKAGE-001.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/48",
@@ -1758,7 +1764,8 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day2/block2-evidence.json",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/SCOPE-AND-TIMELINE-CORRECTION-20261129.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PROGRAM-AND-DELEGATION-20261129.md",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/dispatch/RECEIPTS-20261129.json"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/dispatch/RECEIPTS-20261129.json",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-3-BLOCK-1.md"
       ],
       "scope": [
         "website",
@@ -1796,7 +1803,16 @@
           "php_runtime_tests": "MASTER executed official PHP8.4.28: four syntax and six isolated fixture scenarios PASS",
           "site_write_permission": false,
           "master_fact_acceptance": "main sections complete; two deliberate editorial differences noted, no independent historical fact PASS",
-          "next_step": "Master to supply remaining11TR visitor texts and4current theme files for long editorial/theme-code preparation; preserve TR630/EN1714 existing pair"
+          "next_step": "Master to supply remaining11TR visitor texts and4current theme files for long editorial/theme-code preparation; preserve TR630/EN1714 existing pair",
+          "visual_task": {
+            "id": "WEB-GEM-VISUAL-20261130-01",
+            "status": "received_delivered",
+            "expected_ai_pro_account_verified_before_send": true,
+            "source_inputs": "four fresh live theme source snapshots; template/helper/CSS/routing relevant excerpts",
+            "delivered": "two-file scoped news-card candidate",
+            "master_changes": "decorative img with empty ALT; bounded focal allowlist; protected two Elvis assets after optional filters",
+            "live_write": false
+          }
         },
         "watchdog": {
           "status": "independent_receipt_pending"
@@ -1809,7 +1825,14 @@
           "scope_correction": "Baseline init already registers recurrence every request; conditional-filter criticism not accepted as stated",
           "previous_status_preserved": "received_delivered_master_triaged",
           "new_diff_accepted": false,
-          "next_step": "Bounded real WP concurrency integration evidence; do not apply withdrawn readback-only patch"
+          "next_step": "Bounded real WP concurrency integration evidence; do not apply withdrawn readback-only patch",
+          "visual_task": {
+            "id": "WEB-DS-VISUAL-20261130-01",
+            "status": "received_delivered_master_triaged",
+            "url": "https://chat.deepseek.com/a/chat/s/41ebfc19-7f19-40e7-9fef-92c12491c771",
+            "independent_watchdog": false,
+            "master_acceptance": "Elvis filter-order concern fixed; helper image_mode exists in captured source; no executed PHP/browser test"
+          }
         }
       },
       "quota_policy": "10–20 minute targeted packages; reuse evidence; no broad repeat crawl; no new paid tools; current remaining quota not measurable",
@@ -1832,28 +1855,26 @@
         "plan_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/BALANCED-TWO-DAY-PLAN.md"
       },
       "daily_execution": {
-        "date": "2026-11-29",
-        "block": 2,
+        "date": "2026-11-30",
+        "block": 1,
         "status": "checkpointed",
-        "started_at": "2026-11-29T17:35:00+03:00",
-        "checkpoint_at": "2026-11-29T17:46:00+03:00",
-        "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-2.md",
+        "started_at": "2026-11-30T04:12:00+03:00",
+        "checkpoint_at": "2026-11-30T04:26:18+03:00",
+        "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-3-BLOCK-1.md",
+        "package": "WEB04 news-card candidate and six-real-story preview fixture",
         "live_changes": [],
         "draft_changes": [],
         "new_automation_created": false,
-        "fresh_source_match": true,
-        "provider_key_database_record_missing": true,
-        "news_cron_occurrences": 0,
-        "translation_groups": {
-          "NAVIGATION_SERVICE_POLICY_RECONCILE": 12,
-          "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION": 27,
-          "DUPLICATE_TR_EXISTING_PUBLISHED_PAIR": 4,
-          "SERVICE_QUIZ_TR_PAGE_BILINGUAL_PRODUCT": 1,
-          "LEGACY_POST_EDITORIAL_RECONCILE": 14,
-          "EXISTING_EN_DRAFT": 1
-        },
+        "gemini_task_received_delivered": true,
+        "deepseek_task_received_delivered": true,
+        "static_source_checks": 6,
+        "php_runtime_executed": false,
+        "browser_render_verified": false,
+        "wordpress_staging_executed": false,
+        "independent_watchdog_acceptance": false,
         "live_news_repaired": false,
         "visitor_acceptance": false,
+        "founder_extra_work_requested": true,
         "max_daily_blocks": 2,
         "remaining_work_quota_measured": false
       },
@@ -1920,9 +1941,35 @@
           "max_daily_blocks": 2,
           "budget_minutes_per_run": 15,
           "remaining_work_quota_measured": false
+        },
+        {
+          "date": "2026-11-29",
+          "block": 2,
+          "status": "checkpointed",
+          "started_at": "2026-11-29T17:35:00+03:00",
+          "checkpoint_at": "2026-11-29T17:46:00+03:00",
+          "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-2-BLOCK-2.md",
+          "live_changes": [],
+          "draft_changes": [],
+          "new_automation_created": false,
+          "fresh_source_match": true,
+          "provider_key_database_record_missing": true,
+          "news_cron_occurrences": 0,
+          "translation_groups": {
+            "NAVIGATION_SERVICE_POLICY_RECONCILE": 12,
+            "ARCHIVE_NEWS_PAGE_FACT_CHECK_BEFORE_TRANSLATION": 27,
+            "DUPLICATE_TR_EXISTING_PUBLISHED_PAIR": 4,
+            "SERVICE_QUIZ_TR_PAGE_BILINGUAL_PRODUCT": 1,
+            "LEGACY_POST_EDITORIAL_RECONCILE": 14,
+            "EXISTING_EN_DRAFT": 1
+          },
+          "live_news_repaired": false,
+          "visitor_acceptance": false,
+          "max_daily_blocks": 2,
+          "remaining_work_quota_measured": false
         }
       ],
-      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.",
+      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.\n30Nov04:26TSI: founder requested extra work; four live theme sources snapshotted, actual Gemini Pro code and DeepSeek review delivered; MASTER adjusted both Elvis sources and persisted candidate+preview. Static-only; runtime/render/staging/live acceptance not claimed.",
       "timeline_assessment": {
         "recorded_at": "2026-11-29T18:08:00+03:00",
         "previous_3_to_4_week_estimate": "withdrawn_unsupported_assumed_throughput",
@@ -2099,7 +2146,7 @@
       "on_mismatch": "STOP; do not send, change account, duplicate task or assume paid plan",
       "site_write_permission": false,
       "automatic_enforcement": "Operator pre-send verification rule; no extension/software-level routing guard installed",
-      "last_successful_verified_submission_at": "2026-11-28T11:44:42+03:00"
+      "last_successful_verified_submission_at": "2026-11-30T04:16:00+03:00"
     }
   }
 }
