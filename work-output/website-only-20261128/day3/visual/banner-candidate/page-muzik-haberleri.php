@@ -94,6 +94,7 @@ $resolve_monthly_banner = static function (array $item, bool $is_en): array {
     ];
     $normalize = static function (string $value): string {
         $lower = function_exists('mb_strtolower') ? mb_strtolower($value, 'UTF-8') : strtolower($value);
+        $lower = str_replace("\u{0307}", '', $lower);
         return strtr($lower, ['ş' => 's', 'ğ' => 'g', 'ü' => 'u', 'ö' => 'o', 'ç' => 'c', 'ı' => 'i', 'İ' => 'i']);
     };
 
@@ -257,28 +258,3 @@ $media_render_index = 0;
                         $load_attrs = $is_first ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
                         $media_render_index++;
                     ?>
-                        <article class="news-card">
-                            <a href="<?php echo esc_url($item['url']); ?>">
-                                <figure class="news-card-media <?php echo $media['is_blurfill'] ? 'is-blurfill' : 'is-cover'; ?>" style="--news-focal:<?php echo esc_attr($media['focal']); ?>">
-                                    <?php if ($media['is_blurfill']): ?>
-                                        <img class="news-card-media-bg" aria-hidden="true" alt="" loading="lazy" decoding="async" src="<?php echo esc_url($media['url']); ?>">
-                                    <?php endif; ?>
-                                    <img class="news-card-media-img" <?php echo $load_attrs; ?> decoding="async" src="<?php echo esc_url($media['url']); ?>" alt="<?php echo esc_attr($item['alt']); ?>">
-                                </figure>
-                                <div>
-                                    <span><?php echo esc_html($item['date'] . ' • ' . $news_section[1]); ?></span>
-                                    <h3><?php echo esc_html($item['title']); ?></h3>
-                                    <p><?php echo esc_html($item['excerpt']); ?></p>
-                                    <b><?php echo $news_en ? 'Read the story →' : 'Haberi oku →'; ?></b>
-                                </div>
-                            </a>
-                        </article>
-                    <?php endforeach; else: ?>
-                        <p><?php echo esc_html($news_section[4]); ?></p>
-                    <?php endif; ?>
-                </div>
-            </div>
-        </section>
-    <?php endforeach; ?>
-</main>
-<?php get_footer(); ?>
