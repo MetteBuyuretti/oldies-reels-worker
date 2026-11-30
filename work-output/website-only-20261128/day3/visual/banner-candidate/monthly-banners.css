@@ -10,7 +10,7 @@
 .news-archive-page .news-monthly-media.is-blurfill img.news-monthly-media-img{object-fit:contain;object-position:var(--news-focal,center center)}
 .news-archive-page .news-monthly-body{padding:22px;display:flex;flex-direction:column;gap:10px}
 .news-archive-page .news-monthly-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
-.news-archive-page .news-monthly-badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#5c1824;border:1px solid rgba(200,164,93,.55);color:#f4efe6;font-size:12px;font-weight:800;letter-spacing:.03em}
+.news-archive-page .news-monthly-badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#5c1824;border:1px solid rgba(200,164,93,.55);color:#f4efe6;font-size:14px;font-weight:800;letter-spacing:.03em}
 .news-archive-page .news-monthly-kicker{color:#c8a45d;font-size:11px;font-weight:800;letter-spacing:.08em}
 .news-archive-page .news-monthly-card h3{font:700 clamp(22px,2.2vw,28px)/1.12 'Playfair Display',serif;color:#f4efe6;margin:0;overflow-wrap:anywhere}
 .news-archive-page .news-monthly-card p{color:var(--muted);font-size:14px;line-height:1.55;margin:0;overflow-wrap:anywhere}
