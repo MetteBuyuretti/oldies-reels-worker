@@ -90,7 +90,8 @@ $focal_pattern = '/^(?:(?:left|center|right) (?:top|center|bottom)|(?:100|[0-9]{
                         $media_mode  = (($item['image_mode'] ?? 'contain') === 'cover') ? 'cover' : 'contain';
                         // These two verified assets need an uncropped foreground in either language.
                         $asset_path = (string) wp_parse_url((string) ($item['image'] ?? ''), PHP_URL_PATH);
-                        if (in_array(basename($asset_path), ['oldies-en-elvis-presley-archive.webp', 'elvis-week-2026.webp'], true)) {
+                        $is_protected_asset = in_array(basename($asset_path), ['oldies-en-elvis-presley-archive.webp', 'elvis-week-2026.webp'], true);
+                        if ($is_protected_asset) {
                             $media_mode = 'contain';
                         }
                         $media_focal = ($media_mode === 'cover') ? 'center 20%' : 'center center';
@@ -107,6 +108,11 @@ $focal_pattern = '/^(?:(?:left|center|right) (?:top|center|bottom)|(?:100|[0-9]{
                         $media_mode   = (is_array($media_config) && ($media_config['mode'] ?? '') === 'cover') ? 'cover' : 'contain';
                         $raw_focal    = is_array($media_config) ? trim((string)($media_config['focal'] ?? '')) : '';
                         $media_focal  = preg_match($focal_pattern, $raw_focal) ? $raw_focal : ($media_mode === 'cover' ? 'center 20%' : 'center center');
+                        // Preserve founder-required no-crop behavior after optional filters too.
+                        if ($is_protected_asset) {
+                            $media_mode = 'contain';
+                            $media_focal = 'center center';
+                        }
                         $is_blurfill  = ($media_mode !== 'cover');
                         $media_url    = (string)($item['image'] ?? '');
                     ?>
