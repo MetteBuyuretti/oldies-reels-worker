@@ -1,0 +1,48 @@
+{
+  "recorded_at": "2026-11-30T04:25:28.163790+03:00",
+  "checks": {
+    "news_query_options_preserved": true,
+    "native_news_helper_retained": true,
+    "both_elvis_asset_names_present": true,
+    "decorative_image_hidden_and_empty_alt": true,
+    "css_selectors_news_scoped": true,
+    "ratio_4_3": true
+  },
+  "files": {
+    "baseline/functions.php": {
+      "bytes": 72996,
+      "sha256": "391cb15a58186c5a2d3816ea5d82f22a97aafdd96036dbf1460c2f728e5b8fee"
+    },
+    "baseline/inc/ai-english.php": {
+      "bytes": 42908,
+      "sha256": "915bcf2059b725fc987d2fbe36d5f105b28774b86a2242ea9b0254103567fe7e"
+    },
+    "baseline/page-muzik-haberleri.php": {
+      "bytes": 3689,
+      "sha256": "d51b6abdd7c93eda07086e54cfc8393d30990b728937583177734b914b56fdda"
+    },
+    "baseline/style.css": {
+      "bytes": 199408,
+      "sha256": "88ba2f42e9b8cc76afcab24f46d072345f0291f7ff385a32f2f9962389719394"
+    },
+    "candidate/news-cards.css": {
+      "bytes": 1420,
+      "sha256": "c658074906f12fa504b0f994324979684d0b67d8072815455b23d20bb112903a"
+    },
+    "candidate/page-muzik-haberleri.php": {
+      "bytes": 8773,
+      "sha256": "f14fa2b73cc02247a51ea27eaf7c2d576804d0409fcccfacc8c11588eddc3a61"
+    },
+    "preview.html": {
+      "bytes": 205639,
+      "sha256": "46901da828c8fdee8e7c7e6a5869410453ea0a4f2eedf8640c2d07d94f6a0f25"
+    }
+  },
+  "limitations": {
+    "php_runtime_executed": false,
+    "wordpress_staging_executed": false,
+    "browser_render_verified": false,
+    "watchdog_acceptance": false,
+    "live_site_changed": false
+  }
+}
