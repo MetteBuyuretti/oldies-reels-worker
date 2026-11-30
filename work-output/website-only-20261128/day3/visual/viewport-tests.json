@@ -1,0 +1,172 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-11-30T06:40:00+03:00",
+  "environment": "authenticated native WordPress private preview; production theme; candidate component only",
+  "preview_pages": {
+    "tr": {
+      "page_id": 5228,
+      "url": "https://oldiesradyo.com/?page_id=5228&preview=true",
+      "status": "private_draft"
+    },
+    "en": {
+      "page_id": 5229,
+      "url": "https://oldiesradyo.com/?page_id=5229&preview=true",
+      "status": "private_draft"
+    }
+  },
+  "limits": {
+    "live_hub_deployed": false,
+    "full_page_en_header_regression": false,
+    "formal_watchdog_acceptance": false,
+    "founder_visual_acceptance": false
+  },
+  "acceptance": {
+    "widths_tested": [
+      390,
+      768,
+      1200,
+      1440
+    ],
+    "actual_inner_width_match": "8/8",
+    "horizontal_overflow": "0/8",
+    "ratio_checks": "8/8 pass",
+    "tr_cards": {
+      "daily": 10,
+      "monthly": 2
+    },
+    "en_cards": {
+      "daily": 11,
+      "monthly": 2
+    }
+  },
+  "results": [
+    {
+      "lang": "tr",
+      "requested_width": 390,
+      "inner_width": 390,
+      "client_width": 375,
+      "daily_cards": 10,
+      "monthly_cards": 2,
+      "ratio_pass": true,
+      "horizontal_overflow": false,
+      "elvis_fit": "contain",
+      "labels": [
+        "Eylül",
+        "Ağustos"
+      ],
+      "status": "pass"
+    },
+    {
+      "lang": "tr",
+      "requested_width": 768,
+      "inner_width": 768,
+      "client_width": 753,
+      "daily_cards": 10,
+      "monthly_cards": 2,
+      "ratio_pass": true,
+      "horizontal_overflow": false,
+      "elvis_fit": "contain",
+      "labels": [
+        "Eylül",
+        "Ağustos"
+      ],
+      "status": "pass"
+    },
+    {
+      "lang": "tr",
+      "requested_width": 1200,
+      "inner_width": 1200,
+      "client_width": 1185,
+      "daily_cards": 10,
+      "monthly_cards": 2,
+      "ratio_pass": true,
+      "horizontal_overflow": false,
+      "elvis_fit": "contain",
+      "labels": [
+        "Eylül",
+        "Ağustos"
+      ],
+      "status": "pass"
+    },
+    {
+      "lang": "tr",
+      "requested_width": 1440,
+      "inner_width": 1440,
+      "client_width": 1425,
+      "daily_cards": 10,
+      "monthly_cards": 2,
+      "ratio_pass": true,
+      "horizontal_overflow": false,
+      "elvis_fit": "contain",
+      "labels": [
+        "Eylül",
+        "Ağustos"
+      ],
+      "status": "pass"
+    },
+    {
+      "lang": "en",
+      "requested_width": 390,
+      "inner_width": 390,
+      "client_width": 375,
+      "daily_cards": 11,
+      "monthly_cards": 2,
+      "ratio_pass": true,
+      "horizontal_overflow": false,
+      "elvis_fit": "contain",
+      "labels": [
+        "September",
+        "August"
+      ],
+      "status": "pass"
+    },
+    {
+      "lang": "en",
+      "requested_width": 768,
+      "inner_width": 768,
+      "client_width": 753,
+      "daily_cards": 11,
+      "monthly_cards": 2,
+      "ratio_pass": true,
+      "horizontal_overflow": false,
+      "elvis_fit": "contain",
+      "labels": [
+        "September",
+        "August"
+      ],
+      "status": "pass"
+    },
+    {
+      "lang": "en",
+      "requested_width": 1200,
+      "inner_width": 1200,
+      "client_width": 1185,
+      "daily_cards": 11,
+      "monthly_cards": 2,
+      "ratio_pass": true,
+      "horizontal_overflow": false,
+      "elvis_fit": "contain",
+      "labels": [
+        "September",
+        "August"
+      ],
+      "status": "pass"
+    },
+    {
+      "lang": "en",
+      "requested_width": 1440,
+      "inner_width": 1440,
+      "client_width": 1425,
+      "daily_cards": 11,
+      "monthly_cards": 2,
+      "ratio_pass": true,
+      "horizontal_overflow": false,
+      "elvis_fit": "contain",
+      "labels": [
+        "September",
+        "August"
+      ],
+      "status": "pass"
+    }
+  ]
+}
