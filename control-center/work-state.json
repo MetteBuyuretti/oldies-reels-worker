@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-01T12:37:07+03:00",
+  "updated_at": "2026-12-01T18:55:56+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -1706,7 +1706,7 @@
       "title": "Web sitesi — haber, TR/EN, SEO ve kullanım eksiklerinin giderilmesi",
       "owner": "WORK MASTER/root current conversation",
       "status": "in_progress",
-      "last_checkpoint": "2026-12-01T12:37:07+03:00",
+      "last_checkpoint": "2026-12-01T18:55:56+03:00",
       "completed_units": [
         "founder-website-only-scope-recorded",
         "package001-live-server-logs-and-publication-boundary-checked",
@@ -1766,9 +1766,13 @@
         "day4-four-existing-pages-five-new-en-backlinks-live4of4-pass",
         "day4-archive-package3-finished-report-posted-issue32-7306911358",
         "day4-six-more-archive-native-pairs-published-live-html-image-reciprocal6of6-pass",
-        "day4-concurrent-third-package-observed-and-further-work-stopped-at-daily-cap"
+        "day4-concurrent-third-package-observed-and-further-work-stopped-at-daily-cap",
+        "day4-last-two-archive-native-pairs-1419-5319-and1113-5323-live",
+        "day4-defined27-source-archive-subset-all-en-counterparts-published",
+        "day4-last-two-public-html-reciprocal2of2-backlink3of3-bodyimage2of2-pass",
+        "day4-last-two-browser390-and1536-no-horizontal-overflow-viewport-reset"
       ],
-      "next_step": "Next eligible daily block only: source1419 Bryan Adams—verify the archived country/date claims against accessible official foreign sources; create and visitor-validate a native EN pair only if verified and still absent. Keep1113 as a separate no-duplicate reconciliation with existing4300/4301. Do not open another production block today. Provider/cron natural continuity, critical visual live approval, mobile render and Google index acceptance remain open.",
+      "next_step": "Do not recreate the completed27 archive counterparts. Existing full key unrecovered: WordPress field observed empty, OpenAI existing values masked, Windows offline. Prepared Restricted Oldies Website News key form requires explicit new-access confirmation before creation/save; generic continuation is not the affirmative answer. No paid request/cron/live news trigger yet. Independent work: current TR1419 template correction with dated source nuance, remaining14legacy-post and quiz/service reconciliation from existing inventory; retain critical visual/WATCHDOG/live approval gates and Google index acceptance.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PACKAGE-001.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/48",
@@ -1798,7 +1802,9 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-ARCHIVE-PACKAGE-2-20261201.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306560726",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-ARCHIVE-PACKAGE-3-20261201.md",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306911358"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306911358",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-ARCHIVE-FINAL-TWO-20261201.md",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day4/finish/final-two-evidence.json"
       ],
       "scope": [
         "website",
@@ -1873,7 +1879,7 @@
         }
       },
       "quota_policy": "10–20 minute targeted packages; reuse evidence; no broad repeat crawl; no new paid tools; current remaining quota not measurable",
-      "acceptance": "Twenty-five new archive EN pages are published/native-paired in the defined27-source subset; latest six1415/5300,1417/5301,1421/5302,1423/5303,1425/5304,1429/5305 passed actual public HTTP/HTML, first-image and reciprocalTR/ENhreflang6/6; four backlink pages4/4. This is not whole-site count, browser/mobile rendered acceptance, Google indexing, provider/cron continuity or external WATCHDOG operational PASS.",
+      "acceptance": "All 27 English counterparts in the defined27-source archive subset published/native-paired. Final TR1419/EN5319 and TR1113/EN5323 public HTTP200, single canonical/H1, EN language, exact saved content, reciprocal hreflang2/2 PASS; three changed EN backlink pages3/3, two actual body images2/2 PASS. Browser390px/1536px no horizontal overflow and observed images loaded on these two pages only. Not whole-site missing translation count, whole-site visual acceptance, provider/cron continuity, Google indexing or independent WATCHDOG PASS.",
       "resource_plan": {
         "recorded_at": "2026-11-28T11:51:09+03:00",
         "target_dates": [
@@ -2117,9 +2123,40 @@
           "new_costs": 0,
           "remaining_work_quota_measured": false,
           "reason": "A concurrent third production package had already completed at12:34:44TSI, exceeding the two-block daily policy; this scheduled run opened no additional package."
+        },
+        {
+          "date": "2026-12-01",
+          "status": "checkpointed",
+          "package": "Final two archive counterparts and recovered interrupted evidence checkpoint",
+          "founder_explicit_manual_continuation": true,
+          "resumed_at": "2026-12-01T18:53:12+03:00",
+          "checkpoint_at": "2026-12-01T18:55:56+03:00",
+          "production_acceptance_recorded_at": [
+            "2026-12-01T13:06:51+03:00",
+            "2026-12-01T13:09:36+03:00"
+          ],
+          "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-ARCHIVE-FINAL-TWO-20261201.md",
+          "new_en_ids": [
+            5319,
+            5323
+          ],
+          "archive_subset_completed": 27,
+          "archive_subset_total": 27,
+          "public_page_acceptance_pass": 2,
+          "changed_backlink_pages_pass": 3,
+          "actual_body_images_pass": 2,
+          "tests_previously_passed_not_repeated": true,
+          "new_key_created": false,
+          "provider_calls": 0,
+          "cron_triggers": 0,
+          "new_costs": 0,
+          "whole_website_complete": false,
+          "unattended_work_during_interruption_claimed": false,
+          "earlier_daily_guard_preserved": true,
+          "daily_limit_policy_changed": false
         }
       ],
-      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.\n30Nov04:26TSI: founder requested extra work; four live theme sources snapshotted, actual Gemini Pro code and DeepSeek review delivered; MASTER adjusted both Elvis sources and persisted candidate+preview. Static-only; runtime/render/staging/live acceptance not claimed.\n30Nov06:20TSI: realclosure has six live service translations and ENnewscacherecovery; isolatedrealWPtemplate18checksPASS. RuntimeUTF8defect fixed. Podcastpublicationqualitygate retained. BrowsercontrolinfrastructurestoppedviewportQA; don't claim visualPASS.\n01Dec06:36TSI: seven existing service pairs actual browser EN-TR-EN roundtrips7/7 pass; podcast content link reached correct ENInstagram. No website writes. Visual evidence actually posted issue43 comment7299864777; external receipt pending. Next bounded work old podcast ENalias; visual gate does not hold all independent work.\n01Dec07:23TSI: Founder requested completion today, no new future plan as substitute. Eleven exact EN legacy aliases applied, isolated WP7.1.5 PHP8.4.28 runtime63/63 and liveHTTP11/11. Twenty-seven template-rendered TR archive full bodies captured; first5 newEN drafts5233–5237 native-paired, not yet published. Four same-source photos copied to WPmedia; no TR body rewrite. Candidate preparation by actual verified GeminiPro and DeepSeek; MASTER sole live writer. Independent internal review is not external WATCHDOG.\n01Dec12:03TSI: actual checkpoint after founder status request. Alias1.0.1 live15/15 and isolatedWP100/100;14 fullEN archive pages live/nativepaired, anonymousHTML14/14. Five drafts5265–5269 recovered from WP and completed; no duplicate creation.13 of27 identified archive sources remain; historical14legacy posts and EN4974 not newly counted. Finished-only report actually posted issue32 comment7306148103; external receipt/PASS absent. Prior long run exceeded15min cap and is not relabelled compliant; interruption07:37→11:58 not continuous work. No quota percentage inferred. Full scope remains in progress.\n01Dec12:20TSI: Founder explicitly requested continuation. One bounded five-article package completed from existing Gemini04 candidate. Journey actual May/Aug/Nov source conflicts reconciled with dated updates; Beatles/Axl/Courtney/Sheryl source and editorial fixes applied. Native5pairs published, publicHTTP/image/reciprocal5/5; changed6links/headlines and2SVG pass. Previous14 finished articles not reproduced; only EN5269 Journeyhref changed as necessary backlink. TotalnewEN19,8remaining in27-source subset, not global missingcount. Finished-only WD report actually posted7306560726, external receipt/PASS not inferred. No new providers/cron/keys/criticaltheme deployment.\n01Dec12:35TSI: Scheduled resume first read SHA349bbfc, then detected concurrent package03 at SHA2f0183e completed12:34:44TSI: six additional native EN pairs passed public acceptance, bringing the defined27-source subset to25;1113 and1419 remain. The concurrent third package exceeded the two-block daily policy, so this run opened no fourth/further production package. No completed tests repeated, no site/cron/provider/theme action by this run, and no quota percentage inferred. Overall website scope remains in progress.\n01Dec 12:36TSI: Founder manual continuation/all-work-today and actual key-not-saved reply recorded. Six newEN5300-5305 native-paired/published; realHTTP/image/reciprocal6/6PASS; four backlink pages/five hrefs4/4PASS. Total25of27archive subset;1113monthly/1419Bryan still open, not global backlog. WDfinished-report issue32/7306911358 posted, no receipt/PASS inferred. FreshSHA conflict revealed concurrent scheduled12:35skip; preserved its exact guard/history/note and all other task/coordination edits. This independently authorized manual run began12:24:47;15min cap preserved. No provider/cron/key/criticaltheme/cost action; original daily policy and prior nonconformance retained.",
+      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.\n30Nov04:26TSI: founder requested extra work; four live theme sources snapshotted, actual Gemini Pro code and DeepSeek review delivered; MASTER adjusted both Elvis sources and persisted candidate+preview. Static-only; runtime/render/staging/live acceptance not claimed.\n30Nov06:20TSI: realclosure has six live service translations and ENnewscacherecovery; isolatedrealWPtemplate18checksPASS. RuntimeUTF8defect fixed. Podcastpublicationqualitygate retained. BrowsercontrolinfrastructurestoppedviewportQA; don't claim visualPASS.\n01Dec06:36TSI: seven existing service pairs actual browser EN-TR-EN roundtrips7/7 pass; podcast content link reached correct ENInstagram. No website writes. Visual evidence actually posted issue43 comment7299864777; external receipt pending. Next bounded work old podcast ENalias; visual gate does not hold all independent work.\n01Dec07:23TSI: Founder requested completion today, no new future plan as substitute. Eleven exact EN legacy aliases applied, isolated WP7.1.5 PHP8.4.28 runtime63/63 and liveHTTP11/11. Twenty-seven template-rendered TR archive full bodies captured; first5 newEN drafts5233–5237 native-paired, not yet published. Four same-source photos copied to WPmedia; no TR body rewrite. Candidate preparation by actual verified GeminiPro and DeepSeek; MASTER sole live writer. Independent internal review is not external WATCHDOG.\n01Dec12:03TSI: actual checkpoint after founder status request. Alias1.0.1 live15/15 and isolatedWP100/100;14 fullEN archive pages live/nativepaired, anonymousHTML14/14. Five drafts5265–5269 recovered from WP and completed; no duplicate creation.13 of27 identified archive sources remain; historical14legacy posts and EN4974 not newly counted. Finished-only report actually posted issue32 comment7306148103; external receipt/PASS absent. Prior long run exceeded15min cap and is not relabelled compliant; interruption07:37→11:58 not continuous work. No quota percentage inferred. Full scope remains in progress.\n01Dec12:20TSI: Founder explicitly requested continuation. One bounded five-article package completed from existing Gemini04 candidate. Journey actual May/Aug/Nov source conflicts reconciled with dated updates; Beatles/Axl/Courtney/Sheryl source and editorial fixes applied. Native5pairs published, publicHTTP/image/reciprocal5/5; changed6links/headlines and2SVG pass. Previous14 finished articles not reproduced; only EN5269 Journeyhref changed as necessary backlink. TotalnewEN19,8remaining in27-source subset, not global missingcount. Finished-only WD report actually posted7306560726, external receipt/PASS not inferred. No new providers/cron/keys/criticaltheme deployment.\n01Dec12:35TSI: Scheduled resume first read SHA349bbfc, then detected concurrent package03 at SHA2f0183e completed12:34:44TSI: six additional native EN pairs passed public acceptance, bringing the defined27-source subset to25;1113 and1419 remain. The concurrent third package exceeded the two-block daily policy, so this run opened no fourth/further production package. No completed tests repeated, no site/cron/provider/theme action by this run, and no quota percentage inferred. Overall website scope remains in progress.\n01Dec 12:36TSI: Founder manual continuation/all-work-today and actual key-not-saved reply recorded. Six newEN5300-5305 native-paired/published; realHTTP/image/reciprocal6/6PASS; four backlink pages/five hrefs4/4PASS. Total25of27archive subset;1113monthly/1419Bryan still open, not global backlog. WDfinished-report issue32/7306911358 posted, no receipt/PASS inferred. FreshSHA conflict revealed concurrent scheduled12:35skip; preserved its exact guard/history/note and all other task/coordination edits. This independently authorized manual run began12:24:47;15min cap preserved. No provider/cron/key/criticaltheme/cost action; original daily policy and prior nonconformance retained.\n01Dec18:55TSI: Interrupted13:06–13:10 final-two publication/HTTP evidence recovered from existing scratch; TR1419↔EN5319 andTR1113↔EN5323 public checks2/2PASS, changedENbacklinks3/3 andactualbodyimages2/2PASS. Definedarchive27/27counterparts now published; old25notrecreated. Historical/currentBryan claims separated; TRtemplate unchanged. Three backlink pages updated. Actual390/1536browser measurements on two newpages: nohorizontaloverflow,observedimagesloaded; viewport reset after18:53resume. ExistingOpenAIsecrets masked,WPfieldempty atpriorinspection,Windowsstilloffline. NewRestrictedkeyformprepared,notcreated/saved;explicitnewaccessconfirmationpending. NoAPI/cron/cost/themeDeploy. Reportandevidencepersisted; no externalWDreceipt/PASS inferred. Originaldailyguard/historypreserved; interruptionsnotcontinuouswork.",
       "timeline_assessment": {
         "recorded_at": "2026-11-29T18:08:00+03:00",
         "previous_3_to_4_week_estimate": "withdrawn_unsupported_assumed_throughput",
@@ -2159,10 +2196,10 @@
         "quota_remaining_percentage": null,
         "completed_live_alias_count": 15,
         "archive_drafts": [],
-        "archive_published_count": 25,
+        "archive_published_count": 27,
         "external_watchdog_report_sent": true,
-        "last_checkpoint": "2026-12-01T12:37:07+03:00",
-        "last_resume_at": "2026-12-01T12:24:47+03:00",
+        "last_checkpoint": "2026-12-01T18:55:56+03:00",
+        "last_resume_at": "2026-12-01T18:53:12+03:00",
         "archive_pairs": [
           {
             "tr": 908,
@@ -2263,12 +2300,17 @@
           {
             "tr": 1429,
             "en": 5305
+          },
+          {
+            "tr": 1419,
+            "en": 5319
+          },
+          {
+            "tr": 1113,
+            "en": 5323
           }
         ],
-        "archive_subset_remaining_ids": [
-          1113,
-          1419
-        ],
+        "archive_subset_remaining_ids": [],
         "archive_remaining_count_is_whole_site_count": false,
         "external_watchdog_report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306911358",
         "external_watchdog_receipt_observed": false,
@@ -2284,7 +2326,9 @@
         "founder_key_confirmation_date": "2026-12-01",
         "founder_key_confirmation_evidence": "Actual async reply: Henüz kaydetmedim; no secret received",
         "concurrent_third_package_observed": true,
-        "daily_two_block_policy_exceeded": true
+        "daily_two_block_policy_exceeded": true,
+        "final_two_report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-ARCHIVE-FINAL-TWO-20261201.md",
+        "new_restricted_key_confirmation": "pending; no affirmative response observed"
       }
     }
   ],
