@@ -1,0 +1,473 @@
+{
+  "recorded_at": "2026-12-01T06:35:00+03:00",
+  "owner": "WORK MASTER/root current conversation",
+  "package": "WEB03/WEB06 — seven existing native service pairs, first browser round-trip acceptance",
+  "changes": {
+    "website_content": 0,
+    "theme": 0,
+    "scheduler": 0,
+    "provider_calls": 0,
+    "new_costs": 0
+  },
+  "method": "Clicked visible TR and EN language links in the connected browser, recorded actual destination paths. No retranslation or republishing.",
+  "results": [
+    {
+      "tr_id": 459,
+      "en_id": 5212,
+      "en_url": "https://oldiesradyo.com/en/radio-podcasts/",
+      "tr_url": "https://oldiesradyo.com/radyo-podcastler/",
+      "tr_navigation": "pass",
+      "en_return": "pass",
+      "h1": "Radio Podcasts"
+    },
+    {
+      "tr_id": 818,
+      "en_id": 5213,
+      "en_url": "https://oldiesradyo.com/en/radio-instagram/",
+      "tr_url": "https://oldiesradyo.com/radyo-instagram/",
+      "tr_navigation": "pass",
+      "en_return": "pass",
+      "h1": "Radio Instagram"
+    },
+    {
+      "tr_id": 1125,
+      "en_id": 5214,
+      "en_url": "https://oldiesradyo.com/en/from-instagram/",
+      "tr_url": "https://oldiesradyo.com/instagramdan-gelenler/",
+      "tr_navigation": "pass",
+      "en_return": "pass",
+      "h1": "From Instagram",
+      "observations": {
+        "expected": {
+          "en": "https://oldiesradyo.com/en/from-instagram/",
+          "tr": "https://oldiesradyo.com/instagramdan-gelenler/"
+        },
+        "en": {
+          "links": [
+            {
+              "href": "https://oldiesradyo.com/instagramdan-gelenler/",
+              "text": "TR"
+            },
+            {
+              "href": "https://oldiesradyo.com/en/from-instagram/",
+              "text": "EN"
+            }
+          ],
+          "title": "From Instagram",
+          "url": "https://oldiesradyo.com/en/from-instagram/"
+        },
+        "tr": {
+          "links": [
+            {
+              "href": "https://oldiesradyo.com/instagramdan-gelenler/",
+              "text": "TR"
+            },
+            {
+              "href": "https://oldiesradyo.com/en/from-instagram/",
+              "text": "EN"
+            }
+          ],
+          "url": "https://oldiesradyo.com/instagramdan-gelenler/"
+        },
+        "returned": {
+          "url": "https://oldiesradyo.com/en/from-instagram/"
+        }
+      }
+    },
+    {
+      "tr_id": 1149,
+      "en_id": 5215,
+      "en_url": "https://oldiesradyo.com/en/android-app/",
+      "tr_url": "https://oldiesradyo.com/android-uygulamasi/",
+      "tr_navigation": "pass",
+      "en_return": "pass",
+      "h1": "Oldies Radyo Android App",
+      "observations": {
+        "expected": {
+          "en": "https://oldiesradyo.com/en/android-app/",
+          "tr": "https://oldiesradyo.com/android-uygulamasi/"
+        },
+        "en": {
+          "links": [
+            {
+              "href": "https://oldiesradyo.com/android-uygulamasi/",
+              "text": "TR"
+            },
+            {
+              "href": "https://oldiesradyo.com/en/android-app/",
+              "text": "EN"
+            }
+          ],
+          "title": "Oldies Radyo Android App",
+          "url": "https://oldiesradyo.com/en/android-app/"
+        },
+        "tr": {
+          "links": [],
+          "url": "https://oldiesradyo.com/android-uygulamasi/"
+        },
+        "returned": {
+          "title": "Oldies Radyo Android App",
+          "url": "https://oldiesradyo.com/en/android-app/"
+        }
+      }
+    },
+    {
+      "tr_id": 1392,
+      "en_id": 5216,
+      "en_url": "https://oldiesradyo.com/en/iphone-app/",
+      "tr_url": "https://oldiesradyo.com/iphone-uygulamasi/",
+      "tr_navigation": "pass",
+      "en_return": "pass",
+      "h1": "Oldies Radyo iPhone App",
+      "observations": {
+        "expected": {
+          "en": "https://oldiesradyo.com/en/iphone-app/",
+          "tr": "https://oldiesradyo.com/iphone-uygulamasi/"
+        },
+        "en": {
+          "links": [
+            {
+              "href": "https://oldiesradyo.com/iphone-uygulamasi/",
+              "text": "TR"
+            },
+            {
+              "href": "https://oldiesradyo.com/en/iphone-app/",
+              "text": "EN"
+            }
+          ],
+          "title": "Oldies Radyo iPhone App",
+          "url": "https://oldiesradyo.com/en/iphone-app/"
+        },
+        "tr": {
+          "links": [
+            {
+              "href": "https://oldiesradyo.com/iphone-uygulamasi/",
+              "text": "TR"
+            },
+            {
+              "href": "https://oldiesradyo.com/en/iphone-app/",
+              "text": "EN"
+            }
+          ],
+          "url": "https://oldiesradyo.com/iphone-uygulamasi/"
+        },
+        "returned": {
+          "url": "https://oldiesradyo.com/en/iphone-app/"
+        }
+      }
+    },
+    {
+      "tr_id": 1632,
+      "en_id": 5217,
+      "en_url": "https://oldiesradyo.com/en/privacy-policy/",
+      "tr_url": "https://oldiesradyo.com/gizlilik-politikasi/",
+      "tr_navigation": "pass",
+      "en_return": "pass",
+      "h1": "Privacy Policy",
+      "observations": {
+        "expected": {
+          "en": "https://oldiesradyo.com/en/privacy-policy/",
+          "tr": "https://oldiesradyo.com/gizlilik-politikasi/"
+        },
+        "en": {
+          "links": [
+            {
+              "href": "https://oldiesradyo.com/gizlilik-politikasi/",
+              "text": "TR"
+            },
+            {
+              "href": "https://oldiesradyo.com/en/privacy-policy/",
+              "text": "EN"
+            }
+          ],
+          "title": "Privacy Policy",
+          "url": "https://oldiesradyo.com/en/privacy-policy/"
+        },
+        "tr": {
+          "links": [],
+          "url": "https://oldiesradyo.com/gizlilik-politikasi/"
+        },
+        "returned": {
+          "url": "https://oldiesradyo.com/en/privacy-policy/"
+        }
+      }
+    },
+    {
+      "tr_id": 4548,
+      "en_id": 5218,
+      "en_url": "https://oldiesradyo.com/en/music-history-quiz/",
+      "tr_url": "https://oldiesradyo.com/muzik-tarihi-quiz/",
+      "tr_navigation": "pass",
+      "en_return": "pass",
+      "h1": "Music History Quiz — 25 Questions, TR/EN Pilot",
+      "observations": {
+        "expected": {
+          "en": "https://oldiesradyo.com/en/music-history-quiz/",
+          "tr": "https://oldiesradyo.com/muzik-tarihi-quiz/"
+        },
+        "en": {
+          "links": [
+            {
+              "href": "https://oldiesradyo.com/muzik-tarihi-quiz/",
+              "text": "TR"
+            },
+            {
+              "href": "https://oldiesradyo.com/en/music-history-quiz/",
+              "text": "EN"
+            }
+          ],
+          "title": "Music History Quiz — 25 Questions, TR/EN Pilot",
+          "url": "https://oldiesradyo.com/en/music-history-quiz/"
+        },
+        "tr": {
+          "links": [],
+          "url": "https://oldiesradyo.com/muzik-tarihi-quiz/"
+        },
+        "returned": {
+          "title": "Music History Quiz — 25 Questions, TR/EN Pilot",
+          "url": "https://oldiesradyo.com/en/music-history-quiz/"
+        }
+      }
+    }
+  ],
+  "additional_observations": {
+    "podcast_to_radio_instagram_link": "clicked, reached https://oldiesradyo.com/en/radio-instagram/",
+    "radio_instagram_main_local_links": {
+      "h1": "Radio Instagram",
+      "localLinks": [
+        {
+          "href": "https://oldiesradyo.com/en/radio-instagram/#oldies-reels-videos",
+          "text": "Watch Reels here"
+        },
+        {
+          "href": "https://oldiesradyo.com/en/massiel-franco-eurovision-1968/",
+          "text": "Read the full story →"
+        },
+        {
+          "href": "https://oldiesradyo.com/en/1950s/elvis-presley/",
+          "text": "Read the full story →"
+        },
+        {
+          "href": "https://oldiesradyo.com/en/1960s/",
+          "text": "Read the full story →"
+        },
+        {
+          "href": "https://oldiesradyo.com/en/1950s/",
+          "text": "Open the era page →"
+        },
+        {
+          "href": "https://oldiesradyo.com/en/1960s/",
+          "text": "Open the era page →"
+        },
+        {
+          "href": "https://oldiesradyo.com/en/1970s/",
+          "text": "Open the era page →"
+        },
+        {
+          "href": "https://oldiesradyo.com/en/1980s/",
+          "text": "Open the era page →"
+        },
+        {
+          "href": "https://oldiesradyo.com/en/1990s/",
+          "text": "Open the era page →"
+        }
+      ],
+      "url": "https://oldiesradyo.com/en/radio-instagram/"
+    },
+    "native_pair459": {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"success\": true, \"data\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"id\\\":459,\\\"post_type\\\":\\\"page\\\",\\\"status\\\":\\\"publish\\\",\\\"title\\\":\\\"Radyo Podcastler\\\",\\\"language\\\":\\\"tr\\\",\\\"translations\\\":{\\\"tr\\\":459,\\\"en\\\":5212}}\"}], \"isError\": false, \"structuredContent\": {\"id\": 459, \"post_type\": \"page\", \"status\": \"publish\", \"title\": \"Radyo Podcastler\", \"language\": \"tr\", \"translations\": {\"tr\": 459, \"en\": 5212}}}}"
+          }
+        ],
+        "structuredContent": {
+          "success": true,
+          "data": {
+            "content": [
+              {
+                "type": "text",
+                "text": "{\"id\":459,\"post_type\":\"page\",\"status\":\"publish\",\"title\":\"Radyo Podcastler\",\"language\":\"tr\",\"translations\":{\"tr\":459,\"en\":5212}}"
+              }
+            ],
+            "isError": false,
+            "structuredContent": {
+              "id": 459,
+              "post_type": "page",
+              "status": "publish",
+              "title": "Radyo Podcastler",
+              "language": "tr",
+              "translations": {
+                "tr": 459,
+                "en": 5212
+              }
+            }
+          }
+        },
+        "isError": false
+      }
+    },
+    "signed_out_podcast": {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"url\":\"https:\\/\\/oldiesradyo.com\\/en\\/radio-podcasts\\/\",\"final_url\":\"https:\\/\\/oldiesradyo.com\\/en\\/radio-podcasts\\/\",\"status\":200,\"site_visibility\":\"public\",\"page_shows\":\"page\",\"truncated\":false,\"seo_plugins\":[],\"head\":{\"title\":\"Radio Podcasts | Oldies Radyo\",\"description\":\"Our radio podcasts are also published on social media.\",\"robots\":\"max-image-preview:large\",\"canonical\":\"https:\\/\\/oldiesradyo.com\\/en\\/radio-podcasts\\/\",\"social_tags\":{\"total\":16,\"items\":[{\"name\":\"og:locale\",\"content\":\"en_US\"},{\"name\":\"og:site_name\",\"content\":\"Oldies Radyo\"},{\"name\":\"og:type\",\"content\":\"website\"},{\"name\":\"og:title\",\"content\":\"Radio Podcasts | Oldies Radyo\"},{\"name\":\"og:description\",\"content\":\"Our radio podcasts are also published on social media.\"},{\"name\":\"og:url\",\"content\":\"https:\\/\\/oldiesradyo.com\\/en\\/radio-podcasts\\/\"},{\"name\":\"og:image\",\"content\":\"https:\\/\\/oldiesradyo.com\\/wp-content\\/themes\\/oldies-radyo-1950s-theme\\/assets\\/images\\/oldies-radyo-share.webp\"},{\"name\":\"og:image:secure_url\",\"content\":\"https:\\/\\/oldiesradyo.com\\/wp-content\\/themes\\/oldies-radyo-1950s-theme\\/assets\\/images\\/oldies-radyo-share.webp\"},{\"name\":\"og:image:width\",\"content\":\"1200\"},{\"name\":\"og:image:height\",\"content\":\"630\"},{\"name\":\"og:image:type\",\"content\":\"image\\/webp\"},{\"name\":\"og:image:alt\",\"content\":\"Radio Podcasts\"},{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"},{\"name\":\"twitter:title\",\"content\":\"Radio Podcasts | Oldies Radyo\"},{\"name\":\"twitter:description\",\"content\":\"Our radio podcasts are also published on social media.\"},{\"name\":\"twitter:image\",\"content\":\"https:\\/\\/oldiesradyo.com\\/wp-content\\/themes\\/oldies-radyo-1950s-theme\\/assets\\/images\\/oldies-radyo-share.webp\"}]},\"json_ld_types\":[\"BreadcrumbList\",\"Organization\",\"WebSite\",\"Person\",\"CollectionPage\"],\"json_ld_unparsable\":0},\"structure\":{\"headings\":{\"total\":6,\"items\":[{\"level\":1,\"text\":\"Radio Podcasts\"},{\"level\":3,\"text\":\"Share this:\"},{\"level\":3,\"text\":\"Like this:\"},{\"level\":4,\"text\":\"Music History\"},{\"level\":4,\"text\":\"Oldies Radyo\"},{\"level\":4,\"text\":\"Contact\"}]},\"images_missing_alt\":{\"total\":0,\"items\":[]},\"empty_links\":{\"total\":0,\"items\":[]},\"links_to_nowhere\":{\"total\":0,\"items\":[]},\"word_count\":140}}"
+          }
+        ],
+        "structuredContent": {
+          "url": "https://oldiesradyo.com/en/radio-podcasts/",
+          "final_url": "https://oldiesradyo.com/en/radio-podcasts/",
+          "status": 200,
+          "site_visibility": "public",
+          "page_shows": "page",
+          "truncated": false,
+          "seo_plugins": [],
+          "head": {
+            "title": "Radio Podcasts | Oldies Radyo",
+            "description": "Our radio podcasts are also published on social media.",
+            "robots": "max-image-preview:large",
+            "canonical": "https://oldiesradyo.com/en/radio-podcasts/",
+            "social_tags": {
+              "total": 16,
+              "items": [
+                {
+                  "name": "og:locale",
+                  "content": "en_US"
+                },
+                {
+                  "name": "og:site_name",
+                  "content": "Oldies Radyo"
+                },
+                {
+                  "name": "og:type",
+                  "content": "website"
+                },
+                {
+                  "name": "og:title",
+                  "content": "Radio Podcasts | Oldies Radyo"
+                },
+                {
+                  "name": "og:description",
+                  "content": "Our radio podcasts are also published on social media."
+                },
+                {
+                  "name": "og:url",
+                  "content": "https://oldiesradyo.com/en/radio-podcasts/"
+                },
+                {
+                  "name": "og:image",
+                  "content": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/oldies-radyo-share.webp"
+                },
+                {
+                  "name": "og:image:secure_url",
+                  "content": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/oldies-radyo-share.webp"
+                },
+                {
+                  "name": "og:image:width",
+                  "content": "1200"
+                },
+                {
+                  "name": "og:image:height",
+                  "content": "630"
+                },
+                {
+                  "name": "og:image:type",
+                  "content": "image/webp"
+                },
+                {
+                  "name": "og:image:alt",
+                  "content": "Radio Podcasts"
+                },
+                {
+                  "name": "twitter:card",
+                  "content": "summary_large_image"
+                },
+                {
+                  "name": "twitter:title",
+                  "content": "Radio Podcasts | Oldies Radyo"
+                },
+                {
+                  "name": "twitter:description",
+                  "content": "Our radio podcasts are also published on social media."
+                },
+                {
+                  "name": "twitter:image",
+                  "content": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/oldies-radyo-share.webp"
+                }
+              ]
+            },
+            "json_ld_types": [
+              "BreadcrumbList",
+              "Organization",
+              "WebSite",
+              "Person",
+              "CollectionPage"
+            ],
+            "json_ld_unparsable": 0
+          },
+          "structure": {
+            "headings": {
+              "total": 6,
+              "items": [
+                {
+                  "level": 1,
+                  "text": "Radio Podcasts"
+                },
+                {
+                  "level": 3,
+                  "text": "Share this:"
+                },
+                {
+                  "level": 3,
+                  "text": "Like this:"
+                },
+                {
+                  "level": 4,
+                  "text": "Music History"
+                },
+                {
+                  "level": 4,
+                  "text": "Oldies Radyo"
+                },
+                {
+                  "level": 4,
+                  "text": "Contact"
+                }
+              ]
+            },
+            "images_missing_alt": {
+              "total": 0,
+              "items": []
+            },
+            "empty_links": {
+              "total": 0,
+              "items": []
+            },
+            "links_to_nowhere": {
+              "total": 0,
+              "items": []
+            },
+            "word_count": 140
+          }
+        },
+        "isError": false
+      }
+    },
+    "menus": "English stored menu URLs already native English; no menu write needed",
+    "browser_intermediate_read_limit": "Some immediate post-navigation snapshots returned an empty link list or omitted H1 while navigation was completing. Those fields are not asserted as missing; actual subsequent EN link clicks and final destination URLs confirmed the round trip."
+  },
+  "limitations": [
+    "This closes first real browser navigation acceptance for these seven existing pairs only.",
+    "No Instagram media playback, APK install, iPhone install, quiz purchase or privacy legal sufficiency acceptance claimed.",
+    "No global archive/legacy alias/news automation closure claimed."
+  ],
+  "watchdog_request": {
+    "url": "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/43#issuecomment-7299864777",
+    "status": "posted_to_shared_issue_receipt_pending",
+    "live_approval": false
+  }
+}
