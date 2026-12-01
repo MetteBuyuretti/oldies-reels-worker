@@ -1,0 +1,203 @@
+{
+  "checked_at": "2026-12-01T12:01:39.264408+03:00",
+  "scope": "Actual anonymous public HTTP/HTML; no browser rendering or Google index claim",
+  "pages": [
+    {
+      "tr_id": 1394,
+      "en_id": 5265,
+      "url": "https://oldiesradyo.com/en/frank-beard-zz-top-dies-at-77/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/frank-beard-zz-top-dies-at-77/",
+      "canonical": [
+        "https://oldiesradyo.com/en/frank-beard-zz-top-dies-at-77/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/frank-beard-zz-top-hayatini-kaybetti/",
+        "en": "https://oldiesradyo.com/en/frank-beard-zz-top-dies-at-77/",
+        "x-default": "https://oldiesradyo.com/frank-beard-zz-top-hayatini-kaybetti/"
+      },
+      "h1": [
+        "The Rhythm at the Heart of ZZ Top Falls Silent: Frank Beard Dies at 77"
+      ],
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/frank-beard-2015.webp?fit=1280%2C800&ssl=1",
+          "alt": "The Rhythm at the Heart of ZZ Top Falls Silent: Frank Beard Dies at 77 · Oldies Radyo archive"
+        }
+      ],
+      "main_chars": 3252,
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 1396,
+      "en_id": 5266,
+      "url": "https://oldiesradyo.com/en/rod-stewart-heart-procedure-tour-break-2026/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/rod-stewart-heart-procedure-tour-break-2026/",
+      "canonical": [
+        "https://oldiesradyo.com/en/rod-stewart-heart-procedure-tour-break-2026/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/rod-stewart-kalp-operasyonu-2026/",
+        "en": "https://oldiesradyo.com/en/rod-stewart-heart-procedure-tour-break-2026/",
+        "x-default": "https://oldiesradyo.com/rod-stewart-kalp-operasyonu-2026/"
+      },
+      "h1": [
+        "Rod Stewart Undergoes Coronary Stent Procedure"
+      ],
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/rod-stewart-2025.webp?fit=1400%2C800&ssl=1",
+          "alt": "Rod Stewart Undergoes Coronary Stent Procedure · Oldies Radyo archive"
+        }
+      ],
+      "main_chars": 2879,
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 1398,
+      "en_id": 5267,
+      "url": "https://oldiesradyo.com/en/ritchie-blackmore-deep-purple-reunion-after-33-years/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/ritchie-blackmore-deep-purple-reunion-after-33-years/",
+      "canonical": [
+        "https://oldiesradyo.com/en/ritchie-blackmore-deep-purple-reunion-after-33-years/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/ritchie-blackmore-deep-purple-33-yil-sonra/",
+        "en": "https://oldiesradyo.com/en/ritchie-blackmore-deep-purple-reunion-after-33-years/",
+        "x-default": "https://oldiesradyo.com/ritchie-blackmore-deep-purple-33-yil-sonra/"
+      },
+      "h1": [
+        "An Unexpected Reunion in Rock History"
+      ],
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/deep-purple.webp?fit=1400%2C800&ssl=1",
+          "alt": "An Unexpected Reunion in Rock History · Oldies Radyo archive"
+        }
+      ],
+      "main_chars": 2903,
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 1401,
+      "en_id": 5268,
+      "url": "https://oldiesradyo.com/en/celine-dion-paris-full-concert-return-2026/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/celine-dion-paris-full-concert-return-2026/",
+      "canonical": [
+        "https://oldiesradyo.com/en/celine-dion-paris-full-concert-return-2026/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/celine-dion-paris-sahne-donusu-2026/",
+        "en": "https://oldiesradyo.com/en/celine-dion-paris-full-concert-return-2026/",
+        "x-default": "https://oldiesradyo.com/celine-dion-paris-sahne-donusu-2026/"
+      },
+      "h1": [
+        "Céline Dion Performs Full Concert in Paris After Six Years"
+      ],
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/celine-dion.webp?fit=330%2C467&ssl=1",
+          "alt": "Céline Dion Performs Full Concert in Paris After Six Years · Oldies Radyo archive"
+        }
+      ],
+      "main_chars": 3079,
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 1403,
+      "en_id": 5269,
+      "url": "https://oldiesradyo.com/en/john-paris-earth-wind-fire-health-update-2026/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/john-paris-earth-wind-fire-health-update-2026/",
+      "canonical": [
+        "https://oldiesradyo.com/en/john-paris-earth-wind-fire-health-update-2026/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/john-paris-earth-wind-fire-saglik-2026/",
+        "en": "https://oldiesradyo.com/en/john-paris-earth-wind-fire-health-update-2026/",
+        "x-default": "https://oldiesradyo.com/john-paris-earth-wind-fire-saglik-2026/"
+      },
+      "h1": [
+        "John Paris Hospitalised — August 2026 Archive and Later Update"
+      ],
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/earth-wind-fire.webp?fit=1400%2C800&ssl=1",
+          "alt": "John Paris Hospitalised — August 2026 Archive and Later Update · Oldies Radyo archive"
+        }
+      ],
+      "main_chars": 3317,
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true
+      },
+      "pass": true
+    }
+  ],
+  "passed": 5,
+  "total": 5
+}
