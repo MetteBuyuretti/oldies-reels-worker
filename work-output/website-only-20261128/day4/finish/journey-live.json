@@ -1,0 +1,61 @@
+{
+  "checked_at": "2026-12-01T12:13:18.223652+03:00",
+  "scope": "Anonymous public HTTP/HTML, first-image download and reciprocal hreflang; no browser rendering or Google index claim",
+  "pages": [
+    {
+      "tr_id": 1405,
+      "en_id": 5280,
+      "url": "https://oldiesradyo.com/en/journey-final-frontier-last-us-tour-leg-2026/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/journey-final-frontier-last-us-tour-leg-2026/",
+      "canonical": [
+        "https://oldiesradyo.com/en/journey-final-frontier-last-us-tour-leg-2026/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/journey-final-frontier-son-turne-2026/",
+        "en": "https://oldiesradyo.com/en/journey-final-frontier-last-us-tour-leg-2026/",
+        "x-default": "https://oldiesradyo.com/journey-final-frontier-son-turne-2026/"
+      },
+      "h1": [
+        "Journey’s 2026 San Francisco Finale — Archive and Dated Updates"
+      ],
+      "main_chars": 4035,
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/journey.webp?fit=330%2C376&ssl=1",
+          "alt": "Journey’s 2026 San Francisco Finale — Archive and Dated Updates · Oldies Radyo archive"
+        }
+      ],
+      "first_image_status": 200,
+      "first_image_type": "image/jpeg",
+      "tr_status": 200,
+      "tr_canonical": [
+        "https://oldiesradyo.com/journey-final-frontier-son-turne-2026/"
+      ],
+      "tr_hreflang": {
+        "tr": "https://oldiesradyo.com/journey-final-frontier-son-turne-2026/",
+        "en": "https://oldiesradyo.com/en/journey-final-frontier-last-us-tour-leg-2026/",
+        "x-default": "https://oldiesradyo.com/journey-final-frontier-son-turne-2026/"
+      },
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true,
+        "first_image_downloads": true,
+        "tr_http200": true,
+        "reciprocal_hreflang": true
+      },
+      "pass": true
+    }
+  ],
+  "passed": 1,
+  "total": 1
+}
