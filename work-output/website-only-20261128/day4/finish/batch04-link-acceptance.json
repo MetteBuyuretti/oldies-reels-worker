@@ -1,0 +1,106 @@
+{
+  "checked_at": "2026-12-01T12:19:12.486255+03:00",
+  "scope": "Only changed internal links/headline and two retained body SVG assets; not a general re-audit",
+  "pages": [
+    {
+      "url": "https://oldiesradyo.com/en/journey-final-frontier-last-us-tour-leg-2026/",
+      "status": 200,
+      "expected": [
+        "https://oldiesradyo.com/en/beatles-films-abbey-road-crossing-recreated-2028/"
+      ],
+      "missing": [],
+      "h1": [
+        "Journey’s 2026 San Francisco Finale — Archive and Dated Updates"
+      ],
+      "title_ok": true,
+      "pass": true
+    },
+    {
+      "url": "https://oldiesradyo.com/en/beatles-films-abbey-road-crossing-recreated-2028/",
+      "status": 200,
+      "expected": [
+        "https://oldiesradyo.com/en/journey-final-frontier-last-us-tour-leg-2026/",
+        "https://oldiesradyo.com/en/axl-rose-tmj-procedure-metlife-stadium-2026/"
+      ],
+      "missing": [],
+      "h1": [
+        "New Beatles Cast Walks Across Abbey Road"
+      ],
+      "title_ok": true,
+      "pass": true
+    },
+    {
+      "url": "https://oldiesradyo.com/en/axl-rose-tmj-procedure-metlife-stadium-2026/",
+      "status": 200,
+      "expected": [
+        "https://oldiesradyo.com/en/beatles-films-abbey-road-crossing-recreated-2028/",
+        "https://oldiesradyo.com/en/courtney-love-completes-long-awaited-album-2026/"
+      ],
+      "missing": [],
+      "h1": [
+        "Axl Rose Takes the MetLife Stage After TMJ Procedure"
+      ],
+      "title_ok": true,
+      "pass": true
+    },
+    {
+      "url": "https://oldiesradyo.com/en/courtney-love-completes-long-awaited-album-2026/",
+      "status": 200,
+      "expected": [
+        "https://oldiesradyo.com/en/axl-rose-tmj-procedure-metlife-stadium-2026/",
+        "https://oldiesradyo.com/en/sheryl-crow-pick-you-up-album-2026/"
+      ],
+      "missing": [],
+      "h1": [
+        "Courtney Love Completes Her Long-Awaited Album — August 2026 Archive"
+      ],
+      "title_ok": true,
+      "pass": true
+    },
+    {
+      "url": "https://oldiesradyo.com/en/sheryl-crow-pick-you-up-album-2026/",
+      "status": 200,
+      "expected": [
+        "https://oldiesradyo.com/en/courtney-love-completes-long-awaited-album-2026/"
+      ],
+      "missing": [],
+      "h1": [
+        "Sheryl Crow Seeks Hope Amid Turmoil on New Album"
+      ],
+      "title_ok": true,
+      "pass": true
+    },
+    {
+      "url": "https://oldiesradyo.com/en/john-paris-earth-wind-fire-health-update-2026/",
+      "status": 200,
+      "expected": [
+        "https://oldiesradyo.com/en/journey-final-frontier-last-us-tour-leg-2026/"
+      ],
+      "missing": [],
+      "h1": [
+        "John Paris Hospitalised — August 2026 Archive and Later Update"
+      ],
+      "title_ok": true,
+      "pass": true
+    }
+  ],
+  "svg_images": [
+    {
+      "url": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/news-late-august-2026/courtney-love.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1287,
+      "pass": true
+    },
+    {
+      "url": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/news-late-august-2026/sheryl-crow.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1269,
+      "pass": true
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "all_pass": true
+}
