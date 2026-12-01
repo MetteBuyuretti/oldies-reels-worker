@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-01T18:55:56+03:00",
+  "updated_at": "2026-12-01T23:49:30.011+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -1706,7 +1706,7 @@
       "title": "Web sitesi — haber, TR/EN, SEO ve kullanım eksiklerinin giderilmesi",
       "owner": "WORK MASTER/root current conversation",
       "status": "in_progress",
-      "last_checkpoint": "2026-12-01T18:55:56+03:00",
+      "last_checkpoint": "2026-12-01T23:49:30.011+03:00",
       "completed_units": [
         "founder-website-only-scope-recorded",
         "package001-live-server-logs-and-publication-boundary-checked",
@@ -1772,7 +1772,7 @@
         "day4-last-two-public-html-reciprocal2of2-backlink3of3-bodyimage2of2-pass",
         "day4-last-two-browser390-and1536-no-horizontal-overflow-viewport-reset"
       ],
-      "next_step": "Do not recreate the completed27 archive counterparts. Existing full key unrecovered: WordPress field observed empty, OpenAI existing values masked, Windows offline. Prepared Restricted Oldies Website News key form requires explicit new-access confirmation before creation/save; generic continuation is not the affirmative answer. No paid request/cron/live news trigger yet. Independent work: current TR1419 template correction with dated source nuance, remaining14legacy-post and quiz/service reconciliation from existing inventory; retain critical visual/WATCHDOG/live approval gates and Google index acceptance.",
+      "next_step": "Execute founder-approved restricted OpenAI key creation and secure WordPress save when the authenticated browser capability is available. Approval is already granted and must not be requested again. Current tools expose no browser or OpenAI key-management capability. Preserve existing critical code/deployment and paid-request gates.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PACKAGE-001.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/48",
@@ -2329,6 +2329,17 @@
         "daily_two_block_policy_exceeded": true,
         "final_two_report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-ARCHIVE-FINAL-TWO-20261201.md",
         "new_restricted_key_confirmation": "pending; no affirmative response observed"
+      },
+      "provider_key_authorization": {
+        "recorded_at": "2026-12-01T23:49:30.011+03:00",
+        "founder_explicit_approval": true,
+        "approved_action": "Create the prepared restricted Oldies Website News OpenAI key and securely save it in the corresponding WordPress field",
+        "source": "Founder message: Elbette onaylıyorum",
+        "execution_status": "blocked_browser_capability_unavailable",
+        "key_created": false,
+        "key_saved": false,
+        "paid_request_authorized": false,
+        "automatic_publication_authorized": false
       }
     }
   ],
