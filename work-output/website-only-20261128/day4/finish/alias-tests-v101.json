@@ -1,0 +1,520 @@
+{
+    "recorded_at": "2026-12-01T07:28:34+03:00",
+    "runtime": {
+        "php": "8.4.28",
+        "wordpress": "7.1.5"
+    },
+    "counts": {
+        "total": 100,
+        "passed": 100,
+        "failed": 0
+    },
+    "limits": {
+        "isolated_wp": true,
+        "polylang_language_accessor": "fixture backed by real WP postmeta",
+        "production_polylang_integration": false,
+        "production_deploy": false
+    },
+    "checks": [
+        {
+            "name": "seed_5212",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_5213",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_5214",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_5215",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_5216",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_5217",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_5218",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_1694",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_1714",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_3518",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_3519",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_3520",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "seed_3521",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "runs_before_normal_language_canonical_redirects",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "GET_en/radyo-podcastler",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/radio-podcasts\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/radyo-podcastler",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/radio-podcasts\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_en/radyo-instagram",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/radio-instagram\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/radyo-instagram",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/radio-instagram\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_en/instagramdan-gelenler",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/from-instagram\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/instagramdan-gelenler",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/from-instagram\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_en/android-uygulamasi",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/android-app\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/android-uygulamasi",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/android-app\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_en/iphone-uygulamasi",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/iphone-app\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/iphone-uygulamasi",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/iphone-app\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_en/gizlilik-politikasi",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/privacy-policy\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/gizlilik-politikasi",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/privacy-policy\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_en/muzik-tarihi-quiz",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/music-history-quiz\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/muzik-tarihi-quiz",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/music-history-quiz\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_en/oldies-radyo-canli",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/live-radio\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/oldies-radyo-canli",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/live-radio\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_en/radyo-canli-yayin",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/live-radio\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/radyo-canli-yayin",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/live-radio\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_en/yeni-haberler",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/music-news\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/yeni-haberler",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/music-news\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_en/yeni-haberler-2",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/music-news\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_en/yeni-haberler-2",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/en\\/music-news\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_1980lar/kim-wilde-2",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/1980lar\\/kim-wilde\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_1980lar/kim-wilde-2",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/1980lar\\/kim-wilde\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_1980lar/kylie-minogue-2",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/1980lar\\/kylie-minogue\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_1980lar/kylie-minogue-2",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/1980lar\\/kylie-minogue\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_1980lar/bon-jovi-2",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/1980lar\\/bon-jovi\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_1980lar/bon-jovi-2",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/1980lar\\/bon-jovi\\/\",\"status\":301}]"
+        },
+        {
+            "name": "GET_1990lar/radiohead-2",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/1990lar\\/radiohead\\/\",\"status\":301}]"
+        },
+        {
+            "name": "HEAD_1990lar/radiohead-2",
+            "status": "pass",
+            "detail": "[{\"url\":\"http:\\/\\/127.0.0.1:34105\\/1990lar\\/radiohead\\/\",\"status\":301}]"
+        },
+        {
+            "name": "no_redirect_POST_/en/radyo-podcastler/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/radyo-podcastler/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/en/radio-podcasts/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/en/radyo-podcastler/extra/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/en/radyo-podcastler/?preview=true",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/en/radyo-podcastler/?utm_source=test",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/en/radyo-podcastler/?",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/en/radyo-podcastler//",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_//en/radyo-podcastler/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/en/%72adyo-podcastler/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/en/radyo-podcastler/#fragment",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/en/radyo-podcastler/feed/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/wp-admin/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/wp-json/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_redirect_GET_/1980lar/kim-wilde/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "no_trailing_slash_supported",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "excluded_context",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "invalid_target_0",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "invalid_target_1",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "invalid_target_2",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "invalid_target_3",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "invalid_target_4",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "invalid_target_5",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "invalid_target_6",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "invalid_target_7",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "invalid_target_8",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "post_count_unchanged_by_redirects",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_expected_language_1980lar/kim-wilde-2",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_wrong_target_language_rejected_1980lar/kim-wilde-2",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/kim-wilde-2?preview=true",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/kim-wilde-2/extra/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/kim-wilde-2//",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/kim-wilde-2%2f",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_expected_language_1980lar/kylie-minogue-2",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_wrong_target_language_rejected_1980lar/kylie-minogue-2",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/kylie-minogue-2?preview=true",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/kylie-minogue-2/extra/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/kylie-minogue-2//",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/kylie-minogue-2%2f",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_expected_language_1980lar/bon-jovi-2",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_wrong_target_language_rejected_1980lar/bon-jovi-2",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/bon-jovi-2?preview=true",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/bon-jovi-2/extra/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/bon-jovi-2//",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1980lar/bon-jovi-2%2f",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_expected_language_1990lar/radiohead-2",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_wrong_target_language_rejected_1990lar/radiohead-2",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1990lar/radiohead-2?preview=true",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1990lar/radiohead-2/extra/",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1990lar/radiohead-2//",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "tr_extra_rejected_1990lar/radiohead-2%2f",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "unsupported_language_rejected",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "adapter_rejects_unavailable_target_0",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "adapter_rejects_unavailable_target_1",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "adapter_rejects_wrong_language",
+            "status": "pass",
+            "detail": ""
+        },
+        {
+            "name": "cron_option_unchanged",
+            "status": "pass",
+            "detail": ""
+        }
+    ]
+}
