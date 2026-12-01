@@ -1,0 +1,228 @@
+{
+  "checked_at": "2026-12-01T12:17:23.688866+03:00",
+  "scope": "Anonymous public HTTP/HTML, first-image download and reciprocal hreflang; no browser rendering or Google index claim",
+  "pages": [
+    {
+      "tr_id": 1407,
+      "en_id": 5283,
+      "url": "https://oldiesradyo.com/en/beatles-films-abbey-road-crossing-recreated-2028/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/beatles-films-abbey-road-crossing-recreated-2028/",
+      "canonical": [
+        "https://oldiesradyo.com/en/beatles-films-abbey-road-crossing-recreated-2028/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/beatles-filmleri-abbey-road-2028/",
+        "en": "https://oldiesradyo.com/en/beatles-films-abbey-road-crossing-recreated-2028/",
+        "x-default": "https://oldiesradyo.com/beatles-filmleri-abbey-road-2028/"
+      },
+      "h1": [
+        "New Beatles Cast Walks Across Abbey Road"
+      ],
+      "main_chars": 2825,
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/the-beatles.webp?fit=1400%2C800&ssl=1",
+          "alt": "New Beatles Cast Walks Across Abbey Road · Oldies Radyo archive"
+        }
+      ],
+      "first_image_status": 200,
+      "first_image_type": "image/jpeg",
+      "tr_status": 200,
+      "tr_canonical": [
+        "https://oldiesradyo.com/beatles-filmleri-abbey-road-2028/"
+      ],
+      "tr_hreflang": {
+        "tr": "https://oldiesradyo.com/beatles-filmleri-abbey-road-2028/",
+        "en": "https://oldiesradyo.com/en/beatles-films-abbey-road-crossing-recreated-2028/",
+        "x-default": "https://oldiesradyo.com/beatles-filmleri-abbey-road-2028/"
+      },
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true,
+        "first_image_downloads": true,
+        "tr_http200": true,
+        "reciprocal_hreflang": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 1409,
+      "en_id": 5284,
+      "url": "https://oldiesradyo.com/en/axl-rose-tmj-procedure-metlife-stadium-2026/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/axl-rose-tmj-procedure-metlife-stadium-2026/",
+      "canonical": [
+        "https://oldiesradyo.com/en/axl-rose-tmj-procedure-metlife-stadium-2026/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/axl-rose-tmj-metlife-konseri-2026/",
+        "en": "https://oldiesradyo.com/en/axl-rose-tmj-procedure-metlife-stadium-2026/",
+        "x-default": "https://oldiesradyo.com/axl-rose-tmj-metlife-konseri-2026/"
+      },
+      "h1": [
+        "Axl Rose Takes the MetLife Stage After TMJ Procedure"
+      ],
+      "main_chars": 2965,
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/guns-n-roses.webp?fit=330%2C152&ssl=1",
+          "alt": "Axl Rose Takes the MetLife Stage After TMJ Procedure · Oldies Radyo archive"
+        }
+      ],
+      "first_image_status": 200,
+      "first_image_type": "image/jpeg",
+      "tr_status": 200,
+      "tr_canonical": [
+        "https://oldiesradyo.com/axl-rose-tmj-metlife-konseri-2026/"
+      ],
+      "tr_hreflang": {
+        "tr": "https://oldiesradyo.com/axl-rose-tmj-metlife-konseri-2026/",
+        "en": "https://oldiesradyo.com/en/axl-rose-tmj-procedure-metlife-stadium-2026/",
+        "x-default": "https://oldiesradyo.com/axl-rose-tmj-metlife-konseri-2026/"
+      },
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true,
+        "first_image_downloads": true,
+        "tr_http200": true,
+        "reciprocal_hreflang": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 1411,
+      "en_id": 5285,
+      "url": "https://oldiesradyo.com/en/courtney-love-completes-long-awaited-album-2026/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/courtney-love-completes-long-awaited-album-2026/",
+      "canonical": [
+        "https://oldiesradyo.com/en/courtney-love-completes-long-awaited-album-2026/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/courtney-love-yeni-albumu-tamamladi-2026/",
+        "en": "https://oldiesradyo.com/en/courtney-love-completes-long-awaited-album-2026/",
+        "x-default": "https://oldiesradyo.com/courtney-love-yeni-albumu-tamamladi-2026/"
+      },
+      "h1": [
+        "Courtney Love: “The Record I Always Wanted to Make Is Finished”"
+      ],
+      "main_chars": 2852,
+      "images": [
+        {
+          "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/oldies-radyo-share.webp",
+          "alt": "Courtney Love: “The Record I Always Wanted to Make Is Finished” · Oldies Radyo archive"
+        },
+        {
+          "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/news-late-august-2026/courtney-love.svg",
+          "alt": "Oldies Radyo visual for Courtney Love new album news"
+        }
+      ],
+      "first_image_status": 200,
+      "first_image_type": "image/webp",
+      "tr_status": 200,
+      "tr_canonical": [
+        "https://oldiesradyo.com/courtney-love-yeni-albumu-tamamladi-2026/"
+      ],
+      "tr_hreflang": {
+        "tr": "https://oldiesradyo.com/courtney-love-yeni-albumu-tamamladi-2026/",
+        "en": "https://oldiesradyo.com/en/courtney-love-completes-long-awaited-album-2026/",
+        "x-default": "https://oldiesradyo.com/courtney-love-yeni-albumu-tamamladi-2026/"
+      },
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true,
+        "first_image_downloads": true,
+        "tr_http200": true,
+        "reciprocal_hreflang": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 1413,
+      "en_id": 5286,
+      "url": "https://oldiesradyo.com/en/sheryl-crow-pick-you-up-album-2026/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/sheryl-crow-pick-you-up-album-2026/",
+      "canonical": [
+        "https://oldiesradyo.com/en/sheryl-crow-pick-you-up-album-2026/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/sheryl-crow-pick-you-up-2026/",
+        "en": "https://oldiesradyo.com/en/sheryl-crow-pick-you-up-album-2026/",
+        "x-default": "https://oldiesradyo.com/sheryl-crow-pick-you-up-2026/"
+      },
+      "h1": [
+        "Sheryl Crow Seeks Hope Amid Turmoil on New Album"
+      ],
+      "main_chars": 2965,
+      "images": [
+        {
+          "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/oldies-radyo-share.webp",
+          "alt": "Sheryl Crow Seeks Hope Amid Turmoil on New Album · Oldies Radyo archive"
+        },
+        {
+          "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/news-late-august-2026/sheryl-crow.svg",
+          "alt": "Oldies Radyo visual for Sheryl Crow Pick You Up album news"
+        }
+      ],
+      "first_image_status": 200,
+      "first_image_type": "image/webp",
+      "tr_status": 200,
+      "tr_canonical": [
+        "https://oldiesradyo.com/sheryl-crow-pick-you-up-2026/"
+      ],
+      "tr_hreflang": {
+        "tr": "https://oldiesradyo.com/sheryl-crow-pick-you-up-2026/",
+        "en": "https://oldiesradyo.com/en/sheryl-crow-pick-you-up-album-2026/",
+        "x-default": "https://oldiesradyo.com/sheryl-crow-pick-you-up-2026/"
+      },
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true,
+        "first_image_downloads": true,
+        "tr_http200": true,
+        "reciprocal_hreflang": true
+      },
+      "pass": true
+    }
+  ],
+  "passed": 4,
+  "total": 4
+}
