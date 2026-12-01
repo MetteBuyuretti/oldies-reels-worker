@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-01T12:35:10+03:00",
+  "updated_at": "2026-12-01T12:36:17+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -1706,7 +1706,7 @@
       "title": "Web sitesi — haber, TR/EN, SEO ve kullanım eksiklerinin giderilmesi",
       "owner": "WORK MASTER/root current conversation",
       "status": "in_progress",
-      "last_checkpoint": "2026-12-01T12:35:10+03:00",
+      "last_checkpoint": "2026-12-01T12:36:17+03:00",
       "completed_units": [
         "founder-website-only-scope-recorded",
         "package001-live-server-logs-and-publication-boundary-checked",
@@ -1761,9 +1761,12 @@
         "day4-journey-native1405-en5280-published-with-dated-verified-updates",
         "day4-five-more-archive-native-pairs-published-live-html-image-reciprocal5of5-pass",
         "day4-six-changed-en-internal-links-headlines-and-two-body-svg-pass",
-        "day4-archive-package2-finished-report-posted-issue32-7306560726"
+        "day4-archive-package2-finished-report-posted-issue32-7306560726",
+        "day4-six-more-source-reviewed-archive-native-pairs-live-http-image-reciprocal6of6-pass",
+        "day4-four-existing-pages-five-new-en-backlinks-live4of4-pass",
+        "day4-archive-package3-finished-report-posted-issue32-7306911358"
       ],
-      "next_step": "First unfinished archive source1415 Erykah Badu/The Alchemist: verify album/date claims against actual foreign sources, reuse existing Gemini batch05 candidate, then create/validate native EN pair if still absent. Remaining archive subset IDs1113,1415,1417,1419,1421,1423,1425,1429. Do not rerun accepted19-page/15-alias checks. Preserve1113 vs4300/4301 monthly reconciliation and existing EN4974. Provider/cron, critical visual/live approval, Google index and overall continuity remain open.",
+      "next_step": "First unfinished archive1419 Bryan Adams: obtain dated primary source for disputed June2027 country/date claims and reconcile actual Nov6 album release with August archive; publish native EN only if factual gate passes. Preserve1113 monthly reconciliation with4300/4301,14legacy posts and existingEN4974. Founder explicitly confirmed provider key NOT saved. Provider/cron, critical theme externalWATCHDOG/founder gate, Google indexing and whole-site acceptance remain open. Do not repeat25archives/15aliases.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PACKAGE-001.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/48",
@@ -1791,7 +1794,9 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-LIVE-RESULTS-20261201.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306148103",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-ARCHIVE-PACKAGE-2-20261201.md",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306560726"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306560726",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-ARCHIVE-PACKAGE-3-20261201.md",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306911358"
       ],
       "scope": [
         "website",
@@ -1866,7 +1871,7 @@
         }
       },
       "quota_policy": "10–20 minute targeted packages; reuse evidence; no broad repeat crawl; no new paid tools; current remaining quota not measurable",
-      "acceptance": "Previous14 new EN archive pages preserved; five additional native pairs1405/5280,1407/5283,1409/5284,1411/5285,1413/5286 published. Actual public HTTP/HTML plus first-image download and reciprocalTR/ENhreflang5/5 PASS; changed internal-links/headlines6/6 and bodySVG2/2 PASS. This is not browser/mobile rendered acceptance, Google indexing or external WATCHDOG operational PASS. Overall website still in progress.",
+      "acceptance": "25 new native EN archive counterparts published in identified27-source subset. This manual run six new pairs1415/5300,1417/5301,1421/5302,1423/5303,1425/5304,1429/5305 anonymous HTTP/HTML/image/reciprocal6/6PASS; four necessary backlink pages4/4PASS(five hrefs). No rendered mobile, Google indexing, provider/cron, externalWATCHDOG or whole-website PASS claimed.",
       "resource_plan": {
         "recorded_at": "2026-11-28T11:51:09+03:00",
         "target_dates": [
@@ -2074,9 +2079,45 @@
           "new_costs": 0,
           "remaining_work_quota_measured": false,
           "reason": "At least two concrete production packages were already recorded today and prior active-time nonconformance remains recorded."
+        },
+        {
+          "date": "2026-12-01",
+          "status": "checkpointed",
+          "package": "Manual archive package03: six source-reviewed native EN counterparts",
+          "founder_explicit_manual_continuation": true,
+          "started_at": "2026-12-01T12:24:47+03:00",
+          "checkpoint_at": "2026-12-01T12:36:17+03:00",
+          "budget_active_minutes_max": 15,
+          "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-ARCHIVE-PACKAGE-3-20261201.md",
+          "new_en_ids": [
+            5300,
+            5301,
+            5302,
+            5303,
+            5304,
+            5305
+          ],
+          "live_html_image_reciprocal_acceptance_passed": 6,
+          "changed_backlink_pages_passed": 4,
+          "changed_backlink_href_count": 5,
+          "previous_passed_test_runs_repeated": false,
+          "provider_calls": 0,
+          "cron_triggers": 0,
+          "new_costs": 0,
+          "remaining_work_quota_measured": false,
+          "whole_website_complete": false,
+          "stored_same_day_start_or_resume_records_before_run": [
+            "2026-12-01T06:30:41+03:00",
+            "2026-12-01T06:49:45+03:00",
+            "2026-12-01T11:58:02+03:00",
+            "2026-12-01T12:09:43+03:00"
+          ],
+          "policy_daily_blocks": 2,
+          "policy_daily_block_limit_changed": false,
+          "concurrent_scheduled_skip_preserved": true
         }
       ],
-      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.\n30Nov04:26TSI: founder requested extra work; four live theme sources snapshotted, actual Gemini Pro code and DeepSeek review delivered; MASTER adjusted both Elvis sources and persisted candidate+preview. Static-only; runtime/render/staging/live acceptance not claimed.\n30Nov06:20TSI: realclosure has six live service translations and ENnewscacherecovery; isolatedrealWPtemplate18checksPASS. RuntimeUTF8defect fixed. Podcastpublicationqualitygate retained. BrowsercontrolinfrastructurestoppedviewportQA; don't claim visualPASS.\n01Dec06:36TSI: seven existing service pairs actual browser EN-TR-EN roundtrips7/7 pass; podcast content link reached correct ENInstagram. No website writes. Visual evidence actually posted issue43 comment7299864777; external receipt pending. Next bounded work old podcast ENalias; visual gate does not hold all independent work.\n01Dec07:23TSI: Founder requested completion today, no new future plan as substitute. Eleven exact EN legacy aliases applied, isolated WP7.1.5 PHP8.4.28 runtime63/63 and liveHTTP11/11. Twenty-seven template-rendered TR archive full bodies captured; first5 newEN drafts5233–5237 native-paired, not yet published. Four same-source photos copied to WPmedia; no TR body rewrite. Candidate preparation by actual verified GeminiPro and DeepSeek; MASTER sole live writer. Independent internal review is not external WATCHDOG.\n01Dec12:03TSI: actual checkpoint after founder status request. Alias1.0.1 live15/15 and isolatedWP100/100;14 fullEN archive pages live/nativepaired, anonymousHTML14/14. Five drafts5265–5269 recovered from WP and completed; no duplicate creation.13 of27 identified archive sources remain; historical14legacy posts and EN4974 not newly counted. Finished-only report actually posted issue32 comment7306148103; external receipt/PASS absent. Prior long run exceeded15min cap and is not relabelled compliant; interruption07:37→11:58 not continuous work. No quota percentage inferred. Full scope remains in progress.\n01Dec12:20TSI: Founder explicitly requested continuation. One bounded five-article package completed from existing Gemini04 candidate. Journey actual May/Aug/Nov source conflicts reconciled with dated updates; Beatles/Axl/Courtney/Sheryl source and editorial fixes applied. Native5pairs published, publicHTTP/image/reciprocal5/5; changed6links/headlines and2SVG pass. Previous14 finished articles not reproduced; only EN5269 Journeyhref changed as necessary backlink. TotalnewEN19,8remaining in27-source subset, not global missingcount. Finished-only WD report actually posted7306560726, external receipt/PASS not inferred. No new providers/cron/keys/criticaltheme deployment.\n01Dec12:35TSI: Scheduled resume read current SHA349bbfc and counted same-day work. No third production package opened because the two-block daily cap was already consumed; prior time-cap nonconformance remains explicit. No completed tests repeated, no site/cron/provider/theme action, and no quota percentage inferred. Next eligible single step remains source1415; overall website scope remains in progress.",
+      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.\n30Nov04:26TSI: founder requested extra work; four live theme sources snapshotted, actual Gemini Pro code and DeepSeek review delivered; MASTER adjusted both Elvis sources and persisted candidate+preview. Static-only; runtime/render/staging/live acceptance not claimed.\n30Nov06:20TSI: realclosure has six live service translations and ENnewscacherecovery; isolatedrealWPtemplate18checksPASS. RuntimeUTF8defect fixed. Podcastpublicationqualitygate retained. BrowsercontrolinfrastructurestoppedviewportQA; don't claim visualPASS.\n01Dec06:36TSI: seven existing service pairs actual browser EN-TR-EN roundtrips7/7 pass; podcast content link reached correct ENInstagram. No website writes. Visual evidence actually posted issue43 comment7299864777; external receipt pending. Next bounded work old podcast ENalias; visual gate does not hold all independent work.\n01Dec07:23TSI: Founder requested completion today, no new future plan as substitute. Eleven exact EN legacy aliases applied, isolated WP7.1.5 PHP8.4.28 runtime63/63 and liveHTTP11/11. Twenty-seven template-rendered TR archive full bodies captured; first5 newEN drafts5233–5237 native-paired, not yet published. Four same-source photos copied to WPmedia; no TR body rewrite. Candidate preparation by actual verified GeminiPro and DeepSeek; MASTER sole live writer. Independent internal review is not external WATCHDOG.\n01Dec12:03TSI: actual checkpoint after founder status request. Alias1.0.1 live15/15 and isolatedWP100/100;14 fullEN archive pages live/nativepaired, anonymousHTML14/14. Five drafts5265–5269 recovered from WP and completed; no duplicate creation.13 of27 identified archive sources remain; historical14legacy posts and EN4974 not newly counted. Finished-only report actually posted issue32 comment7306148103; external receipt/PASS absent. Prior long run exceeded15min cap and is not relabelled compliant; interruption07:37→11:58 not continuous work. No quota percentage inferred. Full scope remains in progress.\n01Dec12:20TSI: Founder explicitly requested continuation. One bounded five-article package completed from existing Gemini04 candidate. Journey actual May/Aug/Nov source conflicts reconciled with dated updates; Beatles/Axl/Courtney/Sheryl source and editorial fixes applied. Native5pairs published, publicHTTP/image/reciprocal5/5; changed6links/headlines and2SVG pass. Previous14 finished articles not reproduced; only EN5269 Journeyhref changed as necessary backlink. TotalnewEN19,8remaining in27-source subset, not global missingcount. Finished-only WD report actually posted7306560726, external receipt/PASS not inferred. No new providers/cron/keys/criticaltheme deployment.\n01Dec12:35TSI: Scheduled resume read current SHA349bbfc and counted same-day work. No third production package opened because the two-block daily cap was already consumed; prior time-cap nonconformance remains explicit. No completed tests repeated, no site/cron/provider/theme action, and no quota percentage inferred. Next eligible single step remains source1415; overall website scope remains in progress.\n01Dec 12:36TSI: Founder manual continuation/all-work-today and actual key-not-saved reply recorded. Six newEN5300-5305 native-paired/published; realHTTP/image/reciprocal6/6PASS; four backlink pages/five hrefs4/4PASS. Total25of27archive subset;1113monthly/1419Bryan still open, not global backlog. WDfinished-report issue32/7306911358 posted, no receipt/PASS inferred. FreshSHA conflict revealed concurrent scheduled12:35skip; preserved its exact guard/history/note and all other task/coordination edits. This independently authorized manual run began12:24:47;15min cap preserved. No provider/cron/key/criticaltheme/cost action; original daily policy and prior nonconformance retained.",
       "timeline_assessment": {
         "recorded_at": "2026-11-29T18:08:00+03:00",
         "previous_3_to_4_week_estimate": "withdrawn_unsupported_assumed_throughput",
@@ -2116,10 +2157,10 @@
         "quota_remaining_percentage": null,
         "completed_live_alias_count": 15,
         "archive_drafts": [],
-        "archive_published_count": 19,
+        "archive_published_count": 25,
         "external_watchdog_report_sent": true,
-        "last_checkpoint": "2026-12-01T12:35:10+03:00",
-        "last_resume_at": "2026-12-01T12:09:43+03:00",
+        "last_checkpoint": "2026-12-01T12:36:17+03:00",
+        "last_resume_at": "2026-12-01T12:24:47+03:00",
         "archive_pairs": [
           {
             "tr": 908,
@@ -2196,20 +2237,38 @@
           {
             "tr": 1413,
             "en": 5286
+          },
+          {
+            "tr": 1415,
+            "en": 5300
+          },
+          {
+            "tr": 1417,
+            "en": 5301
+          },
+          {
+            "tr": 1421,
+            "en": 5302
+          },
+          {
+            "tr": 1423,
+            "en": 5303
+          },
+          {
+            "tr": 1425,
+            "en": 5304
+          },
+          {
+            "tr": 1429,
+            "en": 5305
           }
         ],
         "archive_subset_remaining_ids": [
           1113,
-          1415,
-          1417,
-          1419,
-          1421,
-          1423,
-          1425,
-          1429
+          1419
         ],
         "archive_remaining_count_is_whole_site_count": false,
-        "external_watchdog_report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306560726",
+        "external_watchdog_report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306911358",
         "external_watchdog_receipt_observed": false,
         "external_watchdog_pass": false,
         "whole_website_complete": false,
@@ -2218,7 +2277,10 @@
         "prior_long_run_respected_15_minute_cap": false,
         "prior_time_cap_nonconformance_recorded": true,
         "daily_limit_guard_at": "2026-12-01T12:35:10+03:00",
-        "new_production_block_opened_by_scheduled_run": false
+        "new_production_block_opened_by_scheduled_run": false,
+        "founder_key_saved": false,
+        "founder_key_confirmation_date": "2026-12-01",
+        "founder_key_confirmation_evidence": "Actual async reply: Henüz kaydetmedim; no secret received"
       }
     }
   ],
