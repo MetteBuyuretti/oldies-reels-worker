@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-01T06:36:23+03:00",
+  "updated_at": "2026-12-01T07:23:00+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -1706,7 +1706,7 @@
       "title": "Web sitesi — haber, TR/EN, SEO ve kullanım eksiklerinin giderilmesi",
       "owner": "WORK MASTER/root current conversation",
       "status": "in_progress",
-      "last_checkpoint": "2026-12-01T06:36:23+03:00",
+      "last_checkpoint": "2026-12-01T07:23:00+03:00",
       "completed_units": [
         "founder-website-only-scope-recorded",
         "package001-live-server-logs-and-publication-boundary-checked",
@@ -1752,9 +1752,10 @@
         "day3-visual-real-wp715-php8427-template18of18-pass",
         "day3-visual-native-private-preview-eight-widths-pass-no-horizontal-overflow",
         "day4-seven-existing-service-native-pairs-first-real-browser-language-roundtrip7of7-pass",
-        "day4-visual-review-request-really-posted-issue43-receipt-still-pending"
+        "day4-visual-review-request-really-posted-issue43-receipt-still-pending",
+        "day4-eleven-legacy-en-aliases-live301-real-wp63checks-pass"
       ],
-      "next_step": "Read actual old /en/radyo-podcastler/ behavior and active resolver source; prepare smallest reversible alias fix to native /en/radio-podcasts/, preserving pair459/5212. Visual critical gate stays scoped to visual deployment; it must not block independent language/SEO packages. WEB01 credential and natural cron continuity remain open; do not repeat closed SSH/RemoteDC or invoke providers/cron.",
+      "next_step": "Today completion directive: finish source-reviewed first five archive drafts (5233–5237), preserve native pairs and actual template-backed TR sources; publish only after content/source checks, then real visitor HTTP/canonical/hreflang/image QA. DeepSeek four-artist exact alias candidate received, not applied. WEB01 provider/cron and critical visual gates remain open.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PACKAGE-001.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/48",
@@ -1777,7 +1778,8 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-3-BLOCK-1.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-BLOCK-1.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day4/service-language-roundtrips.json",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/43#issuecomment-7299864777"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/43#issuecomment-7299864777",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day4/finish/CHECKPOINT-0723.md"
       ],
       "scope": [
         "website",
@@ -1996,7 +1998,7 @@
           "next_single_step": "external WORK WATCHDOG receipt and founder visual/live approval for the pinned two-file candidate"
         }
       ],
-      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.\n30Nov04:26TSI: founder requested extra work; four live theme sources snapshotted, actual Gemini Pro code and DeepSeek review delivered; MASTER adjusted both Elvis sources and persisted candidate+preview. Static-only; runtime/render/staging/live acceptance not claimed.\n30Nov06:20TSI: realclosure has six live service translations and ENnewscacherecovery; isolatedrealWPtemplate18checksPASS. RuntimeUTF8defect fixed. Podcastpublicationqualitygate retained. BrowsercontrolinfrastructurestoppedviewportQA; don't claim visualPASS.\n01Dec06:36TSI: seven existing service pairs actual browser EN-TR-EN roundtrips7/7 pass; podcast content link reached correct ENInstagram. No website writes. Visual evidence actually posted issue43 comment7299864777; external receipt pending. Next bounded work old podcast ENalias; visual gate does not hold all independent work.",
+      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.\n30Nov04:26TSI: founder requested extra work; four live theme sources snapshotted, actual Gemini Pro code and DeepSeek review delivered; MASTER adjusted both Elvis sources and persisted candidate+preview. Static-only; runtime/render/staging/live acceptance not claimed.\n30Nov06:20TSI: realclosure has six live service translations and ENnewscacherecovery; isolatedrealWPtemplate18checksPASS. RuntimeUTF8defect fixed. Podcastpublicationqualitygate retained. BrowsercontrolinfrastructurestoppedviewportQA; don't claim visualPASS.\n01Dec06:36TSI: seven existing service pairs actual browser EN-TR-EN roundtrips7/7 pass; podcast content link reached correct ENInstagram. No website writes. Visual evidence actually posted issue43 comment7299864777; external receipt pending. Next bounded work old podcast ENalias; visual gate does not hold all independent work.\n01Dec07:23TSI: Founder requested completion today, no new future plan as substitute. Eleven exact EN legacy aliases applied, isolated WP7.1.5 PHP8.4.28 runtime63/63 and liveHTTP11/11. Twenty-seven template-rendered TR archive full bodies captured; first5 newEN drafts5233–5237 native-paired, not yet published. Four same-source photos copied to WPmedia; no TR body rewrite. Candidate preparation by actual verified GeminiPro and DeepSeek; MASTER sole live writer. Independent internal review is not external WATCHDOG.",
       "timeline_assessment": {
         "recorded_at": "2026-11-29T18:08:00+03:00",
         "previous_3_to_4_week_estimate": "withdrawn_unsupported_assumed_throughput",
@@ -2028,6 +2030,22 @@
           "2026-12-02"
         ],
         "first_execution": "Two real external conversations dispatched, received and replied; no production changes"
+      },
+      "today_completion_run": {
+        "started_at": "2026-12-01T06:49:45+03:00",
+        "founder_requested_finish_today": true,
+        "prior_daily_blocks_preserved": true,
+        "quota_remaining_percentage": null,
+        "completed_live_alias_count": 11,
+        "archive_drafts": [
+          5233,
+          5234,
+          5235,
+          5236,
+          5237
+        ],
+        "archive_published_count": 0,
+        "external_watchdog_report_sent": false
       }
     }
   ],
