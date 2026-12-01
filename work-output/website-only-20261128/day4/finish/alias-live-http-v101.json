@@ -1,0 +1,145 @@
+{
+  "recorded_at": "2026-12-01T07:31:40.774137+03:00",
+  "method": "public HEAD requests with redirects disabled; no credentials, no POST, no provider calls",
+  "counts": {
+    "total": 15,
+    "passed": 15
+  },
+  "results": [
+    {
+      "source": "https://oldiesradyo.com/en/radyo-podcastler/",
+      "expected": "https://oldiesradyo.com/en/radio-podcasts/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/radio-podcasts/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "35.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/en/radyo-instagram/",
+      "expected": "https://oldiesradyo.com/en/radio-instagram/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/radio-instagram/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "18.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/en/instagramdan-gelenler/",
+      "expected": "https://oldiesradyo.com/en/from-instagram/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/from-instagram/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "30.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/en/android-uygulamasi/",
+      "expected": "https://oldiesradyo.com/en/android-app/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/android-app/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "29.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/en/iphone-uygulamasi/",
+      "expected": "https://oldiesradyo.com/en/iphone-app/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/iphone-app/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "24.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/en/gizlilik-politikasi/",
+      "expected": "https://oldiesradyo.com/en/privacy-policy/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/privacy-policy/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "27.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/en/muzik-tarihi-quiz/",
+      "expected": "https://oldiesradyo.com/en/music-history-quiz/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/music-history-quiz/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "20.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/en/oldies-radyo-canli/",
+      "expected": "https://oldiesradyo.com/en/live-radio/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/live-radio/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "18.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/en/radyo-canli-yayin/",
+      "expected": "https://oldiesradyo.com/en/live-radio/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/live-radio/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "20.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/en/yeni-haberler/",
+      "expected": "https://oldiesradyo.com/en/music-news/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/music-news/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "22.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/en/yeni-haberler-2/",
+      "expected": "https://oldiesradyo.com/en/music-news/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/en/music-news/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "33.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/1980lar/kim-wilde-2/",
+      "expected": "https://oldiesradyo.com/1980lar/kim-wilde/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/1980lar/kim-wilde/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "17.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/1980lar/kylie-minogue-2/",
+      "expected": "https://oldiesradyo.com/1980lar/kylie-minogue/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/1980lar/kylie-minogue/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "36.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/1980lar/bon-jovi-2/",
+      "expected": "https://oldiesradyo.com/1980lar/bon-jovi/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/1980lar/bon-jovi/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "31.mdw _atomic_dca MISS",
+      "pass": true
+    },
+    {
+      "source": "https://oldiesradyo.com/1990lar/radiohead-2/",
+      "expected": "https://oldiesradyo.com/1990lar/radiohead/",
+      "status": 301,
+      "location": "https://oldiesradyo.com/1990lar/radiohead/",
+      "redirect_by": "Oldies EN Legacy Aliases",
+      "cache": "23.mdw _atomic_dca MISS",
+      "pass": true
+    }
+  ]
+}
