@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-01T07:23:00+03:00",
+  "updated_at": "2026-12-01T12:02:59+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -1706,7 +1706,7 @@
       "title": "Web sitesi — haber, TR/EN, SEO ve kullanım eksiklerinin giderilmesi",
       "owner": "WORK MASTER/root current conversation",
       "status": "in_progress",
-      "last_checkpoint": "2026-12-01T07:23:00+03:00",
+      "last_checkpoint": "2026-12-01T12:02:59+03:00",
       "completed_units": [
         "founder-website-only-scope-recorded",
         "package001-live-server-logs-and-publication-boundary-checked",
@@ -1753,9 +1753,13 @@
         "day3-visual-native-private-preview-eight-widths-pass-no-horizontal-overflow",
         "day4-seven-existing-service-native-pairs-first-real-browser-language-roundtrip7of7-pass",
         "day4-visual-review-request-really-posted-issue43-receipt-still-pending",
-        "day4-eleven-legacy-en-aliases-live301-real-wp63checks-pass"
+        "day4-eleven-legacy-en-aliases-live301-real-wp63checks-pass",
+        "day4-fifteen-exact-legacy-aliases-live301-real-wp100checks-pass",
+        "day4-four-duplicate-tr-artist-stubs-resolved-to-protected-native-pairs",
+        "day4-fourteen-full-en-archive-pages-published-native-paired-live-html14of14-pass",
+        "day4-finished-work-report-posted-to-shared-watchdog-issue32-7306148103"
       ],
-      "next_step": "Today completion directive: finish source-reviewed first five archive drafts (5233–5237), preserve native pairs and actual template-backed TR sources; publish only after content/source checks, then real visitor HTTP/canonical/hreflang/image QA. DeepSeek four-artist exact alias candidate received, not applied. WEB01 provider/cron and critical visual gates remain open.",
+      "next_step": "First unfinished source-reviewed archive item 1405 Journey: reconcile unverified Cain/Perry details and archive tense before creating native EN pair. Preserve 14 new published pairs and 15 live aliases; do not rerun their passed tests. Keep 1113 separate from existing4300/4301 monthly pair until content/canonical reconciliation. WEB01 actual provider/cron natural continuity, critical visual live approval and Google index remain open. Do not treat shared WATCHDOG report posting as receipt/PASS.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/PACKAGE-001.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/48",
@@ -1779,7 +1783,9 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-BLOCK-1.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day4/service-language-roundtrips.json",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/43#issuecomment-7299864777",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day4/finish/CHECKPOINT-0723.md"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/day4/finish/CHECKPOINT-0723.md",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-LIVE-RESULTS-20261201.md",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306148103"
       ],
       "scope": [
         "website",
@@ -1854,7 +1860,7 @@
         }
       },
       "quota_policy": "10–20 minute targeted packages; reuse evidence; no broad repeat crawl; no new paid tools; current remaining quota not measurable",
-      "acceptance": "Visual candidate: isolated real WordPress runtime 18/18 PASS and authenticated native private-preview viewport matrix 8/8 PASS; no live theme deployment, no formal external WATCHDOG receipt and no founder visual/live acceptance yet. Existing EN news cache repair and seven published native-paired service pages preserved. Provider/API credential and natural cron continuity remain unproven.",
+      "acceptance": "Fourteen new archive EN pages published/native-paired: anonymous visitor HTML14/14 PASS, not rendered/browser-roundtrip/Google-index acceptance. Fifteen exact aliases live301/Location15/15, isolated real WP7.1.5 PHP8.4.28 runtime100/100. Prior visual18runtime/8viewport candidate preserved; no critical live theme deployment, external WATCHDOG receipt or overall website closure.",
       "resource_plan": {
         "recorded_at": "2026-11-28T11:51:09+03:00",
         "target_dates": [
@@ -1996,9 +2002,34 @@
           "result": "technical_and_private_preview_pass_live_gate_pending",
           "live_change": false,
           "next_single_step": "external WORK WATCHDOG receipt and founder visual/live approval for the pinned two-file candidate"
+        },
+        {
+          "date": "2026-12-01",
+          "status": "checkpointed",
+          "package": "Resume five existing archive drafts and report actual completed website work",
+          "resumed_at": "2026-12-01T11:58:02+03:00",
+          "checkpoint_at": "2026-12-01T12:02:59+03:00",
+          "report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/website-only-20261128/DAY-4-LIVE-RESULTS-20261201.md",
+          "actual_completed_en_ids": [
+            5265,
+            5266,
+            5267,
+            5268,
+            5269
+          ],
+          "prior_finished_en_count": 9,
+          "total_today_new_en_count": 14,
+          "provider_calls": 0,
+          "cron_triggers": 0,
+          "new_costs": 0,
+          "quota_remaining_measured": false,
+          "prior_blocks_preserved": true,
+          "policy_max_daily_blocks": 2,
+          "policy_max_run_active_minutes": 15,
+          "prior_long_run_cap_nonconformance": true
         }
       ],
-      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.\n30Nov04:26TSI: founder requested extra work; four live theme sources snapshotted, actual Gemini Pro code and DeepSeek review delivered; MASTER adjusted both Elvis sources and persisted candidate+preview. Static-only; runtime/render/staging/live acceptance not claimed.\n30Nov06:20TSI: realclosure has six live service translations and ENnewscacherecovery; isolatedrealWPtemplate18checksPASS. RuntimeUTF8defect fixed. Podcastpublicationqualitygate retained. BrowsercontrolinfrastructurestoppedviewportQA; don't claim visualPASS.\n01Dec06:36TSI: seven existing service pairs actual browser EN-TR-EN roundtrips7/7 pass; podcast content link reached correct ENInstagram. No website writes. Visual evidence actually posted issue43 comment7299864777; external receipt pending. Next bounded work old podcast ENalias; visual gate does not hold all independent work.\n01Dec07:23TSI: Founder requested completion today, no new future plan as substitute. Eleven exact EN legacy aliases applied, isolated WP7.1.5 PHP8.4.28 runtime63/63 and liveHTTP11/11. Twenty-seven template-rendered TR archive full bodies captured; first5 newEN drafts5233–5237 native-paired, not yet published. Four same-source photos copied to WPmedia; no TR body rewrite. Candidate preparation by actual verified GeminiPro and DeepSeek; MASTER sole live writer. Independent internal review is not external WATCHDOG.",
+      "note": "29Nov18:20TSI: founder directed external coding/long tasks; actual GeminiPro andDeepSeek receipts/deliveries obtained. Source access barrier addressed with three main-text captures; Master protected native630/1714 pair. Complete program persisted; no automatic wakeup or production repair claimed.\n30Nov04:26TSI: founder requested extra work; four live theme sources snapshotted, actual Gemini Pro code and DeepSeek review delivered; MASTER adjusted both Elvis sources and persisted candidate+preview. Static-only; runtime/render/staging/live acceptance not claimed.\n30Nov06:20TSI: realclosure has six live service translations and ENnewscacherecovery; isolatedrealWPtemplate18checksPASS. RuntimeUTF8defect fixed. Podcastpublicationqualitygate retained. BrowsercontrolinfrastructurestoppedviewportQA; don't claim visualPASS.\n01Dec06:36TSI: seven existing service pairs actual browser EN-TR-EN roundtrips7/7 pass; podcast content link reached correct ENInstagram. No website writes. Visual evidence actually posted issue43 comment7299864777; external receipt pending. Next bounded work old podcast ENalias; visual gate does not hold all independent work.\n01Dec07:23TSI: Founder requested completion today, no new future plan as substitute. Eleven exact EN legacy aliases applied, isolated WP7.1.5 PHP8.4.28 runtime63/63 and liveHTTP11/11. Twenty-seven template-rendered TR archive full bodies captured; first5 newEN drafts5233–5237 native-paired, not yet published. Four same-source photos copied to WPmedia; no TR body rewrite. Candidate preparation by actual verified GeminiPro and DeepSeek; MASTER sole live writer. Independent internal review is not external WATCHDOG.\n01Dec12:03TSI: actual checkpoint after founder status request. Alias1.0.1 live15/15 and isolatedWP100/100;14 fullEN archive pages live/nativepaired, anonymousHTML14/14. Five drafts5265–5269 recovered from WP and completed; no duplicate creation.13 of27 identified archive sources remain; historical14legacy posts and EN4974 not newly counted. Finished-only report actually posted issue32 comment7306148103; external receipt/PASS absent. Prior long run exceeded15min cap and is not relabelled compliant; interruption07:37→11:58 not continuous work. No quota percentage inferred. Full scope remains in progress.",
       "timeline_assessment": {
         "recorded_at": "2026-11-29T18:08:00+03:00",
         "previous_3_to_4_week_estimate": "withdrawn_unsupported_assumed_throughput",
@@ -2036,16 +2067,94 @@
         "founder_requested_finish_today": true,
         "prior_daily_blocks_preserved": true,
         "quota_remaining_percentage": null,
-        "completed_live_alias_count": 11,
-        "archive_drafts": [
-          5233,
-          5234,
-          5235,
-          5236,
-          5237
+        "completed_live_alias_count": 15,
+        "archive_drafts": [],
+        "archive_published_count": 14,
+        "external_watchdog_report_sent": true,
+        "last_checkpoint": "2026-12-01T12:02:59+03:00",
+        "last_resume_at": "2026-12-01T11:58:02+03:00",
+        "archive_pairs": [
+          {
+            "tr": 908,
+            "en": 5233
+          },
+          {
+            "tr": 917,
+            "en": 5234
+          },
+          {
+            "tr": 987,
+            "en": 5235
+          },
+          {
+            "tr": 1101,
+            "en": 5236
+          },
+          {
+            "tr": 1103,
+            "en": 5237
+          },
+          {
+            "tr": 1105,
+            "en": 5253
+          },
+          {
+            "tr": 1107,
+            "en": 5254
+          },
+          {
+            "tr": 1109,
+            "en": 5255
+          },
+          {
+            "tr": 1111,
+            "en": 5256
+          },
+          {
+            "tr": 1394,
+            "en": 5265
+          },
+          {
+            "tr": 1396,
+            "en": 5266
+          },
+          {
+            "tr": 1398,
+            "en": 5267
+          },
+          {
+            "tr": 1401,
+            "en": 5268
+          },
+          {
+            "tr": 1403,
+            "en": 5269
+          }
         ],
-        "archive_published_count": 0,
-        "external_watchdog_report_sent": false
+        "archive_subset_remaining_ids": [
+          1113,
+          1405,
+          1407,
+          1409,
+          1411,
+          1413,
+          1415,
+          1417,
+          1419,
+          1421,
+          1423,
+          1425,
+          1429
+        ],
+        "archive_remaining_count_is_whole_site_count": false,
+        "external_watchdog_report_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7306148103",
+        "external_watchdog_receipt_observed": false,
+        "external_watchdog_pass": false,
+        "whole_website_complete": false,
+        "remaining_quota_percentage": null,
+        "unattended_work_during_interruption_claimed": false,
+        "prior_long_run_respected_15_minute_cap": false,
+        "prior_time_cap_nonconformance_recorded": true
       }
     }
   ],
