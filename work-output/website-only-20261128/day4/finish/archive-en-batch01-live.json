@@ -1,0 +1,211 @@
+{
+  "checked_at": "2026-12-01T07:27:04.038195+03:00",
+  "scope": "Actual anonymous public HTTP/HTML; no browser rendering or Google index claim",
+  "pages": [
+    {
+      "tr_id": 908,
+      "en_id": 5233,
+      "url": "https://oldiesradyo.com/en/rolling-stones-foreign-tongues-uk-number-1/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/rolling-stones-foreign-tongues-uk-number-1/",
+      "canonical": [
+        "https://oldiesradyo.com/en/rolling-stones-foreign-tongues-uk-number-1/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/rolling-stones-foreign-tongues-ingiltere-bir-numara/",
+        "en": "https://oldiesradyo.com/en/rolling-stones-foreign-tongues-uk-number-1/",
+        "x-default": "https://oldiesradyo.com/rolling-stones-foreign-tongues-ingiltere-bir-numara/"
+      },
+      "h1": [
+        "The Rolling Stones Top the UK Chart with New Album Foreign Tongues"
+      ],
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/rolling-stones-foreign-tongues-hd-v39.jpg?fit=1100%2C580&ssl=1",
+          "alt": "The Rolling Stones Top the UK Chart with New Album Foreign Tongues · Oldies Radyo archive"
+        }
+      ],
+      "main_chars": 4112,
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 917,
+      "en_id": 5234,
+      "url": "https://oldiesradyo.com/en/bon-jovi-madison-square-garden-always-bed-of-roses-2026/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/bon-jovi-madison-square-garden-always-bed-of-roses-2026/",
+      "canonical": [
+        "https://oldiesradyo.com/en/bon-jovi-madison-square-garden-always-bed-of-roses-2026/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/bon-jovi-msg-always-bed-of-roses-2026/",
+        "en": "https://oldiesradyo.com/en/bon-jovi-madison-square-garden-always-bed-of-roses-2026/",
+        "x-default": "https://oldiesradyo.com/bon-jovi-msg-always-bed-of-roses-2026/"
+      },
+      "h1": [
+        "Bon Jovi Deliver a First at Madison Square Garden After Seven Years"
+      ],
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/bon-jovi-msg-2026.webp?fit=1600%2C1000&ssl=1",
+          "alt": "Bon Jovi Deliver a First at Madison Square Garden After Seven Years · Oldies Radyo archive"
+        }
+      ],
+      "main_chars": 5134,
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 987,
+      "en_id": 5235,
+      "url": "https://oldiesradyo.com/en/paul-mccartney-first-mercury-prize-shortlist-2026/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/paul-mccartney-first-mercury-prize-shortlist-2026/",
+      "canonical": [
+        "https://oldiesradyo.com/en/paul-mccartney-first-mercury-prize-shortlist-2026/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/paul-mccartney-ilk-mercury-prize-adayligi-2026/",
+        "en": "https://oldiesradyo.com/en/paul-mccartney-first-mercury-prize-shortlist-2026/",
+        "x-default": "https://oldiesradyo.com/paul-mccartney-ilk-mercury-prize-adayligi-2026/"
+      },
+      "h1": [
+        "Paul McCartney Reaches a Career First with Mercury Prize Shortlist"
+      ],
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/paul-mccartney-mercury-2026.webp?fit=1600%2C1000&ssl=1",
+          "alt": "Paul McCartney Reaches a Career First with Mercury Prize Shortlist · Oldies Radyo archive"
+        },
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/paul-mccartney-mercury-shortlist-2026.webp?ssl=1",
+          "alt": "Official graphic announcing The Boys of Dungeon Lane’s selection for the 2026 Mercury Prize shortlist"
+        }
+      ],
+      "main_chars": 4728,
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 1101,
+      "en_id": 5236,
+      "url": "https://oldiesradyo.com/en/whitney-houston-wh1tney-barbie-2026-2/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/whitney-houston-wh1tney-barbie-2026-2/",
+      "canonical": [
+        "https://oldiesradyo.com/en/whitney-houston-wh1tney-barbie-2026-2/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/whitney-houston-wh1tney-barbie-2026/",
+        "en": "https://oldiesradyo.com/en/whitney-houston-wh1tney-barbie-2026-2/",
+        "x-default": "https://oldiesradyo.com/whitney-houston-wh1tney-barbie-2026/"
+      },
+      "h1": [
+        "Whitney Houston’s 1987 Look Becomes a Barbie Doll"
+      ],
+      "images": [
+        {
+          "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/whitney-houston-2026.webp?fit=1400%2C800&ssl=1",
+          "alt": "Whitney Houston’s 1987 Look Becomes a Barbie Doll · Oldies Radyo archive"
+        }
+      ],
+      "main_chars": 2921,
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true
+      },
+      "pass": true
+    },
+    {
+      "tr_id": 1103,
+      "en_id": 5237,
+      "url": "https://oldiesradyo.com/en/new-radicals-new-song-after-28-years/",
+      "status": 200,
+      "final": "https://oldiesradyo.com/en/new-radicals-new-song-after-28-years/",
+      "canonical": [
+        "https://oldiesradyo.com/en/new-radicals-new-song-after-28-years/"
+      ],
+      "hreflang": {
+        "tr": "https://oldiesradyo.com/new-radicals-28-yil-sonra-yeni-sarki/",
+        "en": "https://oldiesradyo.com/en/new-radicals-new-song-after-28-years/",
+        "x-default": "https://oldiesradyo.com/new-radicals-28-yil-sonra-yeni-sarki/"
+      },
+      "h1": [
+        "New Radicals Release New Song After 28 Years"
+      ],
+      "images": [
+        {
+          "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/oldies-radyo-share.webp",
+          "alt": "New Radicals Release New Song After 28 Years · Oldies Radyo archive"
+        },
+        {
+          "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/news-august-2026/new-radicals-2026.svg",
+          "alt": "Oldies Radyo news visual titled New Radicals release a new song after 28 years"
+        }
+      ],
+      "main_chars": 3550,
+      "checks": {
+        "http200": true,
+        "no_redirect": true,
+        "self_canonical": true,
+        "one_h1": true,
+        "en_html": true,
+        "tr_hreflang": true,
+        "en_hreflang_self": true,
+        "main_full": true,
+        "archive_note": true,
+        "image_present": true,
+        "saved_body_exact": true
+      },
+      "pass": true
+    }
+  ],
+  "passed": 5,
+  "total": 5
+}
