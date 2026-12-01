@@ -1,0 +1,479 @@
+{
+  "checkpoint_at": "2026-12-01T12:34:44+03:00",
+  "package": "WEB archive package03 — six source-reviewed native EN counterparts",
+  "started_at": "2026-12-01T12:24:47+03:00",
+  "owner": "WORK MASTER/root",
+  "source": "Existing actual GeminiPro batches05/06; MASTER foreign-source verification and live writes",
+  "native_pairs": [
+    {
+      "tr": 1415,
+      "en": 5300,
+      "url": "https://oldiesradyo.com/en/erykah-badu-the-alchemist-joint-album-2026/",
+      "featured_media": 5306,
+      "saved_body_exact": true
+    },
+    {
+      "tr": 1417,
+      "en": 5301,
+      "url": "https://oldiesradyo.com/en/hollywood-vampires-ronnie-wood-london-o2-2026/",
+      "featured_media": 5307,
+      "saved_body_exact": true
+    },
+    {
+      "tr": 1421,
+      "en": 5302,
+      "url": "https://oldiesradyo.com/en/madonna-68th-birthday-corfu-family-2026/",
+      "featured_media": 5308,
+      "saved_body_exact": true
+    },
+    {
+      "tr": 1423,
+      "en": 5303,
+      "url": "https://oldiesradyo.com/en/frankie-valli-denies-retirement-health-2026/",
+      "featured_media": 0,
+      "saved_body_exact": true
+    },
+    {
+      "tr": 1425,
+      "en": 5304,
+      "url": "https://oldiesradyo.com/en/bonnie-tyler-swansea-memorial-service-2026/",
+      "featured_media": 0,
+      "saved_body_exact": true
+    },
+    {
+      "tr": 1429,
+      "en": 5305,
+      "url": "https://oldiesradyo.com/en/yoko-ono-yoko-only-tribute-concert-the-broad-2026/",
+      "featured_media": 0,
+      "saved_body_exact": true
+    }
+  ],
+  "visitor_acceptance": {
+    "checked_at": "2026-12-01T12:33:57.654981+03:00",
+    "scope": "Anonymous public HTTP/HTML, first-image download and reciprocal hreflang; no browser rendering or Google index claim",
+    "pages": [
+      {
+        "tr_id": 1415,
+        "en_id": 5300,
+        "url": "https://oldiesradyo.com/en/erykah-badu-the-alchemist-joint-album-2026/",
+        "status": 200,
+        "final": "https://oldiesradyo.com/en/erykah-badu-the-alchemist-joint-album-2026/",
+        "canonical": [
+          "https://oldiesradyo.com/en/erykah-badu-the-alchemist-joint-album-2026/"
+        ],
+        "hreflang": {
+          "tr": "https://oldiesradyo.com/erykah-badu-alchemist-ortak-album-2026/",
+          "en": "https://oldiesradyo.com/en/erykah-badu-the-alchemist-joint-album-2026/",
+          "x-default": "https://oldiesradyo.com/erykah-badu-alchemist-ortak-album-2026/"
+        },
+        "h1": [
+          "Neo-Soul and Underground Hip-Hop on the Same Album — August 2026 Archive"
+        ],
+        "main_chars": 2873,
+        "images": [
+          {
+            "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/erykah-badu.webp?fit=330%2C471&ssl=1",
+            "alt": "Neo-Soul and Underground Hip-Hop on the Same Album — August 2026 Archive · Oldies Radyo archive"
+          },
+          {
+            "src": "https://i0.wp.com/oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/late-artists/1990/erykah-badu.webp?ssl=1",
+            "alt": "Erykah Badu performing on stage"
+          }
+        ],
+        "first_image_status": 200,
+        "first_image_type": "image/jpeg",
+        "tr_status": 200,
+        "tr_canonical": [
+          "https://oldiesradyo.com/erykah-badu-alchemist-ortak-album-2026/"
+        ],
+        "tr_hreflang": {
+          "tr": "https://oldiesradyo.com/erykah-badu-alchemist-ortak-album-2026/",
+          "en": "https://oldiesradyo.com/en/erykah-badu-the-alchemist-joint-album-2026/",
+          "x-default": "https://oldiesradyo.com/erykah-badu-alchemist-ortak-album-2026/"
+        },
+        "checks": {
+          "http200": true,
+          "no_redirect": true,
+          "self_canonical": true,
+          "one_h1": true,
+          "en_html": true,
+          "tr_hreflang": true,
+          "en_hreflang_self": true,
+          "main_full": true,
+          "archive_note": true,
+          "image_present": true,
+          "saved_body_exact": true,
+          "first_image_downloads": true,
+          "tr_http200": true,
+          "reciprocal_hreflang": true
+        },
+        "pass": true
+      },
+      {
+        "tr_id": 1417,
+        "en_id": 5301,
+        "url": "https://oldiesradyo.com/en/hollywood-vampires-ronnie-wood-london-o2-2026/",
+        "status": 200,
+        "final": "https://oldiesradyo.com/en/hollywood-vampires-ronnie-wood-london-o2-2026/",
+        "canonical": [
+          "https://oldiesradyo.com/en/hollywood-vampires-ronnie-wood-london-o2-2026/"
+        ],
+        "hreflang": {
+          "tr": "https://oldiesradyo.com/hollywood-vampires-ronnie-wood-londra-2026/",
+          "en": "https://oldiesradyo.com/en/hollywood-vampires-ronnie-wood-london-o2-2026/",
+          "x-default": "https://oldiesradyo.com/hollywood-vampires-ronnie-wood-londra-2026/"
+        },
+        "h1": [
+          "A Star-Studded Rock Night in London — August 2026 Archive"
+        ],
+        "main_chars": 2643,
+        "images": [
+          {
+            "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/alice-cooper.webp?fit=1400%2C800&ssl=1",
+            "alt": "A Star-Studded Rock Night in London — August 2026 Archive · Oldies Radyo archive"
+          },
+          {
+            "src": "https://i0.wp.com/oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/seventies-artists/alice-cooper.webp?ssl=1",
+            "alt": "Alice Cooper performing on stage"
+          }
+        ],
+        "first_image_status": 200,
+        "first_image_type": "image/jpeg",
+        "tr_status": 200,
+        "tr_canonical": [
+          "https://oldiesradyo.com/hollywood-vampires-ronnie-wood-londra-2026/"
+        ],
+        "tr_hreflang": {
+          "tr": "https://oldiesradyo.com/hollywood-vampires-ronnie-wood-londra-2026/",
+          "en": "https://oldiesradyo.com/en/hollywood-vampires-ronnie-wood-london-o2-2026/",
+          "x-default": "https://oldiesradyo.com/hollywood-vampires-ronnie-wood-londra-2026/"
+        },
+        "checks": {
+          "http200": true,
+          "no_redirect": true,
+          "self_canonical": true,
+          "one_h1": true,
+          "en_html": true,
+          "tr_hreflang": true,
+          "en_hreflang_self": true,
+          "main_full": true,
+          "archive_note": true,
+          "image_present": true,
+          "saved_body_exact": true,
+          "first_image_downloads": true,
+          "tr_http200": true,
+          "reciprocal_hreflang": true
+        },
+        "pass": true
+      },
+      {
+        "tr_id": 1421,
+        "en_id": 5302,
+        "url": "https://oldiesradyo.com/en/madonna-68th-birthday-corfu-family-2026/",
+        "status": 200,
+        "final": "https://oldiesradyo.com/en/madonna-68th-birthday-corfu-family-2026/",
+        "canonical": [
+          "https://oldiesradyo.com/en/madonna-68th-birthday-corfu-family-2026/"
+        ],
+        "hreflang": {
+          "tr": "https://oldiesradyo.com/madonna-68-yas-korfu-2026/",
+          "en": "https://oldiesradyo.com/en/madonna-68th-birthday-corfu-family-2026/",
+          "x-default": "https://oldiesradyo.com/madonna-68-yas-korfu-2026/"
+        },
+        "h1": [
+          "Madonna’s Family Celebration in Corfu — August 2026 Archive"
+        ],
+        "main_chars": 2521,
+        "images": [
+          {
+            "src": "https://i0.wp.com/oldiesradyo.com/wp-content/uploads/2026/12/madonna.webp?fit=900%2C1200&ssl=1",
+            "alt": "Madonna’s Family Celebration in Corfu — August 2026 Archive · Oldies Radyo archive"
+          },
+          {
+            "src": "https://i0.wp.com/oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/late-artists/1980/madonna.webp?ssl=1",
+            "alt": "Madonna performing on stage"
+          }
+        ],
+        "first_image_status": 200,
+        "first_image_type": "image/jpeg",
+        "tr_status": 200,
+        "tr_canonical": [
+          "https://oldiesradyo.com/madonna-68-yas-korfu-2026/"
+        ],
+        "tr_hreflang": {
+          "tr": "https://oldiesradyo.com/madonna-68-yas-korfu-2026/",
+          "en": "https://oldiesradyo.com/en/madonna-68th-birthday-corfu-family-2026/",
+          "x-default": "https://oldiesradyo.com/madonna-68-yas-korfu-2026/"
+        },
+        "checks": {
+          "http200": true,
+          "no_redirect": true,
+          "self_canonical": true,
+          "one_h1": true,
+          "en_html": true,
+          "tr_hreflang": true,
+          "en_hreflang_self": true,
+          "main_full": true,
+          "archive_note": true,
+          "image_present": true,
+          "saved_body_exact": true,
+          "first_image_downloads": true,
+          "tr_http200": true,
+          "reciprocal_hreflang": true
+        },
+        "pass": true
+      },
+      {
+        "tr_id": 1423,
+        "en_id": 5303,
+        "url": "https://oldiesradyo.com/en/frankie-valli-denies-retirement-health-2026/",
+        "status": 200,
+        "final": "https://oldiesradyo.com/en/frankie-valli-denies-retirement-health-2026/",
+        "canonical": [
+          "https://oldiesradyo.com/en/frankie-valli-denies-retirement-health-2026/"
+        ],
+        "hreflang": {
+          "tr": "https://oldiesradyo.com/frankie-valli-emeklilik-aciklamasi-2026/",
+          "en": "https://oldiesradyo.com/en/frankie-valli-denies-retirement-health-2026/",
+          "x-default": "https://oldiesradyo.com/frankie-valli-emeklilik-aciklamasi-2026/"
+        },
+        "h1": [
+          "Frankie Valli Denies Retirement Reports — August 2026 Archive"
+        ],
+        "main_chars": 2715,
+        "images": [
+          {
+            "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/oldies-radyo-share.webp",
+            "alt": "Frankie Valli Denies Retirement Reports — August 2026 Archive · Oldies Radyo archive"
+          },
+          {
+            "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/news-late-august-2026/frankie-valli.svg",
+            "alt": "Oldies Radyo visual for Frankie Valli retirement statement"
+          }
+        ],
+        "first_image_status": 200,
+        "first_image_type": "image/webp",
+        "tr_status": 200,
+        "tr_canonical": [
+          "https://oldiesradyo.com/frankie-valli-emeklilik-aciklamasi-2026/"
+        ],
+        "tr_hreflang": {
+          "tr": "https://oldiesradyo.com/frankie-valli-emeklilik-aciklamasi-2026/",
+          "en": "https://oldiesradyo.com/en/frankie-valli-denies-retirement-health-2026/",
+          "x-default": "https://oldiesradyo.com/frankie-valli-emeklilik-aciklamasi-2026/"
+        },
+        "checks": {
+          "http200": true,
+          "no_redirect": true,
+          "self_canonical": true,
+          "one_h1": true,
+          "en_html": true,
+          "tr_hreflang": true,
+          "en_hreflang_self": true,
+          "main_full": true,
+          "archive_note": true,
+          "image_present": true,
+          "saved_body_exact": true,
+          "first_image_downloads": true,
+          "tr_http200": true,
+          "reciprocal_hreflang": true
+        },
+        "pass": true
+      },
+      {
+        "tr_id": 1425,
+        "en_id": 5304,
+        "url": "https://oldiesradyo.com/en/bonnie-tyler-swansea-memorial-service-2026/",
+        "status": 200,
+        "final": "https://oldiesradyo.com/en/bonnie-tyler-swansea-memorial-service-2026/",
+        "canonical": [
+          "https://oldiesradyo.com/en/bonnie-tyler-swansea-memorial-service-2026/"
+        ],
+        "hreflang": {
+          "tr": "https://oldiesradyo.com/bonnie-tyler-swansea-anma-2026/",
+          "en": "https://oldiesradyo.com/en/bonnie-tyler-swansea-memorial-service-2026/",
+          "x-default": "https://oldiesradyo.com/bonnie-tyler-swansea-anma-2026/"
+        },
+        "h1": [
+          "Wales Bids Farewell to Bonnie Tyler with Her Songs — August 2026 Archive"
+        ],
+        "main_chars": 2466,
+        "images": [
+          {
+            "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/oldies-radyo-share.webp",
+            "alt": "Wales Bids Farewell to Bonnie Tyler with Her Songs — August 2026 Archive · Oldies Radyo archive"
+          },
+          {
+            "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/news-late-august-2026/bonnie-tyler.svg",
+            "alt": "Oldies Radyo visual for Bonnie Tyler’s Swansea memorial service"
+          }
+        ],
+        "first_image_status": 200,
+        "first_image_type": "image/webp",
+        "tr_status": 200,
+        "tr_canonical": [
+          "https://oldiesradyo.com/bonnie-tyler-swansea-anma-2026/"
+        ],
+        "tr_hreflang": {
+          "tr": "https://oldiesradyo.com/bonnie-tyler-swansea-anma-2026/",
+          "en": "https://oldiesradyo.com/en/bonnie-tyler-swansea-memorial-service-2026/",
+          "x-default": "https://oldiesradyo.com/bonnie-tyler-swansea-anma-2026/"
+        },
+        "checks": {
+          "http200": true,
+          "no_redirect": true,
+          "self_canonical": true,
+          "one_h1": true,
+          "en_html": true,
+          "tr_hreflang": true,
+          "en_hreflang_self": true,
+          "main_full": true,
+          "archive_note": true,
+          "image_present": true,
+          "saved_body_exact": true,
+          "first_image_downloads": true,
+          "tr_http200": true,
+          "reciprocal_hreflang": true
+        },
+        "pass": true
+      },
+      {
+        "tr_id": 1429,
+        "en_id": 5305,
+        "url": "https://oldiesradyo.com/en/yoko-ono-yoko-only-tribute-concert-the-broad-2026/",
+        "status": 200,
+        "final": "https://oldiesradyo.com/en/yoko-ono-yoko-only-tribute-concert-the-broad-2026/",
+        "canonical": [
+          "https://oldiesradyo.com/en/yoko-ono-yoko-only-tribute-concert-the-broad-2026/"
+        ],
+        "hreflang": {
+          "tr": "https://oldiesradyo.com/yoko-ono-yoko-only-konseri-2026/",
+          "en": "https://oldiesradyo.com/en/yoko-ono-yoko-only-tribute-concert-the-broad-2026/",
+          "x-default": "https://oldiesradyo.com/yoko-ono-yoko-only-konseri-2026/"
+        },
+        "h1": [
+          "Yoko Ono’s Songs Meet New Generations — August 2026 Archive"
+        ],
+        "main_chars": 2785,
+        "images": [
+          {
+            "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/oldies-radyo-share.webp",
+            "alt": "Yoko Ono’s Songs Meet New Generations — August 2026 Archive · Oldies Radyo archive"
+          },
+          {
+            "src": "https://oldiesradyo.com/wp-content/themes/oldies-radyo-1950s-theme/assets/images/news-late-august-2026/yoko-ono.svg",
+            "alt": "Oldies Radyo visual for the Yoko Only concert"
+          }
+        ],
+        "first_image_status": 200,
+        "first_image_type": "image/webp",
+        "tr_status": 200,
+        "tr_canonical": [
+          "https://oldiesradyo.com/yoko-ono-yoko-only-konseri-2026/"
+        ],
+        "tr_hreflang": {
+          "tr": "https://oldiesradyo.com/yoko-ono-yoko-only-konseri-2026/",
+          "en": "https://oldiesradyo.com/en/yoko-ono-yoko-only-tribute-concert-the-broad-2026/",
+          "x-default": "https://oldiesradyo.com/yoko-ono-yoko-only-konseri-2026/"
+        },
+        "checks": {
+          "http200": true,
+          "no_redirect": true,
+          "self_canonical": true,
+          "one_h1": true,
+          "en_html": true,
+          "tr_hreflang": true,
+          "en_hreflang_self": true,
+          "main_full": true,
+          "archive_note": true,
+          "image_present": true,
+          "saved_body_exact": true,
+          "first_image_downloads": true,
+          "tr_http200": true,
+          "reciprocal_hreflang": true
+        },
+        "pass": true
+      }
+    ],
+    "passed": 6,
+    "total": 6
+  },
+  "changed_backlinks": {
+    "checked_at": "2026-12-01T12:33:45.620620+03:00",
+    "scope": "Only four necessary changed backlink pages; no repeat of their full previous acceptance",
+    "results": [
+      {
+        "id": 5286,
+        "url": "https://oldiesradyo.com/en/sheryl-crow-pick-you-up-album-2026/",
+        "http": 200,
+        "added": [
+          "https://oldiesradyo.com/en/erykah-badu-the-alchemist-joint-album-2026/"
+        ],
+        "removed": [
+          "https://oldiesradyo.com/erykah-badu-alchemist-ortak-album-2026/"
+        ],
+        "pass": true
+      },
+      {
+        "id": 5236,
+        "url": "https://oldiesradyo.com/en/whitney-houston-wh1tney-barbie-2026-2/",
+        "http": 200,
+        "added": [
+          "https://oldiesradyo.com/en/bonnie-tyler-swansea-memorial-service-2026/",
+          "https://oldiesradyo.com/en/elvis-week-2026-graceland-candlelight-vigil/"
+        ],
+        "removed": [
+          "https://oldiesradyo.com/bonnie-tyler-swansea-anma-2026/",
+          "https://oldiesradyo.com/elvis-week-2026-graceland-basladi/"
+        ],
+        "pass": true
+      },
+      {
+        "id": 5253,
+        "url": "https://oldiesradyo.com/en/elvis-week-2026-graceland-candlelight-vigil/",
+        "http": 200,
+        "added": [
+          "https://oldiesradyo.com/en/yoko-ono-yoko-only-tribute-concert-the-broad-2026/"
+        ],
+        "removed": [
+          "https://oldiesradyo.com/yoko-ono-yoko-only-konseri-2026/"
+        ],
+        "pass": true
+      },
+      {
+        "id": 5256,
+        "url": "https://oldiesradyo.com/en/jethro-tull-istanbul-2026-2/",
+        "http": 200,
+        "added": [
+          "https://oldiesradyo.com/en/yoko-ono-yoko-only-tribute-concert-the-broad-2026/"
+        ],
+        "removed": [
+          "https://oldiesradyo.com/yoko-ono-yoko-only-konseri-2026/"
+        ],
+        "pass": true
+      }
+    ],
+    "passed": 4,
+    "total": 4
+  },
+  "retained_body_svg_full_visual_acceptance": false,
+  "provider": {
+    "founder_confirmed_key_not_saved": true,
+    "confirmation_received_at": "2026-12-01T12:29:47+03:00",
+    "secret_recorded": false,
+    "provider_calls": 0,
+    "cron_triggers": 0,
+    "autopublish_enabled": false
+  },
+  "critical_theme_deployed": false,
+  "new_costs": 0,
+  "external_watchdog_receipt_observed": false,
+  "whole_website_complete": false,
+  "archive_subset_completed_count": 25,
+  "archive_subset_remaining_ids": [
+    1113,
+    1419
+  ],
+  "archive_subset_is_not_global_backlog": true,
+  "remaining_quota_measured": false
+}
