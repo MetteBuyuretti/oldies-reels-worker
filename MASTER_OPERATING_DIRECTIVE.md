@@ -35,3 +35,9 @@ Her gönderimden ÖNCE aynı sekmenin Google hesap menüsünde seçili kimlik Me
 
 ## 28.11.2026 | 11:51 TSİ — Altı günlük Work rezervini koruyan iki günlük web planı
 Kurucu webişlerini1–2gündeilerletirkenWork1/Work2haftalıkrezervinidiğerprojeleriçinkorumayıistedi. Plan: work-output/website-only-20261128/BALANCED-TWO-DAY-PLAN.md . Work1günde2×15–20dkhedefblok;Work2tekdarPHPtestpaketi;hazırlıkGeminiProana,normalChatGPTdoğrulanırsayedek,DeepSeekerişim/ücretengelsizsegerekendarikincigörüş. Sürelerkotagarantisideğil;ölçülemeyenkalanlimituydurulmaz. TümcanlıyazmayetkisiMASTER'da. Operatöralımı/arkaplantetiklemevarsayılmaz. Eski59/450çevirisayısıyenienvanterlekesinleştirilir;2günetümbacklogsığacakdiyeölçümsüzsözverilmez. Yeniotomasyon/ücret/haftalıkrezervitüketenuzunoturumyok.
+
+## 02.12.2026 — Kalıcı web görsel seçimi ve gerçek görünüm kabulü
+Kurucunun açık talimatı; MASTER ve tüm hazırlayıcılar için geçerli:
+- Tek sanatçıyı konu alan haberde ana görsel o sanatçının tek başına, kimliği doğrulanmış fotoğrafıdır. Grup fotoğrafı, farklı aynı adlı kişi veya genel dönem resmi yerine konulmaz. Haber bağlamı, dönem, kullanım hakkı, fotoğrafçı ve kaynak doğrulanır.
+- Önce konuya uygun yeterli çözünürlüklü fotoğraf seçilir; sonra gerçek kutuya uygun kadraj yapılır. Fotoğraf minik bırakılmaz; üst-alt/yan boşluk kalmaz; yüz/baş kesilmez, en-boy oranı bozulmaz. Blur yalnız gerektiğinde tamamlayıcıdır, yanlış veya küçük fotoğrafı saklama yöntemi değildir.
+- MASTER kaynağı ve kayıtları uygulamadan önce okunur; aynı tek ortak kayda teslim işlenir. Ana sayfa büyük görseli, haber kutusu ve iç sayfa ayrı ayrı gerçek ekranda kontrol edilmeden 'düzeltildi' denmez. TR/EN ve gerçek mobil genişlik kanıtı ayrı tutulur; araçça uygulanmayan viewport PASS sayılamaz. Ayrı oturumun kaydı okuması fiilî alım olmadan ortak çalışma/uyanma sayılmaz.
