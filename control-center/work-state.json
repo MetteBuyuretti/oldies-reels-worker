@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-01T23:49:30.011+03:00",
+  "updated_at": "2026-12-07T01:01:19+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -2478,6 +2478,25 @@
         "category_pending": true,
         "public_acceptance": false
       }
+    },
+    {
+      "id": "meat-loaf-research-publication-20261207",
+      "title": "Meat Loaf özel araştırma — inceleme ve web yayını",
+      "owner": "WORK MASTER /root",
+      "status": "in_progress",
+      "last_checkpoint": "2026-12-07T01:01:19+03:00",
+      "completed_units": [
+        "pending5355identified-and-backed-up",
+        "seven-foreign-sources-reviewed-and-context-fixed",
+        "licensed-solo-photo5356-added",
+        "EN5358-created-and-native-paired",
+        "wrong-Elvis-hero-found-and-post-scoped-css-saved"
+      ],
+      "next_step": "TR5355/EN5358düzeltilmişönizleme→websiteonlypublish→anonimHTTP/canonical/hreflang/photo/ÖzelDosyalarlistingsQA. Mevcutdraftlarıyenidenoluşturma. Globalayar/otomasyona dokunma.",
+      "note": "Latest founder expressly requested review then website publication. No public post yet. Report checkpoint separate from operational acceptance.",
+      "evidence_urls": [
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/meat-loaf-research-20261207/REVIEW.md"
+      ]
     }
   ],
   "last_status_audit": {
