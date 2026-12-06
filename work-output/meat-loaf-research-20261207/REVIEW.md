@@ -25,3 +25,23 @@
 - https://www.digitalmusicnews.com/2022/01/23/meat-loaf-covid-controversy/
 - https://www.insideedition.com/meat-loafs-daughter-on-losing-her-dad-and-his-dream-of-walking-her-down-the-aisle-that-did-not
 - https://www.who.int/news/item/17-05-2022-statement-for-healthcare-professionals-how-covid-19-vaccines-are-regulated-for-safety-and-effectiveness
+
+## 07.12.2026 | 01:13 TSİ — yayın ve gerçek sonuç
+GERÇEKLEŞEN:
+- TR5355 https://oldiesradyo.com/2026/12/07/meat-loaf-olumu-ve-asi-tartismasi/
+- EN5358 https://oldiesradyo.com/en/2026/12/07/meat-loaf-death-vaccination-debate/
+- İkisi de01:02TSİpublish;websiteonly,noemail/nosocialperpost. Genel entegrasyon ayarı değişmedi.
+- İki anonimHTTP200,1H1,özcanonical,TR/EN/xdefault;ArticleJSONLDvealttextvar. NativepairvegerçekTR→EN→TRgeçişiPASS.
+- Özgünfoto5356,sitederesponsive1024/1536türevleri;fotoğraftaAIüretimi/düzenleme yok. Yalnızpostid5355/5358corehtmlstilindedesktopsağfoto-solbaşlık,başiçerigörünümügerçekekrandadoğrulandı; sitegeneliElvis/görsellerkorundu.
+- İlkparentÖzelDosyalarkategorisiyeterlideğildi: TR786978342/EN786982547Araştırmalaraltkategorisigerekli. WPComupdate ikiINVALID_ARGUMENTverdi; kategoriIDyenidenokunupmevcutnativepost-assign-categoryilehedefliolarakeklendi,readbackdoğrulandı.
+- ENFeatures1716sayfasına1paragrafyeniaraştırmabağlantısıeklendi,diğeriçerikkorundu.
+- ÖncesindeHTMLlisteeskikalmıştı;1edgecachepurgeileTRhome/ÖzelDosyalarfotoğraflıkartyenilendi.AnonimHTTPvegerçekhomecardscreenshotincelendi. EnhomeHTMLbağlantı/fotoğrafvar.
+- Tam rapor https://chatgpt.com/library?file_id=libfile_a8ce624c13d48191babadf0fa9fbbcd4&account_id=personal
+- Orijinal5355JSON+sonikiJSON+anonimkanıtlar https://chatgpt.com/library?file_id=libfile_6a593e9e29e88191b92d5e5d1acfdeaa&account_id=personal
+BEKLEYEN:
+- Mobil390pxmshotshizmeti429;readyyanıtıPASSsayılmadı,engelaşılmadı.
+- KısakayıtlıSEOtitletemagerçekheadtitle'dakullanılmıyor;uzuneditoryalbaşlıkkorundu. ENog:typewebsiteamaArticleJSONLDvar. Geniştemadeğişikliğiyapılmadı.
+- Klavye/lightbox/ekranokuyucuveölçülmüşgörselüzerikontrasttamtestyok;erişilebilirlikProvisional,tamWCAGiddiasıyok. SEOdemand/rekabetölçülmedi.
+- BağımsızWatchdog/DeepSeekreceipt/PASSyok;uygulayıcıözkontrolü.
+PLANLANAN:
+- Sadecebukalanikihedeflimetakonusuvegerçekmobilkontrol;yayınıtekrarlama/draftyenidenoluşturma. GerikazanımiçinbaşlangıçJSONpaketteveWP5357/5360revizyonları; stililkHTMLbloğundapostlarlasınırlı.
