@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-07T01:01:19+03:00",
+  "updated_at": "2026-12-07T01:14:38+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -2483,20 +2483,43 @@
       "id": "meat-loaf-research-publication-20261207",
       "title": "Meat Loaf özel araştırma — inceleme ve web yayını",
       "owner": "WORK MASTER /root",
-      "status": "in_progress",
-      "last_checkpoint": "2026-12-07T01:01:19+03:00",
+      "status": "done",
+      "last_checkpoint": "2026-12-07T01:14:38+03:00",
       "completed_units": [
         "pending5355identified-and-backed-up",
         "seven-foreign-sources-reviewed-and-context-fixed",
         "licensed-solo-photo5356-added",
         "EN5358-created-and-native-paired",
-        "wrong-Elvis-hero-found-and-post-scoped-css-saved"
+        "wrong-Elvis-hero-found-and-post-scoped-css-saved",
+        "published5355-and5358-website-only",
+        "public-http200-canonical-hreflang-article-image-checks",
+        "research-child-categories-assigned-native-readback",
+        "en-features1716-internal-link-added",
+        "one-edge-cache-purge-restored-TRhome-features-cards",
+        "real-desktop-header-inner-photo-home-card-and-language-roundtrip",
+        "detailed-provisional-audit-and-original-recovery-package-saved"
       ],
-      "next_step": "TR5355/EN5358düzeltilmişönizleme→websiteonlypublish→anonimHTTP/canonical/hreflang/photo/ÖzelDosyalarlistingsQA. Mevcutdraftlarıyenidenoluşturma. Globalayar/otomasyona dokunma.",
-      "note": "Latest founder expressly requested review then website publication. No public post yet. Report checkpoint separate from operational acceptance.",
+      "next_step": "Yayın görevi tamam. İkiyayınıyenidenoluşturma/paylaşma. Mobil390pxhizmeti429dolayıkontrolbekler; kısaSEOtitletemarenderiveENog:typehedeflitakipkonusu. Geniştema/otomasyondeğişikliğiyapma. BağımsızWDkabulüalınmışsayılmaz.",
+      "note": "07Dec01:13TSI: Founder requested review then website publication. Original5355 editorial voice retained, sourced context corrected, real licensed solophoto5356 used. Native5355/5358pair published. AnonymousHTTPandactualdesktopvisual/languagechecks passed; TRhome/researchvisible after onecachepurge. Perpostemail/socialoff,no globalautomation/settings/PHP. Mobilemshots429 and twoSEOheadlimitations explicit. Editorialpublication completion, not independent OPERATIONAL PASS.",
       "evidence_urls": [
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/meat-loaf-research-20261207/REVIEW.md"
-      ]
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/meat-loaf-research-20261207/REVIEW.md",
+        "https://oldiesradyo.com/2026/12/07/meat-loaf-olumu-ve-asi-tartismasi/",
+        "https://oldiesradyo.com/en/2026/12/07/meat-loaf-death-vaccination-debate/",
+        "https://chatgpt.com/library?file_id=libfile_a8ce624c13d48191babadf0fa9fbbcd4&account_id=personal",
+        "https://chatgpt.com/library?file_id=libfile_6a593e9e29e88191b92d5e5d1acfdeaa&account_id=personal"
+      ],
+      "acceptance": {
+        "publication": "CANLIDA; requested editorial publication completed",
+        "independent_watchdog": "not_performed",
+        "mobile390": "not_checked_screenshot_service429",
+        "technical": "publicHTTP200,selfcanonical,reciprocalhreflang,1H1,ArticleJSONLD,images",
+        "visual": "actualdesktopTRheader/innerphoto/homecard,ENheader;actualTR-EN-TR",
+        "remaining": [
+          "theme does not honor stored short SEOtitle",
+          "EN og:type website despite Article JSONLD",
+          "mobile390 and keyboard/screenreader/contrast measurement"
+        ]
+      }
     }
   ],
   "last_status_audit": {
