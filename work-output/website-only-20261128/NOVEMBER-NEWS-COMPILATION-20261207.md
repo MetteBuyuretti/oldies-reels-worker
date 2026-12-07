@@ -1,0 +1,33 @@
+# Kasım 2026 haber derlemesi — 7 Aralık 2026, 20:08 TSİ
+
+Sorumlu WORK MASTER/root. Kurucu yeni talimatı: 2016 arşiv çalışmasını durdur; İngilizce haberler eksik kalmasın; Kasım haberlerini derle.
+
+GERÇEKLEŞEN: WordPress 1–30 Kasım publish/draft/pending/future envanteri 45 kayıt: 42 yayın (21 TR/EN konu çifti) ve 3 taslak. Yayınların 17 çifti haber, 4 çifti ülke araştırmasıdır. 21 TR kaydının gerçek Polylang metadata sorgusu EN karşılığını doğruladı. Bu metadata/varlık kontrolüdür; tüm gövde çevirilerinin kalite veya ziyaretçi kabulü değildir. Yayınlanan haberlerde featured_media mevcut; kadraj kabulü bu paket kapsamında yapılmadı.
+
+| Tarih | Sitedeki haber başlığı | TR | EN |
+|---|---|---|---|
+|01 Kasım|The Rolling Stones’tan Yeni Şarkı: Who You Callin’ Crazy|[Oku](https://oldiesradyo.com/2026/11/01/rolling-stones-who-you-callin-crazy-ekim-2026/)|[Read](https://oldiesradyo.com/en/2026/11/01/rolling-stones-who-you-callin-crazy-october-2026/)|
+|02 Kasım|Fleetwood Mac’in Hikâyesi İlk Kez Bu Kadar Yakından: The Chain Belgeseli Geliyor|[Oku](https://oldiesradyo.com/2026/11/02/fleetwood-mac-the-chain-belgesel-2027/)|[Read](https://oldiesradyo.com/en/2026/11/02/fleetwood-mac-the-chain-documentary-january-2027/)|
+|04 Kasım|David Bowie’nin 1978 Konser Görüntüleri Stage ile Yeniden Hayat Buluyor|[Oku](https://oldiesradyo.com/2026/11/04/david-bowie-1978-stage-konser-goruntuleri-2027/)|[Read](https://oldiesradyo.com/en/2026/11/04/david-bowie-1978-stage-immersive-concert-2027/)|
+|14 Kasım|U2 Dokuz Yıl Sonra Yeni Albümünü Yayımladı: Dolly Parton Sürprizi|[Oku](https://oldiesradyo.com/2026/11/14/u2-carnaval-de-luz-dolly-parton-yeni-album-2026/)|[Read](https://oldiesradyo.com/en/2026/11/14/u2-carnaval-de-luz-dolly-parton-new-album-2026/)|
+|14 Kasım|Rock & Roll Hall of Fame 2026: Efsaneler Kimler, Gecede Kimler Olmayacak?|[Oku](https://oldiesradyo.com/2026/11/14/rock-roll-hall-of-fame-2026-efsaneler-katilimci-listesi/)|[Read](https://oldiesradyo.com/en/2026/11/14/rock-and-roll-hall-of-fame-2026-inductees-absences/)|
+|15 Kasım|Elvis Presley’in 274 Şarkısı İçin Yapay Zekâ Davası Açıldı|[Oku](https://oldiesradyo.com/2026/11/15/elvis-presley-274-sarki-anthropic-yapay-zeka-davasi/)|[Read](https://oldiesradyo.com/en/2026/11/15/elvis-presley-anthropic-ai-copyright-lawsuit-274-songs/)|
+|15 Kasım|Robert Smith’ten The Cure Müjdesi: 2027 Konserlerinde Yeni Şarkılar|[Oku](https://oldiesradyo.com/2026/11/15/the-cure-robert-smith-2027-konserleri-yeni-sarkilar-2026/)|[Read](https://oldiesradyo.com/en/2026/11/15/the-cure-robert-smith-2027-shows-new-songs-2026/)|
+|16 Kasım|Deep Purple’dan Ian Gillan Açıklaması: İşlem Başarılı, Turne Ertelendi|[Oku](https://oldiesradyo.com/2026/11/16/deep-purple-ian-gillan-basarili-islem-turne-ertelendi-2026/)|[Read](https://oldiesradyo.com/en/2026/11/16/deep-purple-ian-gillan-successful-procedure-tour-postponed-2026/)|
+|16 Kasım|Paul McCartney ve Ringo Starr Yeniden Aynı Sahnede: Tarih 29 Ocak 2027|[Oku](https://oldiesradyo.com/2026/11/16/paul-mccartney-ringo-starr-vetsaid-las-vegas-29-ocak-2027/)|[Read](https://oldiesradyo.com/en/2026/11/16/paul-mccartney-ringo-starr-vetsaid-las-vegas-january-29-2027/)|
+|17 Kasım|Nick Cave’den Yapay Zekâ ile Şarkı Üretimine Sert Eleştiri|[Oku](https://oldiesradyo.com/2026/11/17/nick-cave-yapay-zeka-sarki-ureticileri-elestiri-2026/)|[Read](https://oldiesradyo.com/en/2026/11/17/nick-cave-warns-ai-song-generators-november-2026/)|
+|17 Kasım|Madonna, Coachella 2027 Kadrosunda: Pop Efsanesi Festivale Geliyor|[Oku](https://oldiesradyo.com/2026/11/17/madonna-coachella-2027-kadrosunda-kasim-2026/)|[Read](https://oldiesradyo.com/en/2026/11/17/madonna-coachella-2027-lineup-november-2026/)|
+|18 Kasım|Jimmy Page: Turnelere Dönmek İstemiyor, Ama Gitarı Bırakmadı|[Oku](https://oldiesradyo.com/2026/11/18/jimmy-page-turne-donusu-istemiyor-gitar-caliyor-2026/)|[Read](https://oldiesradyo.com/en/2026/11/18/jimmy-page-rules-out-touring-still-plays-guitar-2026/)|
+|18 Kasım|Duran Duran’da Bir Devir Kapanıyor: Roger Taylor Davullara Veda Ediyor|[Oku](https://oldiesradyo.com/2026/11/18/duran-duran-roger-taylor-davullara-veda-kasim-2026/)|[Read](https://oldiesradyo.com/en/2026/11/18/duran-duran-roger-taylor-retires-drums-november-2026/)|
+|19 Kasım|Rolling Stones Neden Turneye Çıkmıyor? Ronnie Wood, Keith Richards’ı Anlattı|[Oku](https://oldiesradyo.com/2026/11/19/ronnie-wood-keith-richards-rolling-stones-turne-arasi-kasim-2026/)|[Read](https://oldiesradyo.com/en/2026/11/19/ronnie-wood-keith-richards-rolling-stones-tour-break-november-2026/)|
+|19 Kasım|Freddie Mercury’nin Gospel İlhamı: Somebody to Love 50 Yaşında|[Oku](https://oldiesradyo.com/2026/11/19/freddie-mercury-somebody-to-love-50-yil-brian-may-2026/)|[Read](https://oldiesradyo.com/en/2026/11/19/freddie-mercury-somebody-to-love-50-years-brian-may-2026/)|
+|20 Kasım|Peter Gabriel, Genesis Yıllarını Anlattı: Kendimizi Fazla mı Ciddiye Aldık?|[Oku](https://oldiesradyo.com/2026/11/20/peter-gabriel-genesis-phil-collins-ayrilik-roportaj-2026/)|[Read](https://oldiesradyo.com/en/2026/11/20/peter-gabriel-genesis-phil-collins-departure-interview-2026/)|
+|20 Kasım|Brian Eno, Roxy Music’in Veda Turnesine Neden Katılmadı?|[Oku](https://oldiesradyo.com/2026/11/20/brian-eno-roxy-music-2022-veda-turnesi-ucak-cevre-2026/)|[Read](https://oldiesradyo.com/en/2026/11/20/brian-eno-roxy-music-2022-farewell-tour-environment-2026/)|
+
+Araştırma içerikleri ayrı: 6 Kasım İspanya, 13 Kasım Hollanda, 20 Kasım İsveç, 27 Kasım Norveç; hepsi EN eşli.
+
+BEKLEYEN: 21–30 Kasım tarihli yeni haber yayını yok (27 Kasım araştırma, haber sayılmadı). Beatles In My Life TR5198/EN5199 taslak; yayınlanmamış. Lionel Richie EN4974 taslak; aramada TR4261 24 Eylül yayını bulundu, yeni Kasım olayı sayılmamalı. Haberlerin varlığı kaynak iddialarının doğrulanması anlamına gelmez; bu derleme mevcut site başlıklarını kaydeder. Dış dünyadaki tüm Kasım olaylarını taramadığımızdan kaçırılan olayların sayısı bilinmiyor. Mike Love yazısı 2 Aralık tarihli olduğu için Kasım yayın envanterinde yok. Haber cron/provider doğal sürekliliği halen kanıtlanmış değil.
+
+2016 arşiv çalışması kurucu talimatıyla iptal:5354 taslak yayınlanmayacak, post1 için yeni çeviri/görsel paketi üretilmeyecek. Bu pakette mevcut canlı2016URL silinmedi ve taslak çöpe taşınmadı; siteden kaldırma uygulaması yapılmış sayılmaz.
+
+PLANLANAN tek adım: mevcut Beatles5198/5199 kaynağını ve yayın engelini doğrula; çift üretme. Yeni credential/ücret/cron trigger/otomatik yayın/tema değişikliği yok. Bu paket envanter ve derlemedir; haber sistemi tamamlandı değildir. Aynı gün kayıtta12:30webblok ve12:54MeatLoafmobil devamı bulundu; ek canlı üretim bloğu açılmadı. Kota yüzdesi bilinmiyor.
