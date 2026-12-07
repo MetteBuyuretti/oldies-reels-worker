@@ -45,3 +45,27 @@ BEKLEYEN:
 - BağımsızWatchdog/DeepSeekreceipt/PASSyok;uygulayıcıözkontrolü.
 PLANLANAN:
 - Sadecebukalanikihedeflimetakonusuvegerçekmobilkontrol;yayınıtekrarlama/draftyenidenoluşturma. GerikazanımiçinbaşlangıçJSONpaketteveWP5357/5360revizyonları; stililkHTMLbloğundapostlarlasınırlı.
+
+
+## Mobil düzeltme — 7 Aralık 2026, 12:54 TSİ (UTC+3)
+Sorumlu: WORK MASTER /root. Dayanak: kurucunun “Mobil kontrol et.. düzelt” talimatı. Kapsam: yalnız TR5355 ve EN5358.
+
+### GERÇEKLEŞEN — CANLIDA / TEST EDİLDİ
+WordPress Özelleştirici içindeki gerçek mobil önizleme kullanıldı. Mobil çerçeve 320 CSS px; dikey kaydırma çubuğu nedeniyle içerik alanı 305 px. Önceki başlık, sanatçı fotoğrafının üzerinde dört satır görünüyordu. Mobilde (<=600 px) görsel ve başlık ayrıldı: üstte tam genişlik, 3:2 oranında fotoğraf; altında siyah zeminde beyaz başlık. Masaüstü CSS aynı kaldı.
+
+| Kontrol | Türkçe | İngilizce |
+| --- | --- | --- |
+| Gerçek mobil çerçevede görsel kontrol | Başlık fotoğraftan ayrı; yüz kesilmiyor | Başlık fotoğraftan ayrı; yüz kesilmiyor |
+| İçerik / kaydırma genişliği | 305 / 305 px; yatay taşma yok | 305 / 305 px; yatay taşma yok |
+| Üst fotoğraf | 305 × 203.328 px, 3:2 | 305 × 203.328 px, 3:2 |
+| Başlık | x16–289; y286.328–411.453 | x16–289; y286.328–411.453 |
+| İç fotoğraf | 283 × yaklaşık189 px, oran korunuyor | 283 × yaklaşık189 px, oran korunuyor |
+| Kayıt | 12:52:34 TSİ; publish | 12:52:37 TSİ; publish |
+
+Gövde metni ve diğer bloklar, güncel WordPress okumasında değişiklik öncesi sürümle birebir karşılaştırıldı; iki dilde de aynı. Yalnız ilk core/html bloğunun mobil CSS bölümü değişti. Kaynak/lisans açıklaması korundu. Özelleştiricide tema/ayar kaydı yapılmadı; Kaydedildi düğmesi devre dışıydı. Her iki önizleme kapatılarak gerçek yayımlanmış sayfalara dönüldü. TR masaüstü1363px ekranında önceki düzen görsel olarak tekrar doğrulandı; belge genişliği1348px ve kaydırma genişliği1348px. Yeni mobil CSS canlı sayfada da mevcut.
+
+### BEKLEYEN
+Tam390px ekran görüntüsü hizmeti yine HTTP429 döndürdü; 390px için ayrı görsel PASS verilmedi. 320px gerçek mobil çerçeve testi bunun yerine tamamlandı. Fiziksel iOS/Android cihaz ve bağımsız WATCHDOG denetimi yapılmadı. Önceki kısa SEOtitle/EN og:type konuları bu mobil düzeltmenin dışında, önceki kayıtta beklemede.
+
+### PLANLANAN / Geri dönüş
+Bu dar kapsamda yeni iş planlanmadı. Sorun halinde ilk core/html bloğu 01:10:43 /01:10:46 TSİ sürümüne geri alınabilir; diğer içerik değişmez. Önceki yedek ve kalıcı kanıt paketi korunur. Yeni yayın, sosyal paylaşım, e-posta, otomasyon veya global tema değişikliği yoktur. Bağımsız operasyonel kabul iddia edilmez.
