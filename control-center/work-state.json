@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-07T19:05:00+03:00",
+  "updated_at": "2026-12-07T20:09:25+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -2573,6 +2573,44 @@
         ],
         "mobile320": "TEST EDILDI: actual320px iframe;305px content/scroll, photo305x203.328, separated title, TR+EN"
       }
+    },
+    {
+      "id": "newsletter-email-design-20261207",
+      "title": "Oldies Radyo — abone e-postası görünümünü markaya uyarlama",
+      "owner": "WORK MASTER /root",
+      "status": "done",
+      "last_checkpoint": "2026-12-07T20:09:25+03:00",
+      "completed_units": [
+        "existing-email-editor-confirmed-on-classic-theme",
+        "original-style-values-recorded",
+        "email-only-cream-background-burgundy-buttons-Georgia-headings-saved",
+        "actual-mobile374-and-desktop1068-preview-no-horizontal-overflow",
+        "reload-confirmed-persistent-style-and-disabled-save",
+        "newsletter-settings-and-active-theme-unchanged-native-readback"
+      ],
+      "acceptance": {
+        "saved": "CANLIDA for subsequent authorized newsletter emails; no email sent",
+        "visual": "actual editor desktop and mobile previews; not physical device",
+        "mail_client_delivery": "not_tested",
+        "independent_watchdog": "not_performed"
+      },
+      "next_step": "Tasarım kaydedildi. Tema veya gönderim akışını değiştirme; yeniden kaydetme/yayınlama/gönderme gerekmez. Gerçek e-posta istemcisi testi sonraki ayrı yetkili gönderimde yapılabilir.",
+      "report": "https://chatgpt.com/library?file_id=libfile_a15af23e81a08191bbb4a5a3979539bd&account_id=personal",
+      "changes": {
+        "email_background": "#F7F0DE",
+        "button_background": "#6F1D2A",
+        "heading_font": "Georgia, Times, Times New Roman, serif",
+        "heading_link_color_note": "Generic overrides saved; sample Post Header keeps own dark color"
+      },
+      "rollback": "Email Design only: bg#FFFFFF,buttonbg#113AF5,link#333,remove custom heading color,headingfont Default; no theme switch",
+      "site_theme_changed": false,
+      "subscriber_or_send_settings_changed": false,
+      "email_sent": false,
+      "known_preview_limitations": [
+        "existing default reply icon does not load in editor",
+        "Read More wraps at narrow viewport",
+        "real Gmail/Outlook/Apple Mail and dark mode not tested"
+      ]
     }
   ],
   "last_status_audit": {
