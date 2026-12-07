@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-07T12:54:11+03:00",
+  "updated_at": "2026-12-07T19:05:00+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -56,7 +56,22 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/oldies-news-seo-bilingual-20261105/06-seo-live-recheck-20261112.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/oldies-news-seo-bilingual-20261105/08-live-head-nav-fix-acceptance-20261112.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/oldies-news-seo-bilingual-20261105/web-health-audit-20261128.md"
-      ]
+      ],
+      "indexing_403_followup_20261207": {
+        "checked_at": "2026-12-07T19:05:00+03:00",
+        "owner": "WORK MASTER /root",
+        "source": "Actual GSC signed-in URL-prefix report plus 259 server403 log entries over7days",
+        "property": "https://oldiesradyo.com/",
+        "affected_count": 1,
+        "affected_url": "https://oldiesradyo.com/wp-content/mu-plugins/wpcomsh/jetpack_vendor/automattic/jetpack-mu-wpcom/src/build/",
+        "classification": "Technical plugin assets directory; should not be indexed; retain access restriction",
+        "discovery": "JETPACK_MU_WPCOM_SETTINGS.assetsUrl in two referring public pages; both HTTP200",
+        "live_site_changed": false,
+        "validation_started": false,
+        "domain_property": "not_verified in current signed-in account; other saved account signed out; separate domain dataset not confirmed",
+        "report": "https://chatgpt.com/library?file_id=libfile_fef8c352cf308191b4966390a7f2eeb2&account_id=personal",
+        "remaining_scope_preserved": true
+      }
     },
     {
       "id": "europe-1960s-singers",
