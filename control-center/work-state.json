@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-07T01:14:38+03:00",
+  "updated_at": "2026-12-07T12:54:11+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -2504,7 +2504,7 @@
       "title": "Meat Loaf özel araştırma — inceleme ve web yayını",
       "owner": "WORK MASTER /root",
       "status": "done",
-      "last_checkpoint": "2026-12-07T01:14:38+03:00",
+      "last_checkpoint": "2026-12-07T12:54:11+03:00",
       "completed_units": [
         "pending5355identified-and-backed-up",
         "seven-foreign-sources-reviewed-and-context-fixed",
@@ -2517,10 +2517,11 @@
         "en-features1716-internal-link-added",
         "one-edge-cache-purge-restored-TRhome-features-cards",
         "real-desktop-header-inner-photo-home-card-and-language-roundtrip",
-        "detailed-provisional-audit-and-original-recovery-package-saved"
+        "detailed-provisional-audit-and-original-recovery-package-saved",
+        "mobile320-TR-EN-real-customizer-preview-found-and-fixed-title-photo-overlap"
       ],
-      "next_step": "Yayın görevi tamam. İkiyayınıyenidenoluşturma/paylaşma. Mobil390pxhizmeti429dolayıkontrolbekler; kısaSEOtitletemarenderiveENog:typehedeflitakipkonusu. Geniştema/otomasyondeğişikliğiyapma. BağımsızWDkabulüalınmışsayılmaz.",
-      "note": "07Dec01:13TSI: Founder requested review then website publication. Original5355 editorial voice retained, sourced context corrected, real licensed solophoto5356 used. Native5355/5358pair published. AnonymousHTTPandactualdesktopvisual/languagechecks passed; TRhome/researchvisible after onecachepurge. Perpostemail/socialoff,no globalautomation/settings/PHP. Mobilemshots429 and twoSEOheadlimitations explicit. Editorialpublication completion, not independent OPERATIONAL PASS.",
+      "next_step": "Mobil düzeltme canlı: iki dilde 320px önizleme doğrulandı, başlık/fotoğraf ayrıldı. İki yazıyı yeniden oluşturma/yayınlama. Tam390px hizmeti429; fiziksel cihaz/bağımsız denetim ve eski SEOhead takip konuları bekler. Geniş tema/otomasyon değişikliği yapma.",
+      "note": "07Dec01:13TSI: Founder requested review then website publication. Original5355 editorial voice retained, sourced context corrected, real licensed solophoto5356 used. Native5355/5358pair published. AnonymousHTTPandactualdesktopvisual/languagechecks passed; TRhome/researchvisible after onecachepurge. Perpostemail/socialoff,no globalautomation/settings/PHP. Mobilemshots429 and twoSEOheadlimitations explicit. Editorialpublication completion, not independent OPERATIONAL PASS.\n07.12.2026 12:54 TSİ: Kurucu mobil kontrol/düzeltme istedi. Yalnız ilk HTML bloğunda <=600px CSS değişti; gövde iki dilde birebir korundu. WP gerçek mobil iframe320/content305 ile iki dilde görsel ve ölçüm kontrolü; üstfoto3:2, başlıkaltında, horizontal scroll yok. TR desktop1363 regresyon PASS. Özelleştirici ayarları kaydedilmedi. REVIEW.md ek rapor;390 ayrı doğrulanmadı.",
       "evidence_urls": [
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/meat-loaf-research-20261207/REVIEW.md",
         "https://oldiesradyo.com/2026/12/07/meat-loaf-olumu-ve-asi-tartismasi/",
@@ -2531,14 +2532,15 @@
       "acceptance": {
         "publication": "CANLIDA; requested editorial publication completed",
         "independent_watchdog": "not_performed",
-        "mobile390": "not_checked_screenshot_service429",
+        "mobile390": "not_checked_screenshot_service429;320px actual mobile preview passed",
         "technical": "publicHTTP200,selfcanonical,reciprocalhreflang,1H1,ArticleJSONLD,images",
-        "visual": "actualdesktopTRheader/innerphoto/homecard,ENheader;actualTR-EN-TR",
+        "visual": "actualdesktopTRheader/innerphoto/homecard,ENheader;actualTR-EN-TR; actual TR+EN mobile320 separated photo/title, TR desktop regression",
         "remaining": [
           "theme does not honor stored short SEOtitle",
           "EN og:type website despite Article JSONLD",
-          "mobile390 and keyboard/screenreader/contrast measurement"
-        ]
+          "exact390px service429; physical iOS/Android and independent QA not performed"
+        ],
+        "mobile320": "TEST EDILDI: actual320px iframe;305px content/scroll, photo305x203.328, separated title, TR+EN"
       }
     }
   ],
