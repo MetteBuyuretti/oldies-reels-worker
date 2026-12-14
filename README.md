@@ -31,3 +31,7 @@ Repository variables:
 - `OPENAI_IMAGE_MODEL=gpt-image-2`
 
 İlk çalışma `workflow_dispatch` ile elle başlatılmalıdır. WordPress panelinde taslak önizlenir, Meta Dry Run yapılır ve ancak bundan sonra “yayına hazır” olarak işaretlenebilir. Canlı yayın anahtarı bu paketin dışında ve varsayılan olarak kapalıdır.
+
+## Maintainer program application — current status
+
+The [Codex for Open Source assessment](work-output/codex-oss-application-20261215/ELIGIBILITY.md) records verified maintenance, licensing and adoption limitations. This repository currently has no repository-wide open-source license declared; public visibility alone does not establish open-source licensing. The assessment does not grant rights or change existing commercial-code licenses.

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-07T20:09:25+03:00",
+  "updated_at": "2026-12-15T02:48:07+03:00",
   "tasks": [
     {
       "id": "oldies-news-seo-bilingual-20261105",
@@ -2645,6 +2645,27 @@
         "existing default reply icon does not load in editor",
         "Read More wraps at narrow viewport",
         "real Gmail/Outlook/Apple Mail and dark mode not tested"
+      ]
+    },
+    {
+      "id": "codex-for-open-source-application-20261215",
+      "title": "Codex for Open Source — maintainer application",
+      "owner": "WORK MASTER /root",
+      "status": "checkpointed",
+      "completed_units": [
+        "repository-owner-and-public-visibility-verified",
+        "prior-context-search-no-recoverable-submission-found",
+        "licensing-maintenance-and-adoption-assessed-without-license-change",
+        "form-prepared-with-confirmed-private-email",
+        "program-terms-reviewed"
+      ],
+      "last_checkpoint": "2026-12-15T02:48:07+03:00",
+      "next_step": "Obtain action-time acceptance of Program Terms for the prepared submission; submit once and verify rendered success. No commercial-code license changes. Do not claim ordinary OSS eligibility, external adoption or approval.",
+      "note": "Public non-fork repository, owner admin/maintain/push verified; latest inspected maintenance 14Dec. No repo-wide OSS license, 0 stars/0 forks, external adoption unverified. Fit weak. Form only identity/repo/primary-maintainer fields; no narrative. Public assessment and README pointer added for transparent review. Exact private application fields stored separately. Prepared is not submitted.",
+      "evidence_urls": [
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/codex-oss-application-20261215/ELIGIBILITY.md",
+        "https://openai.com/form/codex-for-oss/",
+        "https://learn.chatgpt.com/docs/codex-for-oss-terms"
       ]
     }
   ],
