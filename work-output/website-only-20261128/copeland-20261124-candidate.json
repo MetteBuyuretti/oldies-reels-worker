@@ -59,17 +59,18 @@
     "license": "CC BY2.0",
     "width": 4727,
     "height": 2662,
-    "status": "search_metadata_only_not_yet_opened_or_visually_accepted",
+    "status": "license_directly_verified_visual_frame_pending",
     "requirements": [
-      "open authoritative license page",
       "inspect solo subject and face/crop",
-      "resolve source date discrepancy before exact day caption",
       "upload only after licensed image review",
       "TR/EN hero-card-inner-mobile acceptance"
-    ]
+    ],
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/StewCopelandRFH290319-20.jpg",
+    "license_review": "Commons confirms Raph_PH CC BY2.0 and FlickreviewR2 review7March2020",
+    "caption_rule": "2019 archive photo; omit exact day because description29March and EXIF30March differ"
   },
   "publication_gates_remaining": [
-    "photo license direct read and visual inspection",
+    "Solo image and actual frame visual inspection; license already verified",
     "WordPress draft creation native pair and category readback",
     "actual TR/EN page/card/mobile acceptance",
     "publication with actual current publication date; no backdating"
