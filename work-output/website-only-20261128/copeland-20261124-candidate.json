@@ -1,0 +1,82 @@
+{
+  "status": "editorial_candidate_not_published",
+  "owner": "WORK MASTER/root",
+  "checked_at": "2026-12-18T12:06:30+03:00",
+  "event_date": "2026-11-24",
+  "secondary_article_date": "2026-11-29",
+  "duplicate_check": {
+    "search": "Copeland",
+    "wordpress_status": "any",
+    "matches": 0,
+    "site": "oldiesradyo.com"
+  },
+  "sources": [
+    {
+      "url": "https://www.stewartcopeland.net/news/4587/police-deranged-for-orchestra-at-the-royal-albert-hall",
+      "role": "primary dated announcement",
+      "date": "2026-11-24",
+      "supports": [
+        "Glasgow26March2027",
+        "London28March2027",
+        "artistpresale26November",
+        "generalonsale27November"
+      ]
+    },
+    {
+      "url": "https://www.stewartcopeland.net/",
+      "role": "current official tour dates"
+    },
+    {
+      "url": "https://www.glasgowlife.org.uk/event/1/stewart-copeland-police-deranged-for-orchestra",
+      "role": "venue date corroboration"
+    },
+    {
+      "url": "https://www.loudersound.com/bands-artists/concerts-shows/stewart-copeland-police-deranged-uk-tour-2027",
+      "role": "secondary report29November"
+    }
+  ],
+  "tr": {
+    "title": "Stewart Copeland, Police Deranged for Orchestra ile Glasgow ve Londra’ya geliyor",
+    "excerpt": "24 Kasım 2026’da duyurulan iki konser, The Police şarkılarını orkestral düzenlemelerle Birleşik Krallık sahnelerine taşıyacak.",
+    "paragraphs": [
+      "Stewart Copeland’ın Police Deranged for Orchestra projesinin 2027 takvimine iki Birleşik Krallık konseri eklendi. Sanatçının 24 Kasım 2026 tarihli resmî duyurusuna göre Glasgow Royal Concert Hall konseri 26 Mart 2027’de, Londra Royal Albert Hall konseri ise 28 Mart 2027’de yapılacak.",
+      "Proje, The Police repertuvarını orkestral düzenlemelerle yeniden ele alıyor. Copeland’ın turnesi, grubun 1977’de başlayan hikâyesine odaklanan bir program sunuyor. Bu konserler The Police’in grup olarak yeniden bir araya geldiği bir turne anlamına gelmiyor.",
+      "Resmî duyuruda sanatçı ön satışının 26 Kasım 2026’da, genel satışın ise 27 Kasım 2026’da başlayacağı belirtildi. Glasgow konserinin tarihi ayrıca Glasgow Life’ın etkinlik kaydında yer alıyor. Program ve güncel bilet bilgileri sanatçının resmî takviminden kontrol edilebilir."
+    ]
+  },
+  "en": {
+    "title": "Stewart Copeland brings Police Deranged for Orchestra to Glasgow and London",
+    "excerpt": "Announced on 24 November 2026, the two UK concerts will present orchestral arrangements of The Police’s songs.",
+    "paragraphs": [
+      "Stewart Copeland has added two UK concerts to his 2027 Police Deranged for Orchestra schedule. His official announcement, dated 24 November 2026, lists Glasgow Royal Concert Hall on 26 March 2027 and London’s Royal Albert Hall on 28 March 2027.",
+      "The project reworks The Police’s repertoire in orchestral arrangements. Copeland’s tour revisits the music of the band formed in 1977. These concerts are not a reunion tour by The Police.",
+      "The announcement specified an artist presale beginning on 26 November 2026, followed by general sales on 27 November 2026. Glasgow Life also lists the Glasgow concert in its event programme. Current programme and ticket information should be checked through the artist’s official tour calendar."
+    ]
+  },
+  "image_candidate": {
+    "source": "https://commons.wikimedia.org/wiki/File:StewCopelandRFH290319-20.jpg",
+    "author": "Raph_PH",
+    "license": "CC BY2.0",
+    "width": 4727,
+    "height": 2662,
+    "status": "search_metadata_only_not_yet_opened_or_visually_accepted",
+    "requirements": [
+      "open authoritative license page",
+      "inspect solo subject and face/crop",
+      "resolve source date discrepancy before exact day caption",
+      "upload only after licensed image review",
+      "TR/EN hero-card-inner-mobile acceptance"
+    ]
+  },
+  "publication_gates_remaining": [
+    "photo license direct read and visual inspection",
+    "WordPress draft creation native pair and category readback",
+    "actual TR/EN page/card/mobile acceptance",
+    "publication with actual current publication date; no backdating"
+  ],
+  "not_claimed": [
+    "all November gaps enumerated",
+    "visitor acceptance",
+    "automatic news continuity"
+  ]
+}
