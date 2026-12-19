@@ -1,5 +1,5 @@
 {
-  "status": "editorial_candidate_not_published",
+  "status": "wordpress_native_draft_pair",
   "owner": "WORK MASTER/root",
   "checked_at": "2026-12-18T12:06:30+03:00",
   "event_date": "2026-11-24",
@@ -54,30 +54,36 @@
     ]
   },
   "image_candidate": {
-    "source": "https://commons.wikimedia.org/wiki/File:StewCopelandRFH290319-20.jpg",
-    "author": "Raph_PH",
+    "source": "https://commons.wikimedia.org/wiki/File:Stewart_Copeland_2007.jpg",
+    "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Stewart_Copeland_2007.jpg",
+    "author": "S Pisharam",
     "license": "CC BY2.0",
-    "width": 4727,
-    "height": 2662,
-    "status": "license_directly_verified_visual_frame_pending",
-    "requirements": [
-      "inspect solo subject and face/crop",
-      "upload only after licensed image review",
-      "TR/EN hero-card-inner-mobile acceptance"
-    ],
-    "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/StewCopelandRFH290319-20.jpg",
-    "license_review": "Commons confirms Raph_PH CC BY2.0 and FlickreviewR2 review7March2020",
-    "caption_rule": "2019 archive photo; omit exact day because description29March and EXIF30March differ"
+    "width": 1280,
+    "height": 957,
+    "status": "solo_original_visually_reviewed_uploaded5470",
+    "caption": "Boston2007 archive; original unchanged; responsive CSS crop must be verified",
+    "rejected_prior": "Raph_PH orchestra group photograph rejected after actual image inspection"
   },
   "publication_gates_remaining": [
-    "Solo image and actual frame visual inspection; license already verified",
-    "WordPress draft creation native pair and category readback",
-    "actual TR/EN page/card/mobile acceptance",
-    "publication with actual current publication date; no backdating"
+    "actual TR/EN draft hero and mobile frame acceptance",
+    "publish both using actual publication date",
+    "public homecard and language roundtrip"
   ],
   "not_claimed": [
     "all November gaps enumerated",
     "visitor acceptance",
     "automatic news continuity"
-  ]
+  ],
+  "wordpress": {
+    "tr": 5471,
+    "en": 5472,
+    "featured_media": 5470,
+    "native_pair": true,
+    "status": "draft",
+    "categories_readback": {
+      "tr": 786935889,
+      "en": 786935904
+    },
+    "email_social_off": true
+  }
 }
