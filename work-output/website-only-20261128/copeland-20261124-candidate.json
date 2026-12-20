@@ -1,7 +1,7 @@
 {
-  "status": "wordpress_native_draft_pair",
+  "status": "published_native_pair",
   "owner": "WORK MASTER/root",
-  "checked_at": "2026-12-18T12:06:30+03:00",
+  "checked_at": "2026-12-20T12:13:08+03:00",
   "event_date": "2026-11-24",
   "secondary_article_date": "2026-11-29",
   "duplicate_check": {
@@ -65,25 +65,41 @@
     "rejected_prior": "Raph_PH orchestra group photograph rejected after actual image inspection"
   },
   "publication_gates_remaining": [
-    "actual TR/EN draft hero and mobile frame acceptance",
-    "publish both using actual publication date",
-    "public homecard and language roundtrip"
+    "TR homepage actual mobile frame/face acceptance",
+    "EN homepage card face visual acceptance"
   ],
   "not_claimed": [
     "all November gaps enumerated",
-    "visitor acceptance",
-    "automatic news continuity"
+    "automatic news continuity",
+    "whole website English completeness",
+    "homepage mobile acceptance"
   ],
   "wordpress": {
     "tr": 5471,
     "en": 5472,
     "featured_media": 5470,
     "native_pair": true,
-    "status": "draft",
+    "status": "publish",
     "categories_readback": {
       "tr": 786935889,
       "en": 786935904
     },
-    "email_social_off": true
+    "email_social_off": true,
+    "links": {
+      "tr": "https://oldiesradyo.com/2026/12/20/stewart-copeland-police-deranged-glasgow-londra-2027/",
+      "en": "https://oldiesradyo.com/en/2026/12/20/stewart-copeland-police-deranged-glasgow-london-2027/"
+    },
+    "published_at": {
+      "tr": "2026-12-20T12:08:52+03:00",
+      "en": "2026-12-20T12:08:53+03:00"
+    }
+  },
+  "acceptance": {
+    "inner_photo_desktop_both": "820x613.08 cover fills820 figure; face intact",
+    "inner_photo_mobile_both": "actual Customizer iframe320 client/scroll305; image/figure283x211.58; face intact; no horizontal overflow",
+    "tr_home_desktop": "288.70x403.16 background cover, position50%25%, full frame face intact",
+    "en_home": "correct published EN link;398x180 cover image; face visual pending",
+    "anonymous_http": "both200 singleH1 selfcanonical reciprocal tr/en hreflang",
+    "report": "work-output/website-only-20261128/DAY-23-BLOCK-1-20261220.md"
   }
 }
