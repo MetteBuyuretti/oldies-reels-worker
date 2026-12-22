@@ -2,8 +2,21 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-22T12:06:54+03:00",
+  "updated_at": "2026-12-23T02:41:46+03:00",
   "tasks": [
+    {
+      "id": "radio-archive-loudness-normalization-20261223",
+      "title": "Oldies Radyo — müzik arşivi toplu ses yüksekliği eşitleme (MP3Gain)",
+      "owner": "WORK MASTER /root",
+      "status": "queued",
+      "completed_units": [],
+      "last_checkpoint": "2026-12-23T02:41:46+03:00",
+      "next_step": "MASTER bir sonraki görev alımında Local Commander erişimini ve yetkisini doğrulasın; MP3Gain resmi ücretsiz sürümü/komut satırı ve arşiv kökleri, dosya sayısı, boş alan, yedek ve desteklenen formatları salt okunur inceleyerek pilot planını kaydetsin. Öncelik sırasını değiştirme.",
+      "note": "23.12.2026 02:41 TSİ: Kurucu görevin merkezî yapılacak işler kaydına eklenmesini ve gelecekte tüm görevlerin aynı kayıtta izlenmesini istedi. Hedef: farklı mastering kaynaklı ses yüksekliği farklarını azaltmak; MP3'leri yeniden kodlamadan, orijinal arşive zarar vermeden. MP3Gain ücretsiz aday; kurulum/erişim henüz doğrulanmadı. Önce dosyaları değiştirmeyen analiz (etiket yazımı dahil yok), sonra farklı dönem/bitrate/album/mastering örneklerinden 50 şarkının ayrı kopyasında pilot. Track Gain için 89 dB ReplayGain başlangıç adayı, LUFS veya dBTP ile eşdeğer değildir; clipping önleme ve gerçek tepe ölçümü, dinamik yapı ve miks geçişleri karşılaştırılacak. Dosya isimleri, klasör yapısı, ID3/kapak verisi ve orijinal dosya hashleri korunacak; WAV/FLAC ve diğer formatlara otomatik MP3Gain uygulanmayacak. BPM Studio, Solea, Vegas gerçek kullanım testi; bağımsız WATCHDOG kontrolü ve kurucu toplu işlem onayı olmadan asıl arşive yazma yok. Kopya/yedek ve geri dönüş testi zorunlu; doğrulanmış pilot sonrası paketli işlem, kayıt/hata raporu ve yeni eklenen şarkılar için mükerrersiz otomasyon adayı. Sıfır yeni maliyet; mevcut yayın sistemlerine dokunma. Başarı: örneklerde algılanan seviye farkının azalması, clipping yaratılmaması, metadata/oynatma uyumu, orijinallerin değişmediğinin hash kanıtı. İşin tamamı ancak onaylı kapsamın işlenip doğrulanmasıyla kapanır. Ayrı MASTER oturumu alımı/uyandırılması ve WATCHDOG denetimi henüz kanıtlanmadı.",
+      "evidence_urls": [],
+      "evidence_location": "work-output/radio-archive-loudness-normalization-20261223/ (gelecekteki pilot analiz, önce/sonra ölçüm ve geri dönüş kanıtları; henüz oluşturulmadı)",
+      "next_checkpoint": "MASTER görev alımındaki salt-okunur envanter ve 50 dosyalık pilot planı; takvim önceliği MASTER tarafından belirlenecek."
+    },
     {
       "id": "oldies-news-seo-bilingual-20261105",
       "title": "OldiesRadyo.com — yeni TR/EN müzik haberleri SEO kalite kapısı ve Google indeks denetimi",
