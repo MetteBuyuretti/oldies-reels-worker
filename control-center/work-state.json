@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-23T02:41:46+03:00",
+  "updated_at": "2026-12-23T04:09:57+03:00",
   "tasks": [
     {
       "id": "radio-archive-loudness-normalization-20261223",
@@ -2830,6 +2830,40 @@
         "https://openai.com/form/codex-for-oss/",
         "https://learn.chatgpt.com/docs/codex-for-oss-terms"
       ]
+    },
+    {
+      "id": "oldies-shop40-20261223",
+      "title": "Oldies Dükkan / Shop — 40 verified Etsy products and private TR/EN previews",
+      "owner": "WORK MASTER /root",
+      "status": "checkpointed",
+      "review_state": "founder-and-independent-watchdog-pending",
+      "last_checkpoint": "2026-12-23T04:09:57+03:00",
+      "completed_units": [
+        "40-live-etsy-listings-and-us-10001-shipping-verified",
+        "tr-en-draft-previews-5421-5422-updated",
+        "375-390-mobile-before-after-review-5423",
+        "native-mobile-menu-language-switch-filters-and-etsy-target-checked",
+        "four-content-placement-examples-per-language-prepared",
+        "restorable-page-and-template-backups-and-library-delivery-saved",
+        "watchdog-common-record-posted"
+      ],
+      "publication_authorized": false,
+      "public_pages_changed": false,
+      "next_step": "Founder reviews the private previews. Independent WORK WATCHDOG reviews the delivered packet. Publish only after separate founder publication approval; retain the oldies-shop-live template marker.",
+      "blockers": [
+        "GA4 receipt not proved: current WP admin session disables analytics; Windsor free-plan connected-account limit blocks data read. No settings changed.",
+        "Etsy Share & Save seller activation unverified; no enrollment or configuration performed.",
+        "Independent Watchdog verdict pending."
+      ],
+      "evidence_urls": [
+        "https://oldiesradyo.com/?page_id=5421&preview=true",
+        "https://oldiesradyo.com/?page_id=5422&preview=true",
+        "https://oldiesradyo.com/?page_id=5423&preview=true",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-7974395604",
+        "https://chatgpt.com/library?file_id=libfile_5ed59306df988191a552dd0ce0873b5b&account_id=personal",
+        "https://chatgpt.com/library?file_id=libfile_02fc6e1c623c8191bd0fa1bee91e3efd&account_id=personal"
+      ],
+      "note": "Existing black/gold theme preserved. Live pages 1390/1717 unchanged. 40 products on each language side; 16 clothing, 8 mugs, 6 bags/caps, 4 blankets, 6 wall art. Placement examples remain draft-only; TR record-culture page 597 uses a hardcoded template. No fixed prices, free-shipping or delivery promises. No Etsy listing edits, ads/settings/cost changes or net-profit estimates."
     }
   ],
   "last_status_audit": {
