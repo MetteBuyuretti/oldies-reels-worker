@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-24T01:00:59+03:00",
+  "updated_at": "2026-12-24T01:22:00+03:00",
   "tasks": [
     {
       "id": "youtube-channel-revival-20261224",
@@ -11,11 +11,12 @@
       "status": "queued",
       "completed_units": [
         "20261224_public_channel_page_and_about_baseline_verified",
-        "20261224_existing_windsor_connection_readonly_free_plan_block_and_prior_bridge_checkpoint_reconciled"
+        "20261224_existing_windsor_connection_readonly_free_plan_block_and_prior_bridge_checkpoint_reconciled",
+        "20261224_authenticated_youtube_studio_and_gold_vintage_profile_photo_published_reload_verified"
       ],
-      "last_checkpoint": "2026-12-24T01:00:59+03:00",
+      "last_checkpoint": "2026-12-24T01:22:00+03:00",
       "next_step": "Önce mevcut YouTube yetkisini ve WP Reels Bridge / Ana Kumanda durumunu salt okunur doğrula; eski bekleyen kayıtları gerçek video kimliği ve görünürlük ile uzlaştır. 1 onaylı TR ve 1 EN orijinal Short ile özel pilot hazırla; mükerrer yükleme, kaynak MP4 ve lisans kontrolü, kamuya açma için kurucu onayı. Mevcut yayınları/diğer öncelikleri bozma.",
-      "note": "24.12.2026 TSİ: Kurucu YouTube kanalının aktif hale getirilmesi konusunda Ringo'dan yardım istedi. Ziyaretçi sayfası @OldiesRadyo: 2 abone, 10 video, 1017 toplam görüntülenme. Görünen 7 Short arasında Simple Minds 338, John Lennon 260, Elvis 151, Billboard 151; yalnızca Shorts sekmesi, mevcut TR/EN açıklama ve web bağlantısı. Windsor YouTube hesabı bağlı fakat salt okunur ve Free plan 3/1 hesabı nedeniyle gerçek Analytics verisi bloke. Ücretli yükseltme veya diğer kaynakları kaldırma yok. Daha önceki bridge kayıtları instagram-youtube-final-source-20261116 ve general-closure-20261114 korunur; Instagram son üç final MP4 yokluğu ve eski taslak durumları otomatik düzelmiş sayılmaz. Yeni yaklaşım: hakları temiz, orijinal 9:16 TR/EN kaynak videolardan 14 gün boyunca günde 1 Short; haftada 1 3–5 dk Mete anlatımlı müzik hikâyesi aday. Açıklama/kapak/playlist önerileri, kanal profili, abone ve izlenme süresi ölçümü. YouTube müzik telifini ayrıca kontrol et; Instagram müzik izinleri YouTube'a taşınmış varsayılmaz. Aynı kaynak video/ID/hash ile mükerrerlik önle. Yayın veya içerik değişikliği henüz yapılmadı; ayrı MASTER görev alımı doğrulanmadı.",
+      "note": "24.12.2026 TSİ: Kurucu YouTube kanalının aktif hale getirilmesi konusunda Ringo'dan yardım istedi. Ziyaretçi sayfası @OldiesRadyo: 2 abone, 10 video, 1017 toplam görüntülenme. Görünen 7 Short arasında Simple Minds 338, John Lennon 260, Elvis 151, Billboard 151; yalnızca Shorts sekmesi, mevcut TR/EN açıklama ve web bağlantısı. Windsor YouTube hesabı bağlı fakat salt okunur ve Free plan 3/1 hesabı nedeniyle gerçek Analytics verisi bloke. Ücretli yükseltme veya diğer kaynakları kaldırma yok. Daha önceki bridge kayıtları instagram-youtube-final-source-20261116 ve general-closure-20261114 korunur; Instagram son üç final MP4 yokluğu ve eski taslak durumları otomatik düzelmiş sayılmaz. Yeni yaklaşım: hakları temiz, orijinal 9:16 TR/EN kaynak videolardan 14 gün boyunca günde 1 Short; haftada 1 3–5 dk Mete anlatımlı müzik hikâyesi aday. Açıklama/kapak/playlist önerileri, kanal profili, abone ve izlenme süresi ölçümü. YouTube müzik telifini ayrıca kontrol et; Instagram müzik izinleri YouTube'a taşınmış varsayılmaz. Aynı kaynak video/ID/hash ile mükerrerlik önle. Yayın veya içerik değişikliği henüz yapılmadı; ayrı MASTER görev alımı doğrulanmadı.\n24.12.2026 01:20 TSİ: Kurucu Oldies YouTube logosu değişimini açıkça istedi. Studio doğru kanal kimliğiyle açıldı. Önceden kabul edilen siyah plak/altın mikrofon logosu yüklendi, yuvarlak kırpma kontrolü ve Yayınla sonrası Studio yeniden açılarak yeni profil resmi doğrulandı. Kanal genelinde önbellek gecikmesi olabilir. 28 günlük Studio özeti: 4 görüntüleme, 0,0 saat (yuvarlanmış), 2 abone. Oldies hesap üyelik ekranı Premium etkin değil; ayrı aile planı için yetkili hesap geçişi onayı bekleniyor. Yeni abonelik veya ücret yok. Yeni video yayınlanmadı.",
       "evidence_urls": [
         "https://www.youtube.com/@OldiesRadyo",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/two-deliveries-20261116/CHECKPOINT.md",
