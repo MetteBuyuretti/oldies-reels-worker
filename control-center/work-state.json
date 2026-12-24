@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-24T12:06:56+03:00",
+  "updated_at": "2026-12-24T12:10:00+03:00",
   "tasks": [
     {
       "id": "youtube-channel-revival-20261224",
@@ -150,11 +150,12 @@
       "status": "needs_reconcile",
       "completed_units": [
         "20261224_tumblr_last_run_failed_zero_queue_publish_and_existing_12_verified_reconciled",
-        "20261224_tumblr_two_english_post_texts_prepared"
+        "20261224_tumblr_two_english_post_texts_prepared",
+        "20261224_tumblr_two_english_posts_public_verified"
       ],
-      "next_step": "Tumblr oturumunu güvenli doğrula; mevcut kuyruk ve yayınları mükerrerlik için kontrol et. İki yeni İngilizce içerik kullanıcı talebi kapsamında paylaşılır, gerçek post URL/status ile doğrulanır. Son doğal görevin tekrar çalışması ve yayın kanıtı ayrı.",
-      "last_checkpoint": "2026-12-24T05:35:00+03:00",
-      "note": "Canlı çalışan otomasyonu bozma; yayınlama veya geri döndürülemez işlem öncesi mevcut yetkilendirmeyi kontrol et.\n24.12.2026: Dell'deki Oldies-Tumblr-48h görevi Ready; son 23 Aralık 14:47 TSİ DOM zaman aşımı, 0 kuyruk/0 yayın. 12 eski onaylı öğe PUBLISHED_VERIFIED; tekrar paylaşma. 334 intake adayını hazır yayın sayma. 24 Aralık 09:20 TSİ sonraki koşu. Yeni Classic Hits ve 1960s arşiv tanıtım metni hazır, Tumblr giriş doğrulaması ve açık izin bekleniyor. Yeni paylaşım henüz yok."
+      "next_step": "Dell yeniden bağlandığında doğal Tumblr zamanlayıcı koşusunu salt okunur doğrula; manuel olarak yayımlanan iki içeriğin tekrar yayınlanmasını önle. Pinterest durumu ayrı açık.",
+      "last_checkpoint": "2026-12-24T12:10:00+03:00",
+      "note": "Canlı çalışan otomasyonu bozma; yayınlama veya geri döndürülemez işlem öncesi mevcut yetkilendirmeyi kontrol et.\n24.12.2026: Dell'deki Oldies-Tumblr-48h görevi Ready; son 23 Aralık 14:47 TSİ DOM zaman aşımı, 0 kuyruk/0 yayın. 12 eski onaylı öğe PUBLISHED_VERIFIED; tekrar paylaşma. 334 intake adayını hazır yayın sayma. 24 Aralık 09:20 TSİ sonraki koşu. Yeni Classic Hits ve 1960s arşiv tanıtım metni hazır, Tumblr giriş doğrulaması ve açık izin bekleniyor. Yeni paylaşım henüz yok.\n24.12.2026 12:08 TSİ: Kullanıcı girişe izin verdi. Oldies Tumblr oturumu doğrulandı; manuel iki yeni İngilizce paylaşım canlı: https://www.tumblr.com/oldiesradyo/836871972327751680/a-new-hour-of-oldies-on-youtube ve https://www.tumblr.com/oldiesradyo/836872007358513152/the-1960s-beyond-the-familiar-hits. 34→36 yayın, 12 taslak korundu. Sabah 10:39 Dell çevrimdışı olduğu için doğal 09:20 koşusu doğrulanamadı; manuel yayın otomasyonun düzeldiği anlamına gelmez."
     },
     {
       "id": "jingle-system",
