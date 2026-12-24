@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-24T12:10:00+03:00",
+  "updated_at": "2026-12-24T12:35:00+03:00",
   "tasks": [
     {
       "id": "youtube-channel-revival-20261224",
@@ -2955,11 +2955,12 @@
       "completed_units": [
         "20261224_wp_connected_atomic_status_and_66_plugin_inventory_29_active_37_inactive",
         "20261224_jetpack_security_health_logs_and_reels_queue_readonly_audit",
-        "20261224_wordpress_report_and_inventory_delivered"
+        "20261224_wordpress_report_and_inventory_delivered",
+        "20261224_owner_approved_single_security_plugin_update_verified_and_post_scan_clear"
       ],
-      "last_checkpoint": "2026-12-24T05:35:00+03:00",
-      "next_step": "Özel rapordaki P0 güvenlik güncellemesini kurucu onayı ve geri dönüş planıyla tek eklenti olarak değerlendir; mevcut erişim ve 47 yetenek ile Polylang/Reels/Facebook salt okunur sağlık denetimini yeniden doğrula. Command Center iç günlükleri Jetpack cihaz onayı sonrası incelenecek. Toplu etkinleştirme/silme yok.",
-      "note": "24 Aralık salt okunur WordPress denetimi: 66 kurulu / 29 aktif / 37 pasif / 4 güncelleme. 16 Reels kuyruğu 11 inceleme + 5 Edits hazır; 0 final ve 0 IG yayın kanıtı; Doors yükleme doğrulanmamış. FB Global health worker/page/token/GitHub hazır, default dry-run. Jetpack Social modül aktif fakat 0 bağlantı. 34 PHP warning, son 7 gün 0 5xx. P0 güvenlik bulgusu kurucunun özel PDF raporunda. Hiçbir eklentide yazım yapılmadı. Rapor Oldies_WordPress_Denetim_Raporu_20261224.pdf ve Oldies_WordPress_Eklenti_Envanteri_20261224.csv olarak teslim edildi.",
+      "last_checkpoint": "2026-12-24T12:35:00+03:00",
+      "next_step": "Command Center iç günlüklerini Jetpack cihaz onayı sonrası salt okunur incele. Diğer üç güncelleme ve toplu etkinleştirme/silme yapılmadı.",
+      "note": "24 Aralık salt okunur WordPress denetimi: 66 kurulu / 29 aktif / 37 pasif / 4 güncelleme. 16 Reels kuyruğu 11 inceleme + 5 Edits hazır; 0 final ve 0 IG yayın kanıtı; Doors yükleme doğrulanmamış. FB Global health worker/page/token/GitHub hazır, default dry-run. Jetpack Social modül aktif fakat 0 bağlantı. 34 PHP warning, son 7 gün 0 5xx. P0 güvenlik bulgusu kurucunun özel PDF raporunda. Hiçbir eklentide yazım yapılmadı. Rapor Oldies_WordPress_Denetim_Raporu_20261224.pdf ve Oldies_WordPress_Eklenti_Envanteri_20261224.csv olarak teslim edildi.\n24 Aralık 12:35 TSİ: Kurucu onaylı tek güvenlik eklentisi kontrollü güncellemesi tamamlandı. Önceden 12:30 hatasız geri yüklenebilir yedek, güncelleme sonrası 47 mevcut yetenek, Reels 16 kayıt, Polylang TR/EN ve FB Global health, site ayakta, 0 fatal/5xx; yeni Jetpack taraması temiz. 66 kurulu / 29 aktif / 37 pasif / 3 bekleyen güncelleme, yalnız hedef eklentinin sürümü değişti. Kişisel planda yedekten dönüş destek üzerinden.",
       "evidence_urls": [
         "https://oldiesradyo.com/",
         "https://wordpress.com/"
