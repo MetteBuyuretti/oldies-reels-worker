@@ -2,8 +2,35 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-24T12:35:00+03:00",
+  "updated_at": "2026-12-24T18:05:00+03:00",
   "tasks": [
+    {
+      "id": "oldies-cloud-connection-hub-20261224",
+      "title": "Oldies Connection Hub — telefondan yetkilendirilen bulut bağlantıları",
+      "owner": "WORK MASTER /root",
+      "status": "checkpointed",
+      "completed_units": [
+        "20261224_mobile_first_connection_architecture_defined",
+        "20261224_official_upload_post_multi_platform_free_pilot_capability_verified"
+      ],
+      "last_checkpoint": "2026-12-24T18:05:00+03:00",
+      "next_step": "Ücretsiz bir Threads pilotu: yetkili resmi bağlantıda doğru hedef hesabı salt okunur doğrula, fotoğraflı tek içerik için kullanıcı onayını uygula ve gerçek yayın bağlantısını doğrula. Ardından desteklenen sosyal ağları tek tek en dar kapsamlı OAuth bağlantısıyla devreye al. Mevcut WordPress/Etsy/Tumblr entegrasyonlarını koru; hiçbir canlı akışı topluca değiştirme.",
+      "note": "Mimari: cihazdan bağımsız resmi servis bağlantıları, kullanıcı telefonunda tek seferlik hesap bazlı OAuth onayı; token ve şifreler yalnız sağlayıcının güvenli deposunda, GitHub/sohbet/raporlarda değil. Tek yayın kuyruğu (hedef, içerik kimliği, durum, yayın kimliği, hata, kota); mükerrer kontrol, ayrı platform yetkisi, geri alınabilir bağlantı, salt okunur sağlık kontrolü ve sonuç raporu. Upload-Post ücretsiz planında ayda 10 yükleme; çok ağlı ölçek için resmi platform API'leri ayrı değerlendirilir. Ücretli abonelik yok; otomatik devam/yayın ancak platform yetkisi ve kurucu onayı kapsamındadır. Sistem tasarımı kayıtlı; canlı yetkilendirme ve end-to-end pilot kabulü henüz yok.",
+      "evidence_urls": [
+        "https://www.upload-post.com/pricing/",
+        "https://docs.upload-post.com/guides/connecting-accounts/",
+        "https://developers.google.com/youtube/data/guides/authentication"
+      ],
+      "acceptance": [
+        "Correct target account verified",
+        "One authorized photo post with live permalink",
+        "No duplicate or cross-post",
+        "Phone-based authorization independent of local PC",
+        "No secrets in registry",
+        "Per-platform verified status and quotas"
+      ],
+      "next_checkpoint": "İlk gerçek Threads yayını ve ikinci platform bağlantı testi"
+    },
     {
       "id": "youtube-channel-revival-20261224",
       "title": "Oldies Radyo — YouTube kanalının canlandırılması",
