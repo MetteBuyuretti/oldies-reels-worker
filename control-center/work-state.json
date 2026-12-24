@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-24T05:24:00+03:00",
+  "updated_at": "2026-12-24T05:35:00+03:00",
   "tasks": [
     {
       "id": "youtube-channel-revival-20261224",
@@ -148,10 +148,13 @@
       "id": "command-center-social",
       "title": "Ana Kumanda — Tumblr / Pinterest / sosyal otomasyon",
       "status": "needs_reconcile",
-      "completed_units": [],
-      "next_step": "Mevcut repo, çalışan otomasyonlar ve son canlı durumla uzlaştır; eksik parçadan devam et.",
-      "last_checkpoint": null,
-      "note": "Canlı çalışan otomasyonu bozma; yayınlama veya geri döndürülemez işlem öncesi mevcut yetkilendirmeyi kontrol et."
+      "completed_units": [
+        "20261224_tumblr_last_run_failed_zero_queue_publish_and_existing_12_verified_reconciled",
+        "20261224_tumblr_two_english_post_texts_prepared"
+      ],
+      "next_step": "Tumblr oturumunu güvenli doğrula; mevcut kuyruk ve yayınları mükerrerlik için kontrol et. İki yeni İngilizce içerik kullanıcı talebi kapsamında paylaşılır, gerçek post URL/status ile doğrulanır. Son doğal görevin tekrar çalışması ve yayın kanıtı ayrı.",
+      "last_checkpoint": "2026-12-24T05:35:00+03:00",
+      "note": "Canlı çalışan otomasyonu bozma; yayınlama veya geri döndürülemez işlem öncesi mevcut yetkilendirmeyi kontrol et.\n24.12.2026: Dell'deki Oldies-Tumblr-48h görevi Ready; son 23 Aralık 14:47 TSİ DOM zaman aşımı, 0 kuyruk/0 yayın. 12 eski onaylı öğe PUBLISHED_VERIFIED; tekrar paylaşma. 334 intake adayını hazır yayın sayma. 24 Aralık 09:20 TSİ sonraki koşu. Yeni Classic Hits ve 1960s arşiv tanıtım metni hazır, Tumblr giriş doğrulaması ve açık izin bekleniyor. Yeni paylaşım henüz yok."
     },
     {
       "id": "jingle-system",
@@ -2925,6 +2928,40 @@
         "https://chatgpt.com/library?file_id=libfile_02fc6e1c623c8191bd0fa1bee91e3efd&account_id=personal"
       ],
       "note": "Existing black/gold theme preserved. Live pages 1390/1717 unchanged. 40 products on each language side; 16 clothing, 8 mugs, 6 bags/caps, 4 blankets, 6 wall art. Placement examples remain draft-only; TR record-culture page 597 uses a hardcoded template. No fixed prices, free-shipping or delivery promises. No Etsy listing edits, ads/settings/cost changes or net-profit estimates."
+    },
+    {
+      "id": "wordpress-automation-plugin-audit-20261224",
+      "title": "WordPress otomasyon ve eklenti canlı durum denetimi",
+      "owner": "WORK MASTER /root",
+      "status": "checkpointed",
+      "completed_units": [
+        "20261224_wp_connected_atomic_status_and_66_plugin_inventory_29_active_37_inactive",
+        "20261224_jetpack_security_health_logs_and_reels_queue_readonly_audit",
+        "20261224_wordpress_report_and_inventory_delivered"
+      ],
+      "last_checkpoint": "2026-12-24T05:35:00+03:00",
+      "next_step": "Özel rapordaki P0 güvenlik güncellemesini kurucu onayı ve geri dönüş planıyla tek eklenti olarak değerlendir; mevcut erişim ve 47 yetenek ile Polylang/Reels/Facebook salt okunur sağlık denetimini yeniden doğrula. Command Center iç günlükleri Jetpack cihaz onayı sonrası incelenecek. Toplu etkinleştirme/silme yok.",
+      "note": "24 Aralık salt okunur WordPress denetimi: 66 kurulu / 29 aktif / 37 pasif / 4 güncelleme. 16 Reels kuyruğu 11 inceleme + 5 Edits hazır; 0 final ve 0 IG yayın kanıtı; Doors yükleme doğrulanmamış. FB Global health worker/page/token/GitHub hazır, default dry-run. Jetpack Social modül aktif fakat 0 bağlantı. 34 PHP warning, son 7 gün 0 5xx. P0 güvenlik bulgusu kurucunun özel PDF raporunda. Hiçbir eklentide yazım yapılmadı. Rapor Oldies_WordPress_Denetim_Raporu_20261224.pdf ve Oldies_WordPress_Eklenti_Envanteri_20261224.csv olarak teslim edildi.",
+      "evidence_urls": [
+        "https://oldiesradyo.com/",
+        "https://wordpress.com/"
+      ]
+    },
+    {
+      "id": "linkedin-company-enrichment-20261224",
+      "title": "Oldies Radyo LinkedIn şirket sayfası zenginleştirme",
+      "owner": "WORK MASTER /root",
+      "status": "checkpointed",
+      "completed_units": [
+        "20261224_company_profile_turkish_translation_foundation_year_specialties_and_featured_post_verified"
+      ],
+      "last_checkpoint": "2026-12-24T05:35:00+03:00",
+      "next_step": "Kurucuya gösterilmiş ilk yeni Classic Hits gönderisinin açık onayı sonrası yalnız şirket hesabında bir kez yayınla ve gerçek URL doğrula. Kişisel profile dokunma.",
+      "note": "LinkedIn şirket sayfasında Türkçe slogan/açıklama eklendi, EN varsayılan korundu; 2024 kuruluş yılı, Classic Hits/Voice Tracking uzmanlıkları eklendi (11), mevcut Müzik Tarihinde Bugün yazısı öne çıkarıldı. Yeni gönderi henüz yayınlanmadı. 1 takipçi, 7 günlük 8 arama görünümü.",
+      "evidence_urls": [
+        "https://www.linkedin.com/company/oldiesradyo/",
+        "https://www.linkedin.com/feed/update/urn:li:activity:7534538472213319680/"
+      ]
     }
   ],
   "last_status_audit": {
