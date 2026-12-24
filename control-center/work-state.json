@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-24T18:30:00+03:00",
+  "updated_at": "2026-12-24T20:17:00Z",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -12,16 +12,21 @@
       "completed_units": [
         "20261224_mobile_first_connection_architecture_defined",
         "20261224_official_upload_post_multi_platform_free_pilot_capability_verified",
-        "20261224_threads_mobile_oauth_cloud_public_photo_post_verified"
+        "20261224_threads_mobile_oauth_cloud_public_photo_post_verified",
+        "20261224_instagram_mobile_oauth_cloud_three_photo_carousel_verified",
+        "20261224_existing_wordpress_meta_publishing_capability_inventory_and_zero_additional_subscription_direction"
       ],
-      "last_checkpoint": "2026-12-24T18:30:00+03:00",
-      "next_step": "Diğer ağları ayrı ayrı telefon üzerinden yetkilendir; doğru şirket/marka hesabını doğrula, mevcut bağlantıları bozma. İkinci platform için kullanıcı onaylı tek pilot ve kalıcı yayın bağlantısı ile kabul. Ücretsiz kota paylaşılır; ücretli plan yok.",
-      "note": "Mimari: cihazdan bağımsız resmi servis bağlantıları, kullanıcı telefonunda tek seferlik hesap bazlı OAuth onayı; token ve şifreler yalnız sağlayıcının güvenli deposunda, GitHub/sohbet/raporlarda değil. Tek yayın kuyruğu (hedef, içerik kimliği, durum, yayın kimliği, hata, kota); mükerrer kontrol, ayrı platform yetkisi, geri alınabilir bağlantı, salt okunur sağlık kontrolü ve sonuç raporu. Upload-Post ücretsiz planında ayda 10 yükleme; çok ağlı ölçek için resmi platform API'leri ayrı değerlendirilir. Ücretli abonelik yok; otomatik devam/yayın ancak platform yetkisi ve kurucu onayı kapsamındadır. Sistem tasarımı kayıtlı; canlı yetkilendirme ve end-to-end pilot kabulü henüz yok.\n24.12.2026: İlk bulut yayını doğrulandı: Queen fotoğraflı haber yalnız Threads'te yayında; yayın sonrası gerçek hesap medyası tekrar okundu. 10 ücretsiz haktan 9'u kaldı. Yerel bilgisayar bağımlılığı yok. Diğer platformların yetkilendirme/gerçek yayın kabulü ayrı açık.",
+      "last_checkpoint": "2026-12-24T23:17:00+03:00",
+      "next_step": "ÖNCELİK: Oldies'in mevcut WordPress/GitHub/Meta altyapısında doğrudan resmi Instagram ve Threads API yayını. Mevcut Meta uygulamasının sahipliği ve gereken ayrı yayın kapsamları/hesap kimliği salt okunur doğrulansın; mevcut Instagram Reels Bridge ve Facebook Companion korunsun. Doğrudan API için kapsamlı yetki ve güvenli token yenileme, medya aktarımı, ortak yayın defteri, dedupe, dry-run ve kurucu onaylı bir gerçek pilot/platform. Ücretsiz aracı rutin yol değil geçici/yedek kabul et; 8 kalan hak korunur, ücretli abonelik/otomatik yükseltme yok. Mevcut yetki ve platform kotaları doğrulanmadan üretim değişikliği veya otomatik yayın yok.",
+      "note": "Mimari: cihazdan bağımsız resmi servis bağlantıları, kullanıcı telefonunda tek seferlik hesap bazlı OAuth onayı; token ve şifreler yalnız sağlayıcının güvenli deposunda, GitHub/sohbet/raporlarda değil. Tek yayın kuyruğu (hedef, içerik kimliği, durum, yayın kimliği, hata, kota); mükerrer kontrol, ayrı platform yetkisi, geri alınabilir bağlantı, salt okunur sağlık kontrolü ve sonuç raporu. Upload-Post ücretsiz planında ayda 10 yükleme; çok ağlı ölçek için resmi platform API'leri ayrı değerlendirilir. Ücretli abonelik yok; otomatik devam/yayın ancak platform yetkisi ve kurucu onayı kapsamındadır. Sistem tasarımı kayıtlı; canlı yetkilendirme ve end-to-end pilot kabulü henüz yok.\n24.12.2026: İlk bulut yayını doğrulandı: Queen fotoğraflı haber yalnız Threads'te yayında; yayın sonrası gerçek hesap medyası tekrar okundu. 10 ücretsiz haktan 9'u kaldı. Yerel bilgisayar bağımlılığı yok. Diğer platformların yetkilendirme/gerçek yayın kabulü ayrı açık.\n24.12.2026 23:09 TSİ: Instagram üç görsellik karusel + açıklama yayımlandı, canlı hesap medyası tekrar okundu. İkinci bulut pilotu başarılı; 8/10 ücretsiz hak kaldı. 23:17 TSİ kurucu kendi mevcut altyapımızı birincil, Upload-Post'u geçici/yedek istedi. Canlı WP 47 yetenek envanterinde Facebook Global Companion yapılandırılmış fakat varsayılan dry-run, Reels Bridge Instagram yayın yeteneği yok (sadece taslak/Edits). Doğrudan yayın henüz kanıtlanmadı; bu iki entegrasyonu koruyarak resmi API izin kapsamlarını tamamla. Hizmet alımı yok.",
       "evidence_urls": [
         "https://www.upload-post.com/pricing/",
         "https://docs.upload-post.com/guides/connecting-accounts/",
         "https://developers.google.com/youtube/data/guides/authentication",
-        "https://www.threads.com/@oldiesradyo/post/DhVhuilDAh2"
+        "https://www.threads.com/@oldiesradyo/post/DhVhuilDAh2",
+        "https://www.instagram.com/p/DhWBwGLDBUZ/",
+        "https://developers.facebook.com/docs/instagram/platform/instagram-api/changelog/",
+        "https://developers.facebook.com/docs/development/release/tech-providers/"
       ],
       "acceptance": [
         "Correct target account verified",
@@ -31,7 +36,7 @@
         "No secrets in registry",
         "Per-platform verified status and quotas"
       ],
-      "next_checkpoint": "İlk gerçek Threads yayını ve ikinci platform bağlantı testi"
+      "next_checkpoint": "Mevcut Oldies Meta uygulamasında Instagram/Threads yayın kapsamları, kimlik ve ücretsiz doğrudan bağlantı doğrulaması. Ardından güvenli pilot."
     },
     {
       "id": "youtube-channel-revival-20261224",
