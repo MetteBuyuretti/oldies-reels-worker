@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-24T22:51:00Z",
+  "updated_at": "2026-12-25T05:10:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -3032,6 +3032,18 @@
         "https://www.linkedin.com/company/oldiesradyo/",
         "https://www.linkedin.com/feed/update/urn:li:activity:7534538472213319680/"
       ]
+    },
+    {
+      "id": "oldies-weekly-flashback-20261225",
+      "title": "Oldies Weekly Flashback — haftalık İngilizce radyo yayını",
+      "owner": "Ringo / Oldies Radyo",
+      "status": "checkpointed",
+      "completed_units": [
+        "weekly_90_120_second_editorial_format_and_friday_preparation_schedule_registered"
+      ],
+      "last_checkpoint": "2026-12-25T05:10:00+03:00",
+      "next_step": "Her cuma kaynaklı 90–120 saniyelik anons metni, yayın başlığı ve açıklaması hazırla; ses kaydı geldiğinde marka şablonuyla kurgu ve telif kontrolü yap.",
+      "note": "1950–1999 tarihsel ABD/UK liste birincileri ile güncel oldies müzik haberleri. Herkesin görebildiği yayından önce kayıt ve müzik kullanım haklarının doğrulanması gerekiyor. Ücretli servis kullanma."
     }
   ],
   "last_status_audit": {
