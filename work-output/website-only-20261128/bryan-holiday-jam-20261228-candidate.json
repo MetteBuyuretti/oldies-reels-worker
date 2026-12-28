@@ -1,0 +1,46 @@
+{
+  "status": "editorial_candidate_not_published",
+  "owner": "WORK MASTER",
+  "prepared_at": "2026-12-28T12:06:14+03:00",
+  "sources": [
+    "https://www.bryanadams.com/news/a-great-big-holiday-jam-26",
+    "https://badrecords.com/releases"
+  ],
+  "source_verified_at": "2026-12-27",
+  "duplicate_check": {
+    "exact_phrase_previous": 0,
+    "name_results": [
+      414,
+      172,
+      77
+    ],
+    "assessment": "414 event report;172 historical anniversary tour;77 legacy video index; no Holiday Jam title match; final prewrite exact check required"
+  },
+  "tr": {
+    "title": "Bryan Adams ve dostlarından A Great Big Holiday Jam ’26",
+    "paragraphs": [
+      "Bryan Adams’ın A Great Big Holiday Jam ’26 albümü, 7 Aralık 2026’da Bad Records etiketiyle yayımlandı. Sanatçının resmî duyurusu, Sarah McLachlan, Blue Rodeo, Lindsay Ell, The Trews ve The East Pointers’ın katılımını doğruluyor.",
+      "On dört parçalık koleksiyon, Noel klasiklerini ve mevsimlik şarkıları bir araya getiriyor. Slade’in Merry Xmas Everybody şarkısının toplu yorumu albümün öne çıkan iş birliklerinden biri. The Christmas Spirit single’ı ise 27 Kasım 2026’da yayımlandı.",
+      "Albümün çıkışı, Kanada’da Citytv üzerinden gösterilen aynı adlı televizyon programıyla birlikte duyuruldu. Bu haber 2026 koleksiyonunu konu alıyor; aynı adlı 2025 albümüyle karıştırılmamalı."
+    ]
+  },
+  "en": {
+    "title": "Bryan Adams and friends release A Great Big Holiday Jam ’26",
+    "paragraphs": [
+      "Bryan Adams released A Great Big Holiday Jam ’26 through Bad Records on 7 December 2026. His official announcement confirms appearances by Sarah McLachlan, Blue Rodeo, Lindsay Ell, The Trews and The East Pointers.",
+      "The 14-track collection brings together Christmas classics and seasonal favourites. An ensemble version of Slade’s Merry Xmas Everybody is among its collaborations. The Christmas Spirit single was released on 27 November 2026.",
+      "The album launch was announced alongside a television special of the same name on Citytv in Canada. This report concerns the 2026 collection, which should be distinguished from the similarly titled 2025 album."
+    ]
+  },
+  "gates_remaining": [
+    "existing licensed solo photo identity/rights/resolution",
+    "WP native TR/EN draft pair and categories",
+    "actual photo frames desktop/mobile",
+    "conditional publication and public acceptance"
+  ],
+  "not_claimed": [
+    "published",
+    "visitor acceptance",
+    "all November coverage complete"
+  ]
+}
