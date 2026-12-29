@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-29T17:05:00+03:00",
+  "updated_at": "2026-12-29T18:49:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -144,6 +144,13 @@
           "conditions": "Verify native interactive method with voter counts/results hidden from followers before posting. If no verified capability, hold and offer private-response alternative for approval.",
           "remaining_six": "Private preview only; requires founder review/approval.",
           "old_proposal": "Two Stories/day and Add Yours not authorized by current scope; sharing idea deferred. Do not schedule or post older proposal."
+        },
+        "last_check": {
+          "checked_at": "2026-12-29T18:49:00+03:00",
+          "facebook": "Existing continuity task 15:15 check completed: no current exact-day reviewed candidate or 3 eligible photo records; actual daily MP4/receipt absent. 52534916927 audit completed, explicitly flagged 52390405324 failure and watchdog_schedule_gap (52451645058). No duplicate producer or retry. Existing preparation task should fill at least the next exact-day candidate+3 visual entries under unchanged source/appearance/hash gates; then verify natural 14:23 run. Seven-day stock remains target, not a prerequisite for reporting a first successful day.",
+          "website": "12:30 check rejected a 320x400 photo with unverified rights; do not revisit/reuse that candidate. 28 Dec bilingual editorial delivery remains separate and independently checked; avoid duplicate publishing.",
+          "etsy": "Current Production Studio Work is held at safe checkpoint pending delivery of concise changed-files/results/repeated-operations/remaining-required-items report and independent existing-evidence-only review. No new development, testing, account switching or production while held; prioritize one-image→complete verified draft acceptance only after owner releases hold. Shared November checkpoints are archival and should not be represented as current final acceptance.",
+          "youtube": "First ABBA daily public Short verified; Ringo owns one per day. New style/audio quality direction to use lively original period/genre instrumental and verify audible levels. Work supports technical QA only and no duplicate daily video."
         }
       }
     },
@@ -952,8 +959,8 @@
         "source-reservation-pace-diagnostics-pr46-merged-57-offline-tests-20261123",
         "fresh-23nov-tdim-three-photo-preflight-zero-provider-calls"
       ],
-      "last_checkpoint": "2026-11-24T12:17:08.961Z",
-      "next_step": "24 Kasım 15:15: Günün Chicago 1976 TDIM event7782 taslağı mevcut, fakat üç ayrı lisans/dönem/hash kanıtlı Chicago fotoğrafı ve reviewed exact-day kayıt yok. İlk adım yalnız bu üç görseli gerçekten inceleyip dosya hashleriyle bankta onaylamak; ardından güncel TDIM kaynak PASS ve ledger/aktif koşu denetimiyle tek kontrollü recovery değerlendir. 24 Kasım 01:44 TSİ gecikmiş schedule run45282475679 no_reviewed_candidate_for_day ile TTS öncesi durdu; Facebook makbuzu yok. Kör retry/ikinci upload yok.",
+      "last_checkpoint": "2026-12-29T18:49:00+03:00",
+      "next_step": "Aktif eski süreklilik görevi: 29 Aralık 15:15 kontrolü 52390405324 hazırlık hatasını doğruladı; güncel reviewed event ve üç dönem fotoğrafı yok. 30 Aralık için ilk dar iş: This Day in Music exact-day kaynak bağlamı ve üç farklı Wikimedia fotoğrafının lisans, yıl, kompozisyon ve gerçek dosya hashlerini tamamlayıp var olan kayıtları güncelle. TTS öncesi kontrolleri gevşetme; 14:23 doğal koşu / 15:15 gerçek MP4 + QA + tek yayın makbuzu. Yedi günlük stok hedefi, aynı gün yeni ikinci üretim yok. Watchdog 52534916927 ayrıca önceki zamanlama boşluğunu gösteriyor.",
       "note": "21 Kasım Elton John olayı görünür TDIM kaynağında eşleşti; üç onaylı 1971 fotoğrafı kayıtlı. Doğrudan kaynak HTTP 403; güncel parser makbuzu yok. 21–23 kayıtlı hazır, 24–27 açık. 21 Kasım kurucu bildirimi: üretim/yayın gerçekleşmediğinde özgün doğrulanmış hata ve ilk düzeltme adımı kullanıcıya kısa uyarı olarak bildirilecek; bilinmeyen neden açıkça belirtilecek.\n21.11.2026 15:15 TSİ: En son gerçek schedule run 44799540563 (20 Kasım 22:09 TSİ) failure. prepare-review adımında RuntimeError: o gün için üç reviewed dönem fotoğraflı reviewed exact-day TDIM haberi yok; render ve Facebook adımları skipped, yayın makbuzu yok. 21 Kasım 15:15 itibarıyla yeni workflow run ve ledger günü yok. 21 Kasım source parser güncel makbuzu yok (doğrudan HTTP403 gözlendi); recovery PASS önkoşulu henüz sağlanmadı. Bugün üretim/yayın başarısı ilan edilmez.\n22.11.2026 15:15 TSİ: Son schedule run44933456158, 21 Kasım 21:04 TSİ, prepare-review step6 failure: facebook_global_audio.py record_part 'Facebook DJ take exceeds the relaxed pace limit'. Event/photo seçimi geçti ve day21 ledger reserved kaldı; MP4 ve facebook-publication makbuzu yok. 22 Kasım 15:15 itibarıyla workflow listesinde day22 koşusu yok, ledger day22 yok. 22 Kasım source-bound Beatles story kayıtlı fakat bu kontrolde güncel TDIM parser PASS makbuzu yok; recovery tetiklenmedi. 21 Kasım üretim/yayın kanıtlanmadı.\n23.11.2026 05:18 TSİ: 23 Kasım Beatles BBC audition event14613, 44 sözcüklü reviewed kaynak bağı mevcut (TDIM 18 Kasım parser fingerprint d55891...). Ledgerda 22/23 Kasım günü henüz yok. Bugünkü gerçek producer ve kaynak makbuzu bekleniyor; eski 21 Kasım reserved kayıt korunuyor. 24–29 yedi takvim günü stoğu tam değil; yeni reviewed/photo onayı verilmedi.\n2026-11-23 07:59 TSİ (UTC+3): MASTER actual audit: Nov22 run45055863329 failed before TTS because reviewed TDIM event5722 text hash changed, not missing photographs. Nov21 reserved record remains incomplete after pace failure. PR46 merged00f8dad93674eeb49e77d77aadd7e2148a0421e7: precise source/reservation/rejected-take diagnostics, stale fixture correction, expanded daily tests;57offlinePASS. Current23Nov live TDIM event14613 fingerprint and3photos preflightPASS, no new provider/publish. Harness new task account quota exhausted, did not start. Actual daily generation/publication/independent acceptance still pending.\n23.11.2026 15:15 TSİ: Workflow list latest run45055863329, 22 Kasım 21:34 TSİ, failure prepare-review step6: no reviewed exact-day TDIM story with three reviewed period photos. Facebook upload step skipped; publication receipt absent. 23 Kasım 15:15 itibarıyla güncel run/ledger day23 yok. 23 Kasım TDIM event14613 kayıtlı, fakat bu kontrolde canlı parser/photo PASS makbuzu yok; manual recovery tetiklenmedi. Yayın başarısı yok.\n24.11.2026 05:15 TSİ: tdim_daily.py canlı 24 Kasım sayfasından event7782/fingerprint e3e92a... aldı. Official Charts chart haftaları 13/20/27 Kasım olarak TDIM '24'te başladı' ifadesiyle çelişiyor; 42-word Chicago taslağı yalnız 24'te No1 olduğu doğrulanan olguyu içeriyor. work-output/facebook-daily-prep-20261124/chicago-draft.json commit1fbcd80; reviewed=false, hazır stok değil. Bankta Chicago fotoğrafı0; üç dönem/lisans/hash incelemesi ilk eksik adım. Bugün producer zamanı henüz gelmedi, üretim/yayın ilanı yok.\n24.11.2026 15:15 TSİ: Son gerçek scheduled run45282475679, 23 Kasım22:44UTC/24 Kasım01:44TSİ, failure prepare-review step6: no_reviewed_candidate_for_day. 57 offline orchestration tests PASS, ama üretim aşamasında exact-day reviewed kayıt olmadığı için provider/TTS/render çağrısı yapılmadı. Artifact14869667053 (4 dosya/4466 byte) var; facebook-publication artifact yok, publish step skipped. Ledger day24 yok. 15:15 itibarıyla yeni 14:23 run görünmüyor. Chicago draft reviewed=false, bankta 0 Chicago fotoğrafı; recovery PASS sağlanmadığı için tetiklenmedi. Bugün Reel/Facebook yayını kanıtlanmadı.",
       "acceptance": {
         "voice_preference": "Owner explicitly accepted news-upbeat-v1; lively medium-upbeat,25-30s,balanced era-matched royalty-free instrumental",
@@ -1034,7 +1041,9 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/harness-etsy-reels-20261123/STATUS.md",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/pull/46",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/45055863329",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/facebook-daily-prep-20261124/chicago-draft.json"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/facebook-daily-prep-20261124/chicago-draft.json",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/52390405324",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/52534916927"
       ],
       "control_time": "18 Kasım 2026 05:15 TSİ hazırlık;14:23 üretim;15:15 yayın kontrolü ve gerekirse tek güvenli kurtarma.",
       "last_status_audit": "2026-10-30T22:01:47.048Z",
@@ -1848,6 +1857,17 @@
         "status": "blocked",
         "next_step": "PrintKK bağlantısı ONAYLI ve canlı3GET+mevcutdesign2GET ile doğrulandı; anahtarı tekrar oluşturma. Yeni kaynak için mevcutnativeyola yerleşim→render→QC→paket üretimini bağla; tek onaylı yeni görselle tamDRAFT ve tekraraynıID pilotunu yap. Mevcut4622145547/adopted_existing veprofilv1hashkilidini koru. API designcode nJpvRViVUZb veOneSize nJpvRViVUZbRG,8/8onaylırenderSHAeşleşmesi mevcut; gerçek siparişkarşılama sınanmadı.",
         "last_checkpoint": "2026-11-23T12:21:39.974Z"
+      },
+      "coordination_hold_20261229": {
+        "status": "Hold current Etsy automation improvements at safe checkpoint; no new coding/test before independent review.",
+        "evidence_to_review": [
+          "Existing changed-file list and concrete results from current Production Studio task; do not redo prior tests",
+          "Existing reported live panel readback: active tee, inactive sweatshirt, supplier access-blocked bag; inspect evidence without writes",
+          "Compare with existing one image → complete draft acceptance and review unresolved media/variants only",
+          "Avoid separate provider experiments or account switching during hold"
+        ],
+        "report_pending": true,
+        "technical_acceptance": "not confirmed by independent Watchdog; no new deployment or listing"
       }
     },
     {
