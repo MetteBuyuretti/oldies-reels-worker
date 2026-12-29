@@ -175,7 +175,23 @@
         "https://youtu.be/uoSduZTKMuo",
         "https://youtu.be/rt2-ngnkcAI"
       ],
-      "next_checkpoint": "Playlist yayında; mevcut TR/EN Shorts akışının kaynak, lisans ve mükerrerlik kontrollü pilotunu doğrula."
+      "next_checkpoint": "Playlist yayında; mevcut TR/EN Shorts akışının kaynak, lisans ve mükerrerlik kontrollü pilotunu doğrula.",
+      "daily_video_20261229": {
+        "status": "daily production scheduled, public delivery not verified",
+        "first_draft": {
+          "date": "2026-12-29",
+          "topic": "ABBA Happy New Year — the abandoned musical",
+          "duration_s": 28,
+          "format": "1080x1920 H.264/AAC",
+          "audio": "original instrumental bed; no ABBA recording",
+          "editorial_source": "https://abbasite.com/articles/in-focus-happy-new-year/",
+          "visuals": "4 genuinely archived licensed photos, 5 scenes; credits with draft",
+          "publication": "not uploaded"
+        },
+        "channel_access": "Studio temporary unusual-traffic block; prior public channel and existing demos/playlist preserved.",
+        "daily_production": "One new original video per day, with weekly Flashback accepted as that day's video when actually rendered. No second producer or paid tools.",
+        "pending": "Restore official Studio access and verify upload/publishing separately; no quota or paid subscription."
+      }
     },
     {
       "id": "radio-archive-loudness-normalization-20261223",
