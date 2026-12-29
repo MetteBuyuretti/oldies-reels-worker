@@ -100,7 +100,7 @@
       },
       "facebook_audit_20261229": {
         "checked_at": "2026-12-29T04:52:00+03:00",
-        "status": "read-only diagnosis; production handoff not yet applied",
+        "status": "Existing standalone continuity schedule reactivated; first natural run and actual publication pending.",
         "workflow": "Oldies daily English Facebook Reel",
         "latest_observed_run": 52390405324,
         "latest_observed_run_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/52390405324",
@@ -988,7 +988,27 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/facebook-daily-prep-20261124/chicago-draft.json"
       ],
       "control_time": "18 Kasım 2026 05:15 TSİ hazırlık;14:23 üretim;15:15 yayın kontrolü ve gerekirse tek güvenli kurtarma.",
-      "last_status_audit": "2026-10-30T22:01:47.048Z"
+      "last_status_audit": "2026-10-30T22:01:47.048Z",
+      "reactivation_20261229": {
+        "checked_at": "2026-12-29T04:55:00+03:00",
+        "scope": "Existing standalone English Facebook Reels pipeline; existing producer and continuity control restored, no new parallel publisher.",
+        "maintenance_task_state": "Active, next 05:15 TRT; daily 05:15 preparation, existing GitHub producer 14:23, 15:15 verification. Publication not yet proven after restoration.",
+        "inventory_readback": {
+          "reviewed_event_records": 14,
+          "exact_day_bound_records": 6,
+          "approved_stock_for_current_7_days": 0,
+          "photo_bank_records": 9
+        },
+        "observed_failure": {
+          "run_id": 52390405324,
+          "stage": "Prepare one licensed English review",
+          "error": "no_reviewed_candidate_for_day",
+          "publication": "skipped"
+        },
+        "next_step": "Prepare today's actual This Day In Music source binding and three eligible period photos, then the next six calendar days; verify the first natural run with no extra upload, no new costs, no weakened gates.",
+        "candidate_source": "https://www.thisdayinmusic.com/on-this-day-in-music-december-29/",
+        "actual_publish_verified": false
+      }
     },
     {
       "id": "local-commander-scoped-acceptance-20261027",
