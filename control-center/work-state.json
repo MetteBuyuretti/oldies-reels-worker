@@ -97,6 +97,25 @@
         ],
         "direct_meta_api_publishing_verified": false,
         "paid_or_new_publication": false
+      },
+      "facebook_audit_20261229": {
+        "checked_at": "2026-12-29T04:52:00+03:00",
+        "status": "read-only diagnosis; production handoff not yet applied",
+        "workflow": "Oldies daily English Facebook Reel",
+        "latest_observed_run": 52390405324,
+        "latest_observed_run_url": "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/52390405324",
+        "failure": "No reviewed exact-day source binding: no_reviewed_candidate_for_day. Preparation failed; publish skipped. No new delivery verified.",
+        "wordpress_companion_health": {
+          "version": "1.0.7-R7",
+          "worker_ready": true,
+          "facebook_page_configured": true,
+          "facebook_token_configured": true,
+          "default_dry_run": true,
+          "github_delivery_ready": true,
+          "live_auth_not_verified": true
+        },
+        "continuity_followup": "Previous continuity task paused; last recorded run 2026-11-25. Keep existing video pipeline and dedupe controls. Candidate: official free photo news posts linking existing English WordPress articles, separate from restoring video preflight. Do not resume duplicate schedules or alter production until ownership/scope agreed.",
+        "changes": "No new post, schedule trigger, credential or production setting change."
       }
     },
     {
