@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-30T15:15:00+03:00",
+  "updated_at": "2026-12-30T18:43:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -172,6 +172,30 @@
           "status": "founder approved first Queen vs ABBA private-response question sticker; no publication",
           "blocker": "Meta Business Suite passkey-only identity check, direct Instagram web lacks verified story question sticker; clean asset delivered. Other six remain private."
         }
+      },
+      "coordination_20261230": {
+        "checked_at": "2026-12-30T18:43:00+03:00",
+        "facebook": {
+          "continuity_checks": "05:15 and 15:15 recorded completed; 15:15 actual report no production/publication. Existing run 52590858853 failed prepare-review step 6: no_reviewed_candidate_for_day; publish skipped; only 4.7 KB blocker artifact, no public receipt. 30 Dec scheduled 14:23 producer not found in Work check. No new ledger day.",
+          "watchdog": "52724097491 audit job completed; logs explicitly flag failed_run 52590858853 and watchdog_schedule_gap 52660008798. Audit green is not healthy production.",
+          "stock": "14 events, no December or January event; 9 bank photos (3 each Beatles 1963, Supremes 1965, Elton John 1971). Prior approvals alone do not establish global rights.",
+          "next": "Existing 05:15 Work preparation should first solve one eligible exact-day event and 3 verified period assets, using existing assets only if license/date/source match. Confirm natural producer schedule separately; do not trigger recovery until source/photo gates PASS."
+        },
+        "website": {
+          "work_run": "30 Dec 12:30 Work rejected a licensed high-resolution Bryan Adams group composition; solo quality gate respected; bilingual candidate retained. No publish. Next: different solo prime-era image; existing 14 editorial pages not to be reproduced.",
+          "watchdog": "Separate actual mobile/index acceptance remains open."
+        },
+        "etsy": {
+          "status": "Safe hold unchanged. 29 Dec report request still has no visible response or new matching report in Library; direct saved Work conversation cannot receive Dot message. No new code, provider test, or listing action; independent review of existing evidence pending.",
+          "next": "Request only concise report on existing evidence; do not restart task or spend quota. Existing panel stage data is reported, not final draft acceptance."
+        },
+        "ringo_implementation": {
+          "youtube": "30 Dec public Beatles short https://youtube.com/shorts/1qmM3KbnL4A",
+          "threads": "Daily Phil Collins https://www.threads.com/@oldiesradyo/post/DhkU1Kdj5FL; additional owner-requested Eastwood corrected one-post/four information cards https://www.threads.com/@oldiesradyo/post/DhkpLxzliop (previous two-part version archived).",
+          "facebook_manual": "Manual Queen–ABBA English post, not legacy automation receipt.",
+          "global_ig": "Daily evening first publication pending. @oldiesradio.global direct access verified separately."
+        },
+        "handoff": "Shared coordination register updated; Work receipt not independently verified. No change to Work code, workflows, schedule, billing or listings."
       }
     },
     {
@@ -1900,7 +1924,9 @@
           "Avoid separate provider experiments or account switching during hold"
         ],
         "report_pending": true,
-        "technical_acceptance": "not confirmed by independent Watchdog; no new deployment or listing"
+        "technical_acceptance": "not confirmed by independent Watchdog; no new deployment or listing",
+        "last_checked_at": "2026-12-30T18:43:00+03:00",
+        "report_visibility": "No visible response in current Work chat; no new Library report matched. Hold remains."
       }
     },
     {
