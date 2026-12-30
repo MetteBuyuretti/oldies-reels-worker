@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-30T12:06:22+03:00",
+  "updated_at": "2026-12-30T13:14:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -151,6 +151,26 @@
           "website": "12:30 check rejected a 320x400 photo with unverified rights; do not revisit/reuse that candidate. 28 Dec bilingual editorial delivery remains separate and independently checked; avoid duplicate publishing.",
           "etsy": "Current Production Studio Work is held at safe checkpoint pending delivery of concise changed-files/results/repeated-operations/remaining-required-items report and independent existing-evidence-only review. No new development, testing, account switching or production while held; prioritize one-image→complete verified draft acceptance only after owner releases hold. Shared November checkpoints are archival and should not be represented as current final acceptance.",
           "youtube": "First ABBA daily public Short verified; Ringo owns one per day. New style/audio quality direction to use lively original period/genre instrumental and verify audible levels. Work supports technical QA only and no duplicate daily video."
+        }
+      },
+      "social_implementation_20261230": {
+        "instagram_global": {
+          "handle": "@oldiesradio.global",
+          "profile_url": "https://www.instagram.com/oldiesradio.global/",
+          "status": "direct official web session confirmed 04:13 TSİ, profile baseline 3 posts, 1 follower",
+          "owner": "Ringo",
+          "next": "Daily English original post/Reels and organic Etsy creative content scheduled; no duplicate or paid tools. First public post pending."
+        },
+        "facebook_creative": {
+          "owner": "Ringo",
+          "status": "direct official Facebook Page publication verified 30 Dec, not legacy automated production",
+          "topic": "Queen vs ABBA — private Messenger answer",
+          "public_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0LniG7redX9TufnTX4rPDAJ77SY44pxdwo9SCSPMWzLTeaT1mUYDPjjV2gmLuB4FGl&id=61593872947070",
+          "paid_boost": false
+        },
+        "instagram_story": {
+          "status": "founder approved first Queen vs ABBA private-response question sticker; no publication",
+          "blocker": "Meta Business Suite passkey-only identity check, direct Instagram web lacks verified story question sticker; clean asset delivered. Other six remain private."
         }
       }
     },
