@@ -1,0 +1,228 @@
+<!-- wp:html -->
+<style>
+body.single-post .page-hero.compact-hero{display:none!important;}
+body.single-post main h1:not(.oldies-hero-title),
+body.single-post .site-main h1:not(.oldies-hero-title),
+body.single-post .content-area h1:not(.oldies-hero-title),
+body.single-post .single-post-header,
+body.single-post .post-header,
+body.single-post .post-heading,
+body.single-post .single-header,
+body.single-post .entry-header{
+ display:none!important;
+}
+
+body.single-post .entry-header,
+body.single-post .entry-title,
+body.single-post h1.entry-title,
+body.single-post h1.wp-block-post-title,
+body.single-post .wp-block-post-title,
+body.single-post .post-title,
+body.single-post .single-post-title,
+body.single-post header.entry-header,
+body.single-post article header h1{
+ display:none!important;
+ height:0!important;
+ margin:0!important;
+ padding:0!important;
+ overflow:hidden!important;
+}
+
+
+.oldies-hero-merged{
+ position:relative;left:50%;transform:translateX(-50%);
+ width:min(1120px,calc(100vw - 36px));margin:14px 0 30px!important;
+ border-radius:14px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);
+ background:#071826;border:1px solid rgba(214,174,88,.24);
+}
+.oldies-hero-merged img{
+ display:block;width:100%;height:auto!important;min-height:0!important;
+ object-fit:contain!important;object-position:center!important;
+}
+.oldies-hero-merged:after{display:none!important;content:none!important;}
+.oldies-hero-copy{
+ position:relative!important;z-index:2;left:auto!important;right:auto!important;bottom:auto!important;
+ padding:22px 28px 24px!important;text-align:center!important;
+ background:linear-gradient(135deg,#0b2234,#123a56)!important;
+ border-top:1px solid rgba(214,174,88,.22);
+}
+.oldies-hero-kicker{
+ display:inline-block;margin:0 0 9px!important;padding:5px 9px!important;
+ border:1px solid rgba(143,194,224,.26);border-radius:999px;
+ background:rgba(7,24,38,.42);
+ color:#9fd0ea!important;font:800 10px/1.2 Arial,Helvetica,sans-serif!important;
+ letter-spacing:.15em!important;text-transform:uppercase!important;
+}
+.oldies-hero-title{
+ margin:0 auto!important;padding:0!important;max-width:900px!important;
+ color:#f0d78d!important;-webkit-text-fill-color:#f0d78d!important;
+ font-family:Georgia,"Times New Roman",serif!important;font-size:clamp(30px,3.2vw,40px)!important;
+ font-weight:700!important;line-height:1.12!important;letter-spacing:-.012em!important;
+ text-shadow:none!important;
+}
+.oldies-hero-sub{
+ margin:9px auto 0!important;max-width:820px!important;
+ color:#d9cdb8!important;font-family:Georgia,"Times New Roman",serif!important;
+ font-size:17px!important;line-height:1.4!important;font-style:italic!important;
+ text-shadow:none!important;
+}
+@media(max-width:760px){
+ .oldies-hero-merged{width:calc(100vw - 24px);margin-top:10px!important;}
+ .oldies-hero-copy{padding:17px 15px 19px!important;}
+ .oldies-hero-title{font-size:26px!important;line-height:1.16!important;}
+ .oldies-hero-sub{font-size:15px!important;}
+}
+.oldies-custom-title{max-width:1020px;margin:14px auto 24px!important;padding:26px 34px 28px!important;text-align:center!important;background:linear-gradient(135deg,#0b2234,#123a56)!important;border:1px solid rgba(214,174,88,.36)!important;border-radius:12px!important;box-shadow:0 10px 28px rgba(0,0,0,.18)!important;}
+.oldies-custom-title .kicker{display:block;margin:0 0 7px!important;color:#8fc2e0!important;font:800 10px/1.2 Arial,Helvetica,sans-serif!important;letter-spacing:.17em!important;text-transform:uppercase!important;}
+.oldies-custom-title h1{margin:0!important;padding:0!important;color:#f0d78d!important;-webkit-text-fill-color:#f0d78d!important;font-family:Georgia,"Times New Roman",serif!important;font-size:40px!important;font-weight:700!important;line-height:1.14!important;letter-spacing:-.012em!important;}
+.oldies-custom-title .sub{margin:10px 0 0!important;color:#d6cbb9!important;font-family:Georgia,"Times New Roman",serif!important;font-size:19px!important;line-height:1.38!important;font-style:italic!important;}
+.oldies-country-hero{max-width:1120px;margin:1em auto 0!important;border-radius:12px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.3);}
+.oldies-country-hero img{display:block;width:100%;height:auto;}
+.oldies-series-strip{max-width:1120px;margin:0 auto 2em!important;padding:16px 20px!important;background:linear-gradient(90deg,#0b2437,#153d5b);border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.08);}
+.oldies-series-strip p{margin:0!important;text-align:center!important;color:#f4ead5!important;font-size:12px!important;letter-spacing:.19em!important;font-weight:800!important;text-transform:uppercase!important;}
+.oldies-lead{max-width:820px!important;font-family:Georgia,"Times New Roman",serif!important;font-size:22px!important;line-height:1.62!important;color:#e9dfcb!important;}
+.oldies-lead strong{color:#f0d78d!important;}
+.oldies-opening-quote{max-width:780px!important;margin:1.7em auto 2.4em!important;padding:1.15em 1.3em!important;border-left:4px solid var(--or-blue2)!important;background:linear-gradient(90deg,rgba(47,111,165,.16),rgba(214,174,88,.06))!important;border-radius:8px!important;}
+.oldies-opening-quote p{font-family:Georgia,"Times New Roman",serif!important;font-size:19px!important;color:#ded6c8!important;margin:0!important;}
+.oldies-toc{max-width:820px;margin:1.6em auto 2.8em!important;padding:1.1em 1.25em!important;border:1px solid var(--or-line);border-radius:10px;background:rgba(13,37,56,.45);}
+.oldies-toc h2{margin:0 0 .7em!important;padding:0!important;border:0!important;color:#f0d78d!important;font-size:24px!important;font-family:Georgia,"Times New Roman",serif!important;}
+.oldies-toc ul{margin:0!important;padding-left:1.2em!important;columns:2;column-gap:30px;}
+.oldies-toc li{margin:.35em 0!important;font-size:15px!important;break-inside:avoid;}
+.oldies-toc a{color:#9ec7df!important;text-decoration:none!important;}
+.oldies-era{max-width:1120px;margin:3.5em auto 2em!important;}
+.oldies-era img{display:block;width:100%;height:auto;border-radius:10px 10px 0 0;box-shadow:0 12px 30px rgba(0,0,0,.25);}
+.oldies-era-caption{padding:18px 22px 20px!important;background:linear-gradient(180deg,#122d43,#0b2031);border-radius:0 0 10px 10px;border-top:1px solid rgba(255,255,255,.08);}
+.oldies-era-caption .eyebrow{display:block;color:#d6ae58!important;font-size:11px!important;font-weight:800!important;letter-spacing:.18em!important;text-transform:uppercase!important;margin-bottom:5px!important;}
+.oldies-era-caption h2{margin:0!important;padding:0!important;border:0!important;color:#f4ead5!important;font-family:Georgia,"Times New Roman",serif!important;font-size:clamp(34px,4.8vw,52px)!important;line-height:1.06!important;}
+.oldies-era-caption p{margin:.35em 0 0!important;color:#b9c8d3!important;font-family:Georgia,"Times New Roman",serif!important;font-style:italic!important;font-size:17px!important;}
+.oldies-feature-grid{max-width:920px;margin:1.4em auto 2.5em!important;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.oldies-feature-card{padding:18px!important;border:1px solid rgba(127,179,213,.2);border-top:3px solid var(--or-blue2);border-radius:9px;background:rgba(13,37,56,.4);}
+.oldies-feature-card b{display:block;color:#f0d78d!important;font-family:Georgia,"Times New Roman",serif!important;font-size:18px!important;margin-bottom:5px;}
+.oldies-feature-card span{color:#c4c0b8!important;font-size:14px!important;line-height:1.5!important;}
+.oldies-section-title{max-width:900px!important;margin:3.4em auto 1.2em!important;text-align:center!important;}
+.oldies-section-title .tag{display:inline-block;margin-bottom:8px;color:#8fc2e0!important;font-size:11px!important;font-weight:800!important;letter-spacing:.18em!important;text-transform:uppercase!important;}
+.oldies-section-title h2{margin:0!important;padding:0!important;border:0!important;background:none!important;color:#f0d78d!important;font-family:Georgia,"Times New Roman",serif!important;font-size:clamp(32px,4.5vw,48px)!important;line-height:1.1!important;}
+.oldies-section-title p{max-width:680px;margin:.55em auto 0!important;color:#aca79f!important;font-family:Georgia,"Times New Roman",serif!important;font-size:17px!important;font-style:italic!important;}
+.oldies-artist-card{max-width:860px;margin:1.35em auto!important;padding:22px 24px 20px!important;border:1px solid rgba(214,174,88,.22);border-left:4px solid var(--or-blue2);border-radius:10px;background:linear-gradient(135deg,rgba(255,255,255,.05),rgba(13,37,56,.2));box-shadow:0 8px 22px rgba(0,0,0,.10);}
+.oldies-artist-card:nth-of-type(even){border-left-color:var(--or-gold);}
+.oldies-artist-layout{display:grid;grid-template-columns:124px minmax(0,1fr);gap:20px;align-items:start;}
+.oldies-artist-card.is-right .oldies-artist-layout{grid-template-columns:minmax(0,1fr) 124px;}
+.oldies-artist-card.is-right .oldies-artist-photo{order:2;}
+.oldies-artist-card.is-right .oldies-artist-copy{order:1;}
+.oldies-artist-photo{width:118px;height:118px;border-radius:11px;overflow:hidden;border:1px solid rgba(214,174,88,.35);box-shadow:0 6px 16px rgba(0,0,0,.24);background:#0d2538;}
+.oldies-artist-photo img{display:block;width:118px;height:118px;object-fit:cover;object-position:center top;filter:grayscale(100%);background:#0d2538;}
+.oldies-artist-copy{min-width:0;}
+.oldies-artist-head{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:center;margin-bottom:10px;}
+.oldies-artist-no{width:58px;height:58px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:linear-gradient(145deg,#1d5378,#0d2d45);border:1px solid rgba(255,255,255,.12);color:#f7e8c8!important;font-family:Georgia,"Times New Roman",serif!important;font-size:26px!important;font-weight:700!important;}
+.oldies-artist-name{margin:0!important;color:#f0d78d!important;font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif!important;font-size:31px!important;line-height:1.12!important;}
+.oldies-artist-sub{margin:.15em 0 0!important;color:#9ec7df!important;font-size:12px!important;font-weight:800!important;letter-spacing:.11em!important;text-transform:uppercase!important;}
+.oldies-artist-card p{margin:.72em 0!important;color:#d8d2c8!important;}
+.oldies-listen{margin-top:13px!important;padding:10px 12px!important;border-radius:7px;background:rgba(214,174,88,.085)!important;border:1px solid rgba(214,174,88,.18)!important;color:#d7ccb4!important;font-size:14px!important;}
+.oldies-listen strong{color:#e7bd66!important;}
+.oldies-rock-box{max-width:960px;margin:3em auto!important;padding:24px 26px!important;border-radius:12px;background:linear-gradient(135deg,rgba(30,78,112,.42),rgba(93,57,25,.22));border:1px solid rgba(214,174,88,.24);}
+.oldies-rock-box .kicker{color:#8fc2e0!important;font-size:11px!important;letter-spacing:.18em!important;font-weight:800!important;text-transform:uppercase!important;}
+.oldies-rock-box h2{margin:.3em 0 .55em!important;padding:0!important;border:0!important;color:#f0d78d!important;font-family:Georgia,"Times New Roman",serif!important;font-size:36px!important;}
+.oldies-rock-box p{margin:.7em 0!important;}
+.oldies-timeline{max-width:980px;margin:1.5em auto 2.8em!important;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.oldies-year{position:relative;padding:16px 16px 16px 72px!important;border:1px solid rgba(127,179,213,.18);border-radius:9px;background:rgba(13,37,56,.36);}
+.oldies-year b{position:absolute;left:14px;top:14px;color:#f0d78d!important;font-family:Georgia,"Times New Roman",serif!important;font-size:20px!important;}
+.oldies-year span{color:#d1cbc1!important;font-size:14px!important;line-height:1.5!important;}
+.oldies-listening-box{max-width:860px;margin:2.3em auto!important;padding:22px 24px!important;border-radius:12px;background:linear-gradient(135deg,rgba(214,174,88,.11),rgba(47,111,165,.13));border:1px solid rgba(214,174,88,.2);}
+.oldies-listening-box h2{margin:0 0 .55em!important;padding:0!important;border:0!important;color:#f0d78d!important;font-family:Georgia,"Times New Roman",serif!important;font-size:30px!important;}
+.oldies-listening-box p{margin:.4em 0!important;}
+.oldies-sources{max-width:820px;margin:3.2em auto 0!important;padding-top:1.2em!important;border-top:1px solid rgba(214,174,88,.2);}
+.oldies-sources h2{margin:0 0 .5em!important;padding:0!important;border:0!important;color:#b69d68!important;font-family:Georgia,"Times New Roman",serif!important;font-size:21px!important;}
+.oldies-sources ul{columns:2;column-gap:28px;padding-left:1.2em!important;}
+.oldies-sources li{break-inside:avoid;font-size:12px!important;line-height:1.4!important;color:#8f8a82!important;margin:.2em 0!important;}
+.oldies-sources a{color:#9faeae!important;text-decoration:none!important;}
+.oldies-signoff{text-align:center!important;margin:2.2em auto 0!important;color:#8f8a82!important;font-size:12px!important;letter-spacing:.08em!important;text-transform:uppercase!important;}
+@media(max-width:760px){
+ .oldies-custom-title{margin:12px 12px 16px!important;padding:18px 16px 20px!important;}
+ .oldies-custom-title h1{font-size:28px!important;line-height:1.18!important;}
+ .oldies-custom-title .sub{font-size:16px!important;}
+ body.single-post .entry-content{font-size:17px!important;line-height:1.72!important;}
+ .oldies-toc ul,.oldies-sources ul{columns:1;}
+ .oldies-feature-grid,.oldies-timeline{grid-template-columns:1fr;}
+ .oldies-artist-head{grid-template-columns:52px 1fr;gap:12px;}
+ .oldies-artist-no{width:48px;height:48px;font-size:22px!important;}
+ .oldies-artist-name{font-size:27px!important;}
+ .oldies-artist-layout,.oldies-artist-card.is-right .oldies-artist-layout{grid-template-columns:82px minmax(0,1fr);gap:13px;}
+ .oldies-artist-card.is-right .oldies-artist-photo{order:0;}
+ .oldies-artist-card.is-right .oldies-artist-copy{order:1;}
+ .oldies-artist-photo,.oldies-artist-photo img{width:78px;height:78px;border-radius:9px;}
+ .oldies-era-caption h2{font-size:36px!important;}
+  body.single-post .entry-header:after{font-size:17px!important;}
+}
+.oldies-late-image{max-width:920px;margin:3em auto 2em!important;border-radius:10px;overflow:hidden;box-shadow:0 12px 28px rgba(0,0,0,.22);}
+.oldies-late-image img{display:block;width:100%;height:auto;}
+
+/* FINAL HERO OVERRIDE */
+.oldies-hero-merged{
+ position:relative!important;
+ left:50%!important;
+ transform:translateX(-50%)!important;
+ width:min(1120px,calc(100vw - 36px))!important;
+ max-width:none!important;
+ margin:14px 0 30px!important;
+ border-radius:14px!important;
+ overflow:hidden!important;
+ background:#071826!important;
+ border:1px solid rgba(214,174,88,.24)!important;
+ box-shadow:0 18px 40px rgba(0,0,0,.28)!important;
+}
+.oldies-hero-merged::after{display:none!important;content:none!important;}
+.oldies-hero-merged>img{
+ display:block!important;
+ width:100%!important;
+ max-width:100%!important;
+ height:auto!important;
+ min-height:0!important;
+ object-fit:contain!important;
+ object-position:center!important;
+ position:relative!important;
+}
+.oldies-hero-merged .oldies-hero-copy{
+ position:static!important;
+ inset:auto!important;
+ padding:22px 28px 24px!important;
+ text-align:center!important;
+ background:linear-gradient(135deg,#0b2234,#123a56)!important;
+ border-top:1px solid rgba(214,174,88,.22)!important;
+}
+.oldies-hero-merged .oldies-hero-title{
+ margin:0 auto!important;
+ max-width:900px!important;
+ font-size:clamp(30px,3.2vw,40px)!important;
+ line-height:1.12!important;
+ color:#f0d78d!important;
+ -webkit-text-fill-color:#f0d78d!important;
+ text-shadow:none!important;
+}
+.oldies-hero-merged .oldies-hero-sub{
+ margin:9px auto 0!important;
+ max-width:820px!important;
+ font-size:17px!important;
+ color:#d9cdb8!important;
+ text-shadow:none!important;
+}
+@media(max-width:760px){
+ .oldies-hero-merged{width:calc(100vw - 24px)!important;margin-top:10px!important;}
+ .oldies-hero-merged .oldies-hero-copy{padding:17px 15px 19px!important;}
+ .oldies-hero-merged .oldies-hero-title{font-size:26px!important;line-height:1.16!important;}
+ .oldies-hero-merged .oldies-hero-sub{font-size:15px!important;}
+}
+
+
+@media(max-width:600px){
+body:is(.postid-4473,.postid-4474) .oldies-artist-card .oldies-artist-layout{grid-template-columns:minmax(0,1fr)!important;gap:18px!important}
+body:is(.postid-4473,.postid-4474) .oldies-artist-card .oldies-artist-photo{order:0!important;box-sizing:border-box;width:118px!important;height:118px!important;max-width:100%;justify-self:start}
+body:is(.postid-4473,.postid-4474) .oldies-artist-card .oldies-artist-photo img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important}
+body:is(.postid-4473,.postid-4474) .oldies-artist-card .oldies-artist-copy{order:1!important;min-width:0!important;width:100%;overflow-wrap:anywhere}
+body:is(.postid-4473,.postid-4474) .oldies-artist-card .oldies-artist-head{grid-template-columns:52px minmax(0,1fr)!important}
+body:is(.postid-4473,.postid-4474) .oldies-artist-head>div{min-width:0}
+}
+</style>
+<!-- /wp:html -->
+<!-- wp:html -->
+<div class="oldies-hero-merged"><img src="https://oldiesradyo.com/wp-content/uploads/2026/10/hero-united-kingdom.png" alt="Vintage cover illustration for British music in the 1960s"><div class="oldies-hero-copy"><span class="oldies-hero-kicker">OLDIES RADYO • VOICES OF THE SIXTIES • UNITED KINGDOM</span><h1 class="oldies-hero-title">10 Famous British Singers and Bands of the 1960s</h1><p class="oldies-hero-sub">Merseybeat • Rhythm &amp; blues • Soul • Folk-pop</p></div></div><p class="oldies-lead">The United Kingdom entered the sixties with skiffle, rock and roll, jazz and entertainment song. Young musicians learned in clubs while established solo recording stars retained substantial audiences.</p><div class="oldies-section-title" id="1950-miras"><span class="tag">PART 1 • ROOTS</span><h2>The legacy of the 1950s</h2></div><p>Seven-inch records, television and radio brought new hits into daily life. BBC Radio 1’s launch in 1967 marked an important turning point in the changing relationship with younger listeners.</p><div class="oldies-section-title" id="1960-donusum"><span class="tag">PART 2 • CHANGE</span><h2>The sixties begin</h2></div><p>American blues, rhythm and blues, soul and folk were major resources for British musicians. Merseybeat and tougher London groups carried those influences back into the world through increasingly distinctive original songs.</p><p>This selection includes Welsh and Scottish performers as well as English acts. It is an introduction through bands, solo voices and songwriting, not a claim that ten names exhaust the extraordinary variety of the decade.</p><div class="oldies-section-title" id="10-ses"><span class="tag">PART 3 • PORTRAITS</span><h2>Ten essential voices of the sixties</h2></div><div class="oldies-artist-card" id="sanatci-1"><div class="oldies-artist-layout"><div class="oldies-artist-photo"><img loading="lazy" src="https://oldiesradyo.com/wp-content/uploads/2026/10/The_Beatles_at_Wellington_Airport_21_June_1964-300x186.jpg" alt="The Beatles, 21 June 1964 — authentic period archive photograph" style="object-fit:contain!important"></div><div class="oldies-artist-copy"><div class="oldies-artist-head"><div class="oldies-artist-no">01</div><div><h3 class="oldies-artist-name">The Beatles</h3><p class="oldies-artist-sub">Merseybeat / adventurous studio pop</p></div></div><p>The Beatles turned Liverpool club experience into a new scale of pop success. She Loves You reached number one in Britain in 1963, while later records expanded their musical language far beyond early beat. Hey Jude, released in 1968, demonstrates how a long, gradually building single could still command a mass audience. Their sixties story includes both the immediacy of teenage group pop and the ambition of studio albums such as Revolver and Sgt. Pepper’s Lonely Hearts Club Band.</p><div class="oldies-listen"><strong>Sixties listening notes:</strong> She Loves You — 1963 • Hey Jude — 1968</div></div></div></div><div class="oldies-artist-card is-right" id="sanatci-2"><div class="oldies-artist-layout"><div class="oldies-artist-photo"><img loading="lazy" src="https://oldiesradyo.com/wp-content/uploads/2026/10/Rolling_Stones_in_Beverly_Hills_1965-300x228.jpg" alt="The Rolling Stones, 10 December 1965 — authentic period archive photograph" style="object-fit:contain!important"></div><div class="oldies-artist-copy"><div class="oldies-artist-head"><div class="oldies-artist-no">02</div><div><h3 class="oldies-artist-name">The Rolling Stones</h3><p class="oldies-artist-sub">Rhythm &amp; blues / rock</p></div></div><p>The Stones built their identity around rhythm and blues before Jagger and Richards’s songwriting made them a defining pop force. Satisfaction reached the British number-one position in 1965, turning a guitar riff and a restless vocal into a widely recognisable statement. Their later-sixties records developed darker and more varied textures. The key here is the group’s original decade: a club-derived musical language becoming commercially powerful without losing its abrasive character.</p><div class="oldies-listen"><strong>Sixties listening notes:</strong> (I Can’t Get No) Satisfaction — 1965</div></div></div></div><div class="oldies-artist-card" id="sanatci-3"><div class="oldies-artist-layout"><div class="oldies-artist-photo"><img loading="lazy" src="https://oldiesradyo.com/wp-content/uploads/2026/12/the-kinks-1965-krla-beat.jpg" alt="The Kinks in June 1965." class="wp-image-5407" style="object-fit:contain!important;object-position:center!important"></div><div class="oldies-artist-copy"><div class="oldies-artist-head"><div class="oldies-artist-no">03</div><div><h3 class="oldies-artist-name">The Kinks</h3><p class="oldies-artist-sub">Guitar rock / British songwriting</p></div></div><p>You Really Got Me gave the Kinks a British number one in 1964, with a forceful guitar sound that became a durable rock reference. Ray Davies’s writing then developed a sharply observed sense of place and character. Waterloo Sunset in 1967 offers a gentler but equally distinctive example. Together the records reveal why the band matters beyond one famous riff: their sixties catalogue joins physical immediacy to unusually specific, often intimate storytelling.</p><div class="oldies-listen"><strong>Sixties listening notes:</strong> You Really Got Me — 1964 • Waterloo Sunset — 1967</div></div></div></div><div class="oldies-artist-card is-right" id="sanatci-4"><div class="oldies-artist-layout"><div class="oldies-artist-photo"><img loading="lazy" src="https://oldiesradyo.com/wp-content/uploads/2026/12/the-who-1965-archive.png" alt="The Who in 1965: John Entwistle, Roger Daltrey, Pete Townshend and Keith Moon." class="wp-image-5408" style="object-fit:contain!important;object-position:center!important"></div><div class="oldies-artist-copy"><div class="oldies-artist-head"><div class="oldies-artist-no">04</div><div><h3 class="oldies-artist-name">The Who</h3><p class="oldies-artist-sub">Mod pop / rock opera</p></div></div><p>The Who gave mod-era youth a forceful musical voice. My Generation reached number two in Britain in 1965, with Roger Daltrey’s delivery and Pete Townshend’s writing making it a defining record of generational tension. The 1969 album Tommy expanded the group’s ambitions into a sustained narrative. Hearing the early single alongside that album catches an unusually rapid journey from compressed teenage statement to large-scale rock storytelling within one decade.</p><p>My Generation: UK Brunswick debut LP, December 1965, produced by Shel Talmy. Tommy followed in 1969.</p><div class="oldies-listen"><strong>Sixties listening notes:</strong> My Generation — 1965</div></div></div></div><div class="oldies-artist-card" id="sanatci-5"><div class="oldies-artist-layout"><div class="oldies-artist-photo"><img loading="lazy" src="https://oldiesradyo.com/wp-content/uploads/2026/12/dusty-springfield-sanremo-1965.jpg" alt="Dusty Springfield performing at the Sanremo Music Festival, 30 January 1965." class="wp-image-5409" style="object-fit:contain!important;object-position:center!important"></div><div class="oldies-artist-copy"><div class="oldies-artist-head"><div class="oldies-artist-no">05</div><div><h3 class="oldies-artist-name">Dusty Springfield</h3><p class="oldies-artist-sub">Soul-pop / expressive solo vocal</p></div></div><p>Springfield began her solo recording career with I Only Want to Be with You in 1963. You Don’t Have to Say You Love Me became a British number one in 1966, combining orchestral drama with a voice capable of remarkable emotional detail. Dusty in Memphis followed in 1969, placing her close to American soul musicians and repertoire. She is essential to the decade’s story because interpretive intelligence could be as transformative as writing an original song.</p><div class="oldies-listen"><strong>Sixties listening notes:</strong> I Only Want to Be with You — 1963 • You Don’t Have to Say You Love Me — 1966</div></div></div></div><div class="oldies-artist-card is-right" id="sanatci-6"><div class="oldies-artist-layout"><div class="oldies-artist-photo"><img loading="lazy" src="https://oldiesradyo.com/wp-content/uploads/2026/10/Aankomst_Petula_Clark_op_Schiphol_Bestanddeelnr_911-1039-300x300.jpg" alt="Petula Clark, 18 March 1960 — authentic period archive photograph" style="object-fit:contain!important"></div><div class="oldies-artist-copy"><div class="oldies-artist-head"><div class="oldies-artist-no">06</div><div><h3 class="oldies-artist-name">Petula Clark</h3><p class="oldies-artist-sub">International pop / multilingual career</p></div></div><p>Clark had an established entertainment career before Downtown gave her a new international pop identity in 1964. Tony Hatch’s song joined an urban lyric to a confident, memorable performance. Her work across English and French-language markets makes her particularly relevant to a European country-by-country series. This is an artist whose sixties importance lies in renewal: an experienced performer could become central to the new pop era rather than simply survive it.</p><div class="oldies-listen"><strong>Sixties listening notes:</strong> Downtown — 1964</div></div></div></div><div class="oldies-artist-card" id="sanatci-7"><div class="oldies-artist-layout"><div class="oldies-artist-photo"><img loading="lazy" src="https://oldiesradyo.com/wp-content/uploads/2026/10/Cliff_Richard__aankomst_op_Schiphol_met_Willeke_Alberti_tijdens_persconferentie_Bestanddeelnr_916-3949-300x300.jpg" alt="Cliff Richard, 5 May 1964 — authentic period archive photograph" style="object-fit:contain!important"></div><div class="oldies-artist-copy"><div class="oldies-artist-head"><div class="oldies-artist-no">07</div><div><h3 class="oldies-artist-name">Cliff Richard</h3><p class="oldies-artist-sub">Solo pop / film / Eurovision</p></div></div><p>Richard carried his late-fifties rock-and-roll fame into a varied sixties career. Summer Holiday reached number one in Britain in 1963 and linked hit records to the popular musical-film world. Congratulations represented the United Kingdom at Eurovision in 1968 and also topped the British singles chart. These two records show why his relevance cannot be reduced to the pre-Beatles era: film, television and melodic pop kept him conspicuous throughout the decade.</p><div class="oldies-listen"><strong>Sixties listening notes:</strong> Summer Holiday — 1963 • Congratulations — 1968</div></div></div></div><div class="oldies-artist-card is-right" id="sanatci-8"><div class="oldies-artist-layout"><div class="oldies-artist-photo"><img loading="lazy" src="https://oldiesradyo.com/wp-content/uploads/2026/12/tom-jones-1967-ron-kroon.jpg" alt="Tom Jones in the Netherlands, 5 December 1967." class="wp-image-5410" style="object-fit:contain!important;object-position:center!important"></div><div class="oldies-artist-copy"><div class="oldies-artist-head"><div class="oldies-artist-no">08</div><div><h3 class="oldies-artist-name">Tom Jones</h3><p class="oldies-artist-sub">Welsh pop / powerful vocal</p></div></div><p>The Welsh singer’s breakthrough came with It’s Not Unusual, a British number one in 1965. His muscular voice could carry rhythm-driven pop as convincingly as dramatic narrative song. Delilah in 1968 placed that theatrical strength inside a darker story, becoming another signature record. Jones brings a contrasting solo-star personality to the band-heavy British picture: stage projection and recognisable vocal character could command the same radio audience as a guitar group.</p><div class="oldies-listen"><strong>Sixties listening notes:</strong> It’s Not Unusual — 1965 • Delilah — 1968</div></div></div></div><div class="oldies-artist-card" id="sanatci-9"><div class="oldies-artist-layout"><div class="oldies-artist-photo"><img loading="lazy" src="https://oldiesradyo.com/wp-content/uploads/2026/10/Fanclub1965Lulu_cropped-256x300.jpg" alt="Lulu, 11 December 1965 — authentic period archive photograph" style="object-fit:contain!important"></div><div class="oldies-artist-copy"><div class="oldies-artist-head"><div class="oldies-artist-no">09</div><div><h3 class="oldies-artist-name">Lulu</h3><p class="oldies-artist-sub">Scottish pop / soul-inflected vocals</p></div></div><p>Lulu’s Shout made the Scottish teenager a conspicuous recording voice in 1964. The gritty energy of that performance contrasts with Boom Bang-a-Bang, the United Kingdom’s entry in the four-way Eurovision tie of 1969. Both belong to her sixties identity. She illustrates how a recognisable singer could move between soul-influenced pop, film-associated fame and the festival stage without having just one musical category explain her appeal.</p><div class="oldies-listen"><strong>Sixties listening notes:</strong> Shout — 1964 • Boom Bang-a-Bang — 1969</div></div></div></div><div class="oldies-artist-card is-right" id="sanatci-10"><div class="oldies-artist-layout"><div class="oldies-artist-photo"><img loading="lazy" src="https://oldiesradyo.com/wp-content/uploads/2026/10/Donovan_1965-300x300.jpg" alt="Donovan, 12 July 1965 — authentic period archive photograph" style="object-fit:contain!important"></div><div class="oldies-artist-copy"><div class="oldies-artist-head"><div class="oldies-artist-no">10</div><div><h3 class="oldies-artist-name">Donovan</h3><p class="oldies-artist-sub">Scottish folk-pop / psychedelic song</p></div></div><p>Donovan emerged with Catch the Wind in 1965, bringing a Scottish folk-informed voice into the singles market. Sunshine Superman in 1966 expanded his palette into psychedelic pop, with a richer instrumental world and a more elusive lyrical atmosphere. The shift is central to his sixties importance. His records connect acoustic songwriting to the studio experimentation around him, offering a different route through British pop from the louder electric bands.</p><div class="oldies-listen"><strong>Sixties listening notes:</strong> Catch the Wind — 1965 • Sunshine Superman — 1966</div></div></div></div><div class="oldies-listening-box" id="dinleme"><h2>🎧 Where to start: essential songs from the sixties</h2><p><strong>The Beatles</strong> — She Loves You — 1963</p><p><strong>The Rolling Stones</strong> — (I Can’t Get No) Satisfaction — 1965</p><p><strong>The Kinks</strong> — You Really Got Me — 1964</p><p><strong>The Who</strong> — My Generation — 1965</p><p><strong>Dusty Springfield</strong> — I Only Want to Be with You — 1963</p><p><strong>Petula Clark</strong> — Downtown — 1964</p><p><strong>Cliff Richard</strong> — Summer Holiday — 1963</p><p><strong>Tom Jones</strong> — It’s Not Unusual — 1965</p><p><strong>Lulu</strong> — Shout — 1964</p><p><strong>Donovan</strong> — Catch the Wind — 1965</p><p><strong>The Beatles</strong> — Hey Jude — 1968</p><p><strong>The Kinks</strong> — Waterloo Sunset — 1967</p><p><strong>Dusty Springfield</strong> — You Don’t Have to Say You Love Me — 1966</p><p><strong>Cliff Richard</strong> — Congratulations — 1968</p><p><strong>Tom Jones</strong> — Delilah — 1968</p></div><div class="oldies-rock-box"><h2>Explore more of the European series</h2><p><a href="https://oldiesradyo.com/en/2026/09/28/1960s-greece-pop-rock-10-famous-singers/">Ten important voices of Greece</a> · <a href="https://oldiesradyo.com/en/2026/10/02/1960s-belgian-singers/">Ten important voices of Belgium</a> · <a href="https://oldiesradyo.com/1960lar/">1960s archive (Turkish)</a> · <a href="https://oldiesradyo.com/1950ler/">1950s archive (Turkish)</a></p></div><div class="oldies-sources"><h2>Sources and further reading</h2><ul><li><a href="https://www.officialcharts.com/artist/10363/beatles/">www.officialcharts.com</a></li><li><a href="https://www.officialcharts.com/artist/28195/rolling-stones/">www.officialcharts.com</a></li><li><a href="https://www.officialcharts.com/artist/11246/kinks/">www.officialcharts.com</a></li><li><a href="https://www.thewho.com/music/my-generation/">www.thewho.com</a></li><li><a href="https://www.officialcharts.com/songs/who-my-generation/">www.officialcharts.com</a></li><li><a href="https://www.thewho.com/music/tommy/">www.thewho.com</a></li><li><a href="https://www.officialcharts.com/artist/27702/dusty-springfield/">www.officialcharts.com</a></li><li><a href="https://www.officialcharts.com/artist/1161/petula-clark/">www.officialcharts.com</a></li><li><a href="https://www.officialcharts.com/artist/19899/cliff-richard/">www.officialcharts.com</a></li><li><a href="https://www.officialcharts.com/artist/11640/tom-jones/">www.officialcharts.com</a></li><li><a href="https://www.officialcharts.com/artist/28001/lulu/">www.officialcharts.com</a></li><li><a href="https://www.officialcharts.com/artist/11694/donovan/">www.officialcharts.com</a></li></ul><h2>Image credits</h2><ul><li><a href="https://commons.wikimedia.org/wiki/File:The_Kinks_(1965-06-27_KRLA_Beat_group_photo_-_retouch).jpg">The Kinks — June 1965</a>: KRLA Beat / Beat Publications · <a href="https://commons.wikimedia.org/wiki/Template:PD-US-no_notice">PD-US-no-notice</a>.</li><li><a href="https://commons.wikimedia.org/wiki/File:The_Who_in_1965.png">The Who — 1965</a>: KRLA Beat / Beat Publications · <a href="https://commons.wikimedia.org/wiki/Template:PD-US-no_notice">PD-US-no-notice</a>.</li><li><a href="https://commons.wikimedia.org/wiki/File:Dusty_Springfield_Sanremo_1965_(cropped).jpg">Dusty Springfield — 30 January 1965</a>: Dezo Hoffman · <a href="https://commons.wikimedia.org/wiki/Template:PD-Italy">PD-Italy / PD-1996</a>.</li><li><a href="https://commons.wikimedia.org/wiki/File:Tom_Jones_voor_TV-optreden_in_Nederland._Tom_Jones_,_Engelse_zanger,_Bestanddeelnr_920-9038.jpg">Tom Jones — 5 December 1967</a>: Ron Kroon / Anefo / Nationaal Archief · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</li><li><a href="https://commons.wikimedia.org/wiki/File%3AThe_Beatles_at_Wellington_Airport%2C_21_June_1964.jpg">The Beatles — 21 June 1964</a>: National Film Unit (AAPG), New Zealand Government. · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</li><li><a href="https://commons.wikimedia.org/wiki/File%3ARolling_Stones_in_Beverly_Hills%2C_1965.jpg">The Rolling Stones — 10 December 1965</a>: Los Angeles Times · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li><li><a href="https://commons.wikimedia.org/wiki/File%3AAankomst_Petula_Clark_op_Schiphol%2C_Bestanddeelnr_911-1039.jpg">Petula Clark — 18 March 1960</a>: Henk Lindeboom/ Anefo · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</li><li><a href="https://commons.wikimedia.org/wiki/File%3ACliff_Richard_%2C_aankomst_op_Schiphol_met_Willeke_Alberti_tijdens_persconferentie%2C_Bestanddeelnr_916-3949.jpg">Cliff Richard — 5 May 1964</a>: Jack de Nijs for Anefo / Anefo · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</li><li><a href="https://commons.wikimedia.org/wiki/File%3AFanclub1965Lulu_%28cropped%29.jpg">Lulu — 11 December 1965</a>: Photographer: R. Frings · <a href="https://creativecommons.org/licenses/by-sa/3.0/nl/">CC BY-SA 3.0 NL</a>.</li><li><a href="https://commons.wikimedia.org/wiki/File%3ADonovan_%281965%29.jpg">Donovan — 12 July 1965</a>: Jack de Nijs for Anefo / Anefo · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</li></ul><p style="font-size:12px;color:#8f8a82">The cover is an illustration, not an archival photograph. Artist images are authentic period photographs, displayed in greyscale and fitted within the frames.</p><p class="oldies-signoff"><em>Oldies Radyo • Voices of the Sixties</em></p></div>
+<!-- /wp:html -->
