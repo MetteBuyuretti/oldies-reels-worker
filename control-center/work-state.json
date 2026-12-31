@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-31T18:25:00+03:00",
+  "updated_at": "2026-12-31T20:40:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -221,6 +221,15 @@
           "global_ig": "30 Dec first English reel public https://www.instagram.com/oldiesradio.global/reel/DhlNyn_BUDH/; one-master distribution instructions updated."
         },
         "handoff": "Independent DOT audit only; existing Work ownership remains. Shared register is not automatic receipt. No live code/production/listing or settings changes."
+      },
+      "crossplatform_delivery_20261231": {
+        "verified_at": "2026-12-31T20:40:00+03:00",
+        "master": "Same source imagery/visual layout and original AAC background; single English overlay adaptation, 20.5s H264/AAC, 1080x1920, -15.4 LUFS and -1.6 dBTP, no paid program.",
+        "instagram_global": "https://www.instagram.com/oldiesradio.global/reel/Dhnx4tgJr-F/",
+        "instagram_evidence": "Shared reel confirmation; exact profile 5 posts / 1 follower, new reel visible.",
+        "facebook": "https://www.facebook.com/reel/1549134670440487",
+        "facebook_evidence": "Direct official Oldies Radyo page 61593872947070, shared with everyone confirmation; processed reel visible and viewer shows public and original audio. No boost, no parallel Instagram posting. Legacy Facebook producer remains separate.",
+        "facebook_copyright": "Pre-publication check still processing; original audio and licensed photos reused, public reel verified; no claim of finished platform copyright check."
       }
     },
     {
@@ -309,7 +318,16 @@
         "visuals": "Six fast scenes, three authentic Arnold Vente Hoepla 1967 archival photos CC BY-SA 3.0, credited; not actual Fillmore East photography",
         "source": "https://www.jimihendrix.com/music/machine-gun-fillmore-east-first-show-123169/",
         "growth_baseline": "Studio 31 Dec: 2 subscribers, 35 views last 28 days, ABBA 4 / Beatles 2, reported sources 100% channel page as of 01:02; Simple Minds 340 total, 92% Shorts feed; no definitive suppression diagnosis",
-        "next": "One daily, vary format; first long-form Jan 3 if no real Friday 16:9 Flashback; no extra paid services."
+        "next": "One daily, vary format; first long-form Jan 3 if no real Friday 16:9 Flashback; no extra paid services.",
+        "crossplatform_delivery": {
+          "verified_at": "2026-12-31T20:40:00+03:00",
+          "master": "Same source imagery/visual layout and original AAC background; single English overlay adaptation, 20.5s H264/AAC, 1080x1920, -15.4 LUFS and -1.6 dBTP, no paid program.",
+          "instagram_global": "https://www.instagram.com/oldiesradio.global/reel/Dhnx4tgJr-F/",
+          "instagram_evidence": "Shared reel confirmation; exact profile 5 posts / 1 follower, new reel visible.",
+          "facebook": "https://www.facebook.com/reel/1549134670440487",
+          "facebook_evidence": "Direct official Oldies Radyo page 61593872947070, shared with everyone confirmation; processed reel visible and viewer shows public and original audio. No boost, no parallel Instagram posting. Legacy Facebook producer remains separate.",
+          "facebook_copyright": "Pre-publication check still processing; original audio and licensed photos reused, public reel verified; no claim of finished platform copyright check."
+        }
       }
     },
     {
