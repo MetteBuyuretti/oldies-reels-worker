@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2026-12-31T15:18:00+03:00",
+  "updated_at": "2026-12-31T18:25:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -196,6 +196,31 @@
           "global_ig": "Daily evening first publication pending. @oldiesradio.global direct access verified separately."
         },
         "handoff": "Shared coordination register updated; Work receipt not independently verified. No change to Work code, workflows, schedule, billing or listings."
+      },
+      "coordination_20261231": {
+        "checked_at": "2026-12-31T18:25:00+03:00",
+        "facebook": {
+          "latest_producer": "30 Dec 21:32 TSİ run 52813951296 (scheduled, significantly after configured 14:23), job 163482498251 step 6 failed: no_reviewed_candidate_for_day; no provider request, publish skipped, only 4,268-byte blocker artifact 18266237588.",
+          "today": "31 Dec 15:18 Work report confirms no exact-day reviewed source and no ledger reservation/publication. Repository-wide latest Actions list checked at 18:25 TSİ shows no 31 Dec producer yet; workflow english-review.yml is active. Do not infer a failed run for 31 Dec before it occurs.",
+          "watchdog": "31 Dec 10:08 TSİ run 52921076836 audit succeeded but explicitly flags failed_run 52813951296 and schedule gap 52865979262.",
+          "next": "Existing Work 05:15 preparation still has zero same-day December/January stock; fill one eligible day using actual TDIM parser id+hash and three licensed period images, no new pipeline. Delayed scheduled runs may arrive after verification window; confirm next actual run and artifact, do not blindly retry. Direct DOT English crosspost is separate and not legacy proof."
+        },
+        "website": {
+          "work_result": "31 Dec daily Work run ee0fb81d-fc1c-832f-9ca4-7ab909c970ec rejected second Bryan Adams image for glare and face partially obscured; not published. Existing next candidate Sofia 2023 solo portrait, assess real fit and rights; existing bilingual draft retained.",
+          "storefront": "40-product TR/EN private preview remains checkpointed, live three product storefront not replaced. Work prior preview and rollback preserved. No new production or publishing by DOT in this audit.",
+          "next": "Existing WORK should finish approved storefront scope subject to actual founder publication authorization; do not remake the 40 product package."
+        },
+        "etsy": {
+          "newer_report": "30 Dec Work report now visible: 36 local candidate images, 14 changed/20 added files; next candidate not installed or Etsy-written. Later user-pasted report describes independent SOURCE review, candidate safety fixes, 62 JS/32 Python checks, Antigravity read-only evaluation of 8 gallery images/five-language content; no integrated live acceptance. New PrintKK access and video integration remain pending.",
+          "printkk": "29 Dec written supplier clarification supersedes 28 Dec no-expiration advice: expired key requires replacement; renew still-valid only final 7 days, default 90-day extension. Existing renewal hook and Work owner; latest reported dashboard had two expired keys, no verified successor. November successful key is historical. No duplicate access or new work here.",
+          "next": "Use existing candidate and exact mandatory integration gaps, no redesign/repeated broad tests; secure replacement+read-only product test, then one end-to-end pilot/independent live acceptance within approval. Pre-expiry monitor only after confirmed new date."
+        },
+        "ringo_implementation": {
+          "youtube": "31 Dec Hendrix public https://youtube.com/shorts/h6YeVAzeleU; same one-production video scheduled for EN Global Instagram and Facebook at 20 TSİ, publication not yet verified.",
+          "threads": "31 Dec ABBA public https://www.threads.com/@oldiesradyo/post/Dhm4X39lpFj; verified 115 followers, 3,530 rolling 30-day views.",
+          "global_ig": "30 Dec first English reel public https://www.instagram.com/oldiesradio.global/reel/DhlNyn_BUDH/; one-master distribution instructions updated."
+        },
+        "handoff": "Independent DOT audit only; existing Work ownership remains. Shared register is not automatic receipt. No live code/production/listing or settings changes."
       }
     },
     {
@@ -1942,6 +1967,13 @@
         "technical_acceptance": "not confirmed by independent Watchdog; no new deployment or listing",
         "last_checked_at": "2026-12-30T18:43:00+03:00",
         "report_visibility": "No visible response in current Work chat; no new Library report matched. Hold remains."
+      },
+      "coordination_intake_20261231": {
+        "checked_at": "2026-12-31T18:25:00+03:00",
+        "previous_hold": "29 Dec hold superseded by reported resumed candidate development and independent source review (user-pasted report 30 Dec). Not a live deployment approval.",
+        "source_report_url": "https://chatgpt.com/c/6b2f9839-0ae0-83eb-b80d-15aaf312cf01?messageId=a14a8195-30d4-4014-bcdd-c61337c2e812",
+        "status": "Candidate improvements reported, real integrated acceptance unverified; PrintKK replacement not verified; video unfinished.",
+        "next": "Existing owner finish required integration only, avoid repeated already verified tests, secure supplier recovery, one actual acceptance pilot with existing approval boundaries."
       }
     },
     {
