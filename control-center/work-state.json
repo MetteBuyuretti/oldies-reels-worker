@@ -373,6 +373,20 @@
             "route": "previously approved free publishing allowance; direct Meta Business Suite story editor required unsupported passkey; one free allowance consumed, no paid upgrade."
           }
         }
+      },
+      "voice_engine_pilot_20270101": {
+        "status": "offline Turkish WAV verified; production quality and efficiency not accepted",
+        "engine": "ResembleAI Chatterbox Multilingual, MIT, package 0.1.7 CPU torch 2.6",
+        "source": "https://huggingface.co/ResembleAI/chatterbox",
+        "test": {
+          "audio_s": 19.64,
+          "compute_s": 873.7,
+          "model_load_s": 32,
+          "device": "CPU only",
+          "warning": "alignment analyzer forced EOS after detected repeated speech token; intelligibility not independently verified"
+        },
+        "cost": "No external voice API calls or paid subscriptions during offline test; machine compute time is still a constraint.",
+        "next": "Keep as optional offline backup after audio quality review; do not make this slow CPU route default. Verify a separate billing-disabled Gemini Free Tier API project (not existing paid production key), only if user confirms and free quota is sufficient. No unverified integration or paid cost."
       }
     },
     {
