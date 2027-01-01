@@ -527,7 +527,7 @@
       "note": "Canlı çalışan otomasyonu bozma; yayınlama veya geri döndürülemez işlem öncesi mevcut yetkilendirmeyi kontrol et.\n24.12.2026: Dell'deki Oldies-Tumblr-48h görevi Ready; son 23 Aralık 14:47 TSİ DOM zaman aşımı, 0 kuyruk/0 yayın. 12 eski onaylı öğe PUBLISHED_VERIFIED; tekrar paylaşma. 334 intake adayını hazır yayın sayma. 24 Aralık 09:20 TSİ sonraki koşu. Yeni Classic Hits ve 1960s arşiv tanıtım metni hazır, Tumblr giriş doğrulaması ve açık izin bekleniyor. Yeni paylaşım henüz yok.\n24.12.2026 12:08 TSİ: Kullanıcı girişe izin verdi. Oldies Tumblr oturumu doğrulandı; manuel iki yeni İngilizce paylaşım canlı: https://www.tumblr.com/oldiesradyo/836871972327751680/a-new-hour-of-oldies-on-youtube ve https://www.tumblr.com/oldiesradyo/836872007358513152/the-1960s-beyond-the-familiar-hits. 34→36 yayın, 12 taslak korundu. Sabah 10:39 Dell çevrimdışı olduğu için doğal 09:20 koşusu doğrulanamadı; manuel yayın otomasyonun düzeldiği anlamına gelmez.",
       "global_instagram_brand_profile_20270101": {
         "status": "verified live profile update",
-        "verified_at": "2027-01-01T19:27:00+03:00",
+        "verified_at": "2027-01-01T20:19:00+03:00",
         "public_profile": "https://www.instagram.com/oldiesradio.global/",
         "display_name": "Oldies Radio | Classic Hits",
         "category": "Media/news company",
@@ -538,12 +538,30 @@
           "followers": 2,
           "following": 0
         },
-        "pending": "Clickable website field requires mobile app (Instagram explicitly disables Website in web Edit profile); link requested https://oldiesradyo.com/en/; name follow-up Jan 16. Existing email, category, logo and bio verified; personal telephone, WhatsApp and Facebook linking left unchanged.",
+        "pending": "Visible name follow-up Jan 16. User added clickable www.oldiesradyo.com/en, verified on live profile Jan 1 20:11 TSİ. Logo, bio, category and contact verified.",
         "editorial": "US audience primary, American English, U.S. chart history and classic radio stories; no false US location claim; existing free organic cross-platform workflow preserved. TR profile untouched.",
         "display_name_current": "Oldies Radio | Classic Hits",
         "display_name_requested": "Oldies Radyo USA",
         "name_blocker": "Meta reports two name changes in 14 days; one follow-up on/after Jan 16 in existing daily Global task. No username or address change.",
-        "contact": "Existing published brand business email saved and Display contact info enabled, verified upon reload; mobile app renders contact button, not tested in app. No private phone or address added."
+        "contact": "Existing published brand business email saved and Display contact info enabled, verified upon reload; mobile app renders contact button, not tested in app. No private phone or address added.",
+        "website": "http://www.oldiesradyo.com/en (public profile external link visible; Instagram adds attribution query parameters)"
+      },
+      "global_crosspost_20270101": {
+        "status": "verified live on both destinations",
+        "title": "Simon & Garfunkel — The Sound of Silence, January 1, 1966",
+        "verified_at": "2027-01-01T20:19:00+03:00",
+        "instagram": "https://www.instagram.com/oldiesradio.global/reel/DhqUNecJIRx/",
+        "facebook": "https://www.facebook.com/reel/1532881088944817/",
+        "youtube_TR": "https://youtube.com/shorts/7lysfoxlDLM",
+        "en_master_library_id": "libfile_7af2002d3bd48191a1f9496057ba6448",
+        "asset": "TR master archival visuals retained, six English cards; original audio AAC stream identical SHA256, -15 LUFS / -1.7 dBTP, 24 s 1080x1920. No new AI voice, music, images, paid tools, or quota share. Facebook public original audio verified; automated copyright screen was still checking before submit, no final platform copyright claim assessed.",
+        "ig_counts": {
+          "posts": 6,
+          "followers": 2,
+          "following": 0
+        },
+        "fb_followers": 5,
+        "duplicate_prevention": "No duplicate on TR Instagram/YouTube/Threads; separate FB old automation is not proof of its repair."
       }
     },
     {
