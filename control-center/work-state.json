@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2027-01-01T17:36:00+03:00",
+  "updated_at": "2027-01-01T18:18:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -1255,7 +1255,9 @@
         "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/45055863329",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/blob/main/work-output/facebook-daily-prep-20261124/chicago-draft.json",
         "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/52390405324",
-        "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/52534916927"
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/52534916927",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/53020472401",
+        "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/53133646182"
       ],
       "control_time": "18 Kasım 2026 05:15 TSİ hazırlık;14:23 üretim;15:15 yayın kontrolü ve gerekirse tek güvenli kurtarma.",
       "last_status_audit": "2026-10-30T22:01:47.048Z",
@@ -1278,6 +1280,14 @@
         "next_step": "Prepare today's actual This Day In Music source binding and three eligible period photos, then the next six calendar days; verify the first natural run with no extra upload, no new costs, no weakened gates.",
         "candidate_source": "https://www.thisdayinmusic.com/on-this-day-in-music-december-29/",
         "actual_publish_verified": false
+      },
+      "dot_coordination_20270101": {
+        "checked_at": "2027-01-01T18:18:00+03:00",
+        "last_producer": "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/53020472401",
+        "result": "Scheduled Dec 31 18:52 UTC (21:52 TSİ), prepare-review step 6 failed no_reviewed_candidate_for_day; artifact 4.48 KB blocker, Facebook publish skipped, no provider request for actual daily candidate. Jan 1 producer not listed as of check; do not infer failure or success for later scheduled run.",
+        "watchdog": "https://github.com/MetteBuyuretti/oldies-reels-worker/actions/runs/53133646182",
+        "watchdog_result": "Jan 1 14:43 TSİ successful audit job 14 tests but flagged last producer failure and Watchdog schedule gap. Not a successful publication.",
+        "next": "Existing Work owner: before next scheduled producer, prioritize one true exact-day source-bound candidate + 3 licensed period photos with hash, not new code or repeated tests; preserve Jan 1 direct Dot delivery separately. Verify late natural run and public receipt independently; no blind rerun."
       }
     },
     {
