@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2027-01-01T18:24:00+03:00",
+  "updated_at": "2027-01-01T18:28:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -527,22 +527,23 @@
       "note": "Canlı çalışan otomasyonu bozma; yayınlama veya geri döndürülemez işlem öncesi mevcut yetkilendirmeyi kontrol et.\n24.12.2026: Dell'deki Oldies-Tumblr-48h görevi Ready; son 23 Aralık 14:47 TSİ DOM zaman aşımı, 0 kuyruk/0 yayın. 12 eski onaylı öğe PUBLISHED_VERIFIED; tekrar paylaşma. 334 intake adayını hazır yayın sayma. 24 Aralık 09:20 TSİ sonraki koşu. Yeni Classic Hits ve 1960s arşiv tanıtım metni hazır, Tumblr giriş doğrulaması ve açık izin bekleniyor. Yeni paylaşım henüz yok.\n24.12.2026 12:08 TSİ: Kullanıcı girişe izin verdi. Oldies Tumblr oturumu doğrulandı; manuel iki yeni İngilizce paylaşım canlı: https://www.tumblr.com/oldiesradyo/836871972327751680/a-new-hour-of-oldies-on-youtube ve https://www.tumblr.com/oldiesradyo/836872007358513152/the-1960s-beyond-the-familiar-hits. 34→36 yayın, 12 taslak korundu. Sabah 10:39 Dell çevrimdışı olduğu için doğal 09:20 koşusu doğrulanamadı; manuel yayın otomasyonun düzeldiği anlamına gelmez.",
       "global_instagram_brand_profile_20270101": {
         "status": "verified live profile update",
-        "verified_at": "2027-01-01T17:36:00+03:00",
+        "verified_at": "2027-01-01T18:28:00+03:00",
         "public_profile": "https://www.instagram.com/oldiesradio.global/",
         "display_name": "Oldies Radio | Classic Hits",
         "category": "Radio station",
-        "bio": "Classic hits • 1950s–1990s\nU.S. Billboard charts & iconic artist stories\noldiesradyo.com/en/",
+        "bio": "🇺🇸 Oldies Radyo USA • Classic hits 1950s–1990s\nU.S. Billboard #1s, artist stories & radio nostalgia\noldiesradyo.com/en/",
         "logo": "Official red-gold microphone/vinyl Oldies Radyo logo, adapted with USA badge; actual public profile verified Jan 1 18:24 TSİ. Earlier geometric logo superseded.",
         "baseline": {
           "posts": 5,
           "followers": 2,
           "following": 0
         },
-        "pending": "Clickable website field is mobile-app-only; public email display awaits explicit owner approval. No email or phone publicly exposed.",
+        "pending": "Clickable website field requires mobile app; name follow-up Jan 16; bio/logo/category and email setting verified.",
         "editorial": "US audience primary, American English, U.S. chart history and classic radio stories; no false US location claim; existing free organic cross-platform workflow preserved. TR profile untouched.",
         "display_name_current": "Oldies Radio | Classic Hits",
         "display_name_requested": "Oldies Radyo USA",
-        "name_blocker": "Meta reports two name changes in 14 days; one follow-up on/after Jan 16 in existing daily Global task. No username or address change."
+        "name_blocker": "Meta reports two name changes in 14 days; one follow-up on/after Jan 16 in existing daily Global task. No username or address change.",
+        "contact": "Existing published brand business email saved and Display contact info enabled, verified upon reload; mobile app renders contact button, not tested in app. No private phone or address added."
       }
     },
     {
