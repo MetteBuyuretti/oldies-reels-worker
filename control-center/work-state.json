@@ -3338,6 +3338,66 @@
         "coordination_comment": "https://github.com/MetteBuyuretti/oldies-reels-worker/issues/32#issuecomment-8167764119",
         "remaining": "Work MASTER ve ayrı WORK WATCHDOG alım/bağımsız kontrol; gerçek mobil görünüm, Google indeksleme; mevcut Bryan Adams adayı ve diğer teknik iş sınırları korunur.",
         "domain_status": "Registered domain renewal independently confirmed through 2027-12-28; Personal hosting renewal remains separate. Do not prompt duplicate domain renewal."
+      },
+      "dot_editorial_audit_20270101": {
+        "checked_at": "2027-01-01T10:18:00+03:00",
+        "publication_window": "2026-12-25 to 2026-12-31 inclusive",
+        "published_posts": 16,
+        "bilingual_topic_pairs": 8,
+        "music_news_pairs": 6,
+        "cinema_feature_pairs": 1,
+        "monthly_summary_pairs": 1,
+        "new_music_research_pairs": 0,
+        "drafts_in_window": 0,
+        "last_published": "2026-12-28",
+        "live_sample": {
+          "posts": [
+            5634,
+            5635,
+            5513,
+            5514
+          ],
+          "all_four_opened": true,
+          "self_canonical": true,
+          "reciprocal_hreflang": true,
+          "nonempty_meta_description": true,
+          "noindex_detected": false,
+          "actual_desktop_viewport_px": 1363,
+          "monthly_cards_images_loaded_each": 6,
+          "mobile_render_verified": false,
+          "google_indexing_verified": false
+        },
+        "editorial_gaps": [
+          "Dec 29–31 no new posts; December recap through Dec 28 only; Dec 30 Billboard Hot 100 year-end chart candidate.",
+          "Eastwood 5590/5591 have no WordPress tags; Valli 5513/5514 and roundup cards show 2012/2024 late-career photos only. Evaluate a genuine prime-era licensed archival portrait in addition to preserving the later context."
+        ],
+        "new_candidates": [
+          {
+            "event_date": "2026-12-30",
+            "title": "US holiday chart: Mariah Carey No. 1, Wham! No. 2, Brenda Lee No. 3, Bobby Helms No. 4",
+            "source": "https://www.officialcharts.com/charts/billboard-hot-100-chart/"
+          },
+          {
+            "event_date": "2027-01-01",
+            "title": "Bernie Taupin CNN documentary scheduled Jan 1 at 8pm ET/PT",
+            "source": "https://cnnpressroom.blogs.cnn.com/2026/11/20/cnn-films-acquires-bernie-taupin-life-music-elton-me-from-director-matthew-miele/"
+          },
+          {
+            "event_date": "2027-01-01 / 2027-01-08",
+            "title": "The Doors: debut 60th anniversary releases, new enhanced video announced for Jan 1 (release not independently observed)",
+            "source": "https://media.rhino.com/press-release/doors-60th-anniversary-edition"
+          }
+        ],
+        "photo_candidate": {
+          "source": "https://commons.wikimedia.org/wiki/File%3AFrankie_Valli..._Is_the_Word_%281978_Warner_publicity_photo%29.jpg",
+          "size": "1078x1339",
+          "status": "candidate only; US public-domain claim; worldwide rights and visual acceptance require review"
+        },
+        "work_coordination": {
+          "bryan_adams_existing_candidate_preserved": true,
+          "independent_work_watchdog_acceptance_observed": false
+        },
+        "site_write": false
       }
     },
     {
