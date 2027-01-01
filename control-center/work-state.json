@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2027-01-01T18:18:00+03:00",
+  "updated_at": "2027-01-01T18:24:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -532,14 +532,17 @@
         "display_name": "Oldies Radio | Classic Hits",
         "category": "Radio station",
         "bio": "Classic hits • 1950s–1990s\nU.S. Billboard charts & iconic artist stories\noldiesradyo.com/en/",
-        "logo": "Original black-and-gold vinyl badge; rounded avatar checked on live profile; 1950s–1990s",
+        "logo": "Official red-gold microphone/vinyl Oldies Radyo logo, adapted with USA badge; actual public profile verified Jan 1 18:24 TSİ. Earlier geometric logo superseded.",
         "baseline": {
           "posts": 5,
           "followers": 2,
           "following": 0
         },
         "pending": "Clickable website field is mobile-app-only; public email display awaits explicit owner approval. No email or phone publicly exposed.",
-        "editorial": "US audience primary, American English, U.S. chart history and classic radio stories; no false US location claim; existing free organic cross-platform workflow preserved. TR profile untouched."
+        "editorial": "US audience primary, American English, U.S. chart history and classic radio stories; no false US location claim; existing free organic cross-platform workflow preserved. TR profile untouched.",
+        "display_name_current": "Oldies Radio | Classic Hits",
+        "display_name_requested": "Oldies Radyo USA",
+        "name_blocker": "Meta reports two name changes in 14 days; one follow-up on/after Jan 16 in existing daily Global task. No username or address change."
       }
     },
     {
