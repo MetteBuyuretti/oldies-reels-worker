@@ -358,14 +358,20 @@
         "studio_duration": "0:25",
         "publication": "Correct Oldies channel authenticated, public selection and Video published confirmation verified; copyright check found no issues.",
         "narrated_revision": {
-          "status": "TR preview delivered, existing public Short unchanged",
+          "status": "TR narrated revision approved for sharing; Instagram Story public verified; original YouTube Short unchanged",
           "duration_s": 21.4,
           "voice_duration_s": 15.302,
           "voice": "HeyGen stock Turkish male Kemal, existing Free plan; successful exported PCM",
           "audio": "Speech/music timed and ducked; decoded mix -16.32 LUFS, -2.66 dBTP; six visual scenes verified. Listening approval pending.",
           "gemini": "Real audio generated via no-key browser, official download timed out again; not a proven export route",
           "payment": "No subscription/paid upgrade or new API used; free account quota may be finite.",
-          "next": "Use reviewed narrated format going forward without duplicate publication; verify free availability. Preserve public Jan 1 Short."
+          "next": "Use reviewed narrated format going forward without duplicate publication; verify free availability. Preserve public Jan 1 Short.",
+          "instagram_story": {
+            "status": "published_verified",
+            "public_url": "https://www.instagram.com/stories/oldiesradyo/4064959641193371294",
+            "time": "2027-01-01T13:56:43+03:00",
+            "route": "previously approved free publishing allowance; direct Meta Business Suite story editor required unsupported passkey; one free allowance consumed, no paid upgrade."
+          }
         }
       }
     },
