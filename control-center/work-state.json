@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2027-01-02T12:06:14+03:00",
+  "updated_at": "2027-01-02T12:15:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -584,7 +584,15 @@
           "https://commons.wikimedia.org/wiki/File:BillHaley.JPG (Hydra Records/Bill Haley Museum, circa 1954; unrestricted use per file)",
           "https://commons.wikimedia.org/wiki/File:BillHaley%26FrannyBeecher.jpg (Joachim Fröhlich collection, Essen 1958; attribution licence verified; crops/toning)"
         ],
-        "global_distribution": "EN master ready; same day's 20:00 existing Global Instagram/Facebook remains to publish; no duplicate render. English copy: A modest 1954 release became a sensation after Blackboard Jungle opened with it in 1955. Eight weeks at No. 1 on the U.S. charts. Bill Haley or Elvis? Tell us in the comments. #BillHaley #RockAroundTheClock #RockNRoll #1950s #OldiesRadyo. Credits: Library of Congress/Rock Hall and photo sources above."
+        "global_distribution": "EN master ready; same day's 20:00 existing Global Instagram/Facebook remains to publish; no duplicate render. English copy: A modest 1954 release became a sensation after Blackboard Jungle opened with it in 1955. Eight weeks at No. 1 on the U.S. charts. Bill Haley or Elvis? Tell us in the comments. #BillHaley #RockAroundTheClock #RockNRoll #1950s #OldiesRadyo. Credits: Library of Congress/Rock Hall and photo sources above.",
+        "threads": {
+          "status": "verified live",
+          "url": "https://www.threads.com/@oldiesradyo/post/DhsB_-NlnsS",
+          "media": "3 TR 1080x1350 archival informational cards from same sources, no separate full video production",
+          "followers": 116,
+          "views_last_30_days": 4253,
+          "interactions_last_30_days": 149
+        }
       }
     },
     {
