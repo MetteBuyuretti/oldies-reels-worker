@@ -2,7 +2,7 @@
   "schema_version": 1,
   "policy": "checkpoint-before-next-unit",
   "default_chunk_minutes": "10-20",
-  "updated_at": "2027-01-01T18:28:00+03:00",
+  "updated_at": "2027-01-02T10:41:00+03:00",
   "tasks": [
     {
       "id": "oldies-cloud-connection-hub-20261224",
@@ -562,6 +562,29 @@
         },
         "fb_followers": 5,
         "duplicate_prevention": "No duplicate on TR Instagram/YouTube/Threads; separate FB old automation is not proof of its repair."
+      },
+      "daily_youtube_20270102": {
+        "status": "public verified",
+        "title": "Bill Haley: Bir film “Rock Around the Clock”ı efsane yaptı!",
+        "url": "https://youtube.com/shorts/Danbdbaffv0",
+        "published_date": "2027-01-02",
+        "youtube_studio": "Herkese açık / Yayınlandı / copyright checks no issues / source additional disclosure",
+        "tr_master": "libfile_800867669c748191add3d62a7256e406",
+        "en_master": "libfile_9400c6f86c788191a6e4fb51a808f8d9",
+        "preview": "libfile_8377c44dcb248191a498bdcda04b5e5e",
+        "duration_seconds": 24,
+        "dimensions": "1080x1920",
+        "audio": "Original synthesized 1950s instrumental, no narration, no recording or hook from named song; -15.0 LUFS/-2.9 dBTP; full decode confirmed; no new fee",
+        "era": "1950s",
+        "facts_sources": [
+          "https://loc.gov/static/programs/national-recording-preservation-board/documents/RockAroundTheClock.pdf",
+          "https://library.rockhall.com/bill_haley_comets"
+        ],
+        "photo_credits": [
+          "https://commons.wikimedia.org/wiki/File:BillHaley.JPG (Hydra Records/Bill Haley Museum, circa 1954; unrestricted use per file)",
+          "https://commons.wikimedia.org/wiki/File:BillHaley%26FrannyBeecher.jpg (Joachim Fröhlich collection, Essen 1958; attribution licence verified; crops/toning)"
+        ],
+        "global_distribution": "EN master ready; same day's 20:00 existing Global Instagram/Facebook remains to publish; no duplicate render. English copy: A modest 1954 release became a sensation after Blackboard Jungle opened with it in 1955. Eight weeks at No. 1 on the U.S. charts. Bill Haley or Elvis? Tell us in the comments. #BillHaley #RockAroundTheClock #RockNRoll #1950s #OldiesRadyo. Credits: Library of Congress/Rock Hall and photo sources above."
       }
     },
     {
