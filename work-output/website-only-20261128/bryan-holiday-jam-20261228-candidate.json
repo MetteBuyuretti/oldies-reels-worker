@@ -33,7 +33,7 @@
     ]
   },
   "gates_remaining": [
-    "execute and inspect proposed solo crop; preserve credit, license link and archive context",
+    "upload reviewed crop with credit/license/archive context; local scratch is not durable media storage",
     "WP native TR/EN draft pair and categories",
     "actual photo frames desktop/mobile",
     "conditional publication and public acceptance"
@@ -62,8 +62,11 @@
       "width": 1050,
       "height": 1100
     },
-    "crop_status": "not_executed_not_previewed",
+    "crop_status": "executed_ImageMagick_and_visually_reviewed_20270102",
     "attribution_tr": "Fotoğraf: Biser Todorov (Biso), Wikimedia Commons, CC BY 4.0. Sofya, 8 Aralık 2023; arşiv fotoğrafı. Kadraj uygulanırsa belirtilecek.",
-    "attribution_en": "Photo: Biser Todorov (Biso), Wikimedia Commons, CC BY 4.0. Sofia, 8 December 2023; archive photograph. Indicate cropping if applied."
+    "attribution_en": "Photo: Biser Todorov (Biso), Wikimedia Commons, CC BY 4.0. Sofia, 8 December 2023; archive photograph. Indicate cropping if applied.",
+    "crop_sha256": "9aea96dad21bedc4d86dc8d78d16be1bc52d39ad134a771f43b0e749960c21ad",
+    "crop_visual_result": "1050x1100: only Bryan visible, full head preserved, face readable, no padding. Website landscape/mobile frames still untested.",
+    "reproduction_command": "magick source.jpg -crop 1050x1100+400+400 +repage crop.jpg"
   }
 }
